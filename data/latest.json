@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "date": "2026-12-04",
-  "updated_at_hkt": "2026-12-04 19:15 HKT",
+  "updated_at_hkt": "2026-12-04 21:24 HKT",
   "notion_url": "https://app.notion.com/p/42ccc99481ff814c8bddc42fa8fd7dcb?pvs=204",
   "sources": {
     "step1": {
-      "id": "1LNPtAbRrULi0sp5Bk9pMQgMH0El1wgZx",
-      "name": "2026-12-02_Daily_Global_Financial_Briefing.docx",
-      "url": "https://drive.google.com/file/d/1LNPtAbRrULi0sp5Bk9pMQgMH0El1wgZx/view",
-      "label": "Daily Global Financial Briefing（2026-12-02）"
+      "id": "1-5jHvp-W5aBdnGqUOE7JF12k_UIQ3C1aEqTMJeM3_Nk",
+      "name": "2026-12-04 Daily global news",
+      "url": "https://docs.google.com/document/d/1-5jHvp-W5aBdnGqUOE7JF12k_UIQ3C1aEqTMJeM3_Nk/edit",
+      "label": "2026-12-04 Daily Global News（晚間 19:05 HKT 版）"
     },
     "step2": {
       "id": "1I3jAYPXJr92H-KAkt25FIKFYmRYiXX8n2jHZCptJOJc",
@@ -96,114 +96,132 @@
     }
   ],
   "step1": {
-    "subtitle": "Daily Global Financial Briefing（Drive 檔案：2026-12-02）",
+    "subtitle": "2026-12-04 Daily Global News（晚間 19:05 HKT 最新版）",
     "zh": {
-      "wrap": "核心信源涵蓋 WSJ、Bloomberg Markets、Financial Times、MarketWatch、財聯社、HKET 及日經新聞：美股 12/1 收盤標普 500 報 7,404.20 (+0.8%)、納指 24,800.05 (+1.3%)、道指 50,935.33 (+0.2%)；亞太 12/2 收盤日經 225 報 60,632.73 (+0.46%)、韓國 Kospi 5,400.89 (+2.2%)、上證 3,667.76 (+0.40%)、恒指 22,663 (-0.60%)；10Y 美債企穩 5.06%–5.07%、2Y 報 4.84%、30Y 報 5.42%（12 月加息 25bps 定價 >94%）；USD/JPY 徘徊 160.86–160.90。",
+      "wrap": "美股週四（12/3）收市分化：納指 +0.34% (24,773)、標普 +0.07% (7,406)、道指 -0.20% (51,157)。惟《華爾街日報》爆出 OpenAI 年化營收停滯於 $500 億（落後 Q4 目標 ~20%）後，週五風險偏好急轉直下：納指 100 期指盤前跌逾 2%、STOXX 600 跌 0.25%–0.43%；亞太全面插水，日經跌 2.7% 收 59,944.73（軟銀重挫近 10%）、KOSPI 急瀉 5.0% 至 5,241.55、A 股創業板挫 4.48%（兩市放量至 2.02 萬億元）、恒指四連跌 -1.17% 報 22,272.52。10Y 美債守 5.07%、DXY 衝破 105.1 創 21 個月新高、USD/JPY 徘徊 160.80–160.90；金價回吐 ~2.5% 至 $3,640 附近，BTC 續探 $50,000。",
       "list": [
         {
           "tag": "全球 1",
-          "title": "「奧馬哈先知」巴菲特辭世享年 96 歲，留萬億美元巴郡帝國與全球價值投資傳奇",
-          "sum": "巴郡證實巴菲特 12/1 辭世，Greg Abel 平穩接班；押注日本五大商社重塑日股長牛格局。",
+          "title": "《華爾街日報》爆 OpenAI 營收停滯 $500 億遜內部目標兩成，引爆全球 AI 與晶片股拋售",
+          "sum": "GPT-6.2 反響冷淡觸發軟銀盤中跌 10%、KOSPI 瀉 5%、納指 100 期指跌逾 2%；Kyle Rodda 警 AI 變現焦慮重燃。",
           "bullets": [
-            "巴郡證實傳奇投資人離世：巴郡（Berkshire Hathaway）於 12 月 1 日宣布前行政總裁兼主席華倫·巴菲特辭世，享年 96 歲。生前將瀕危紡織廠打造成市值 1.1 萬億美元商業帝國，辭世時淨資產達 1,580 億至 1,600 億美元，已於 2025 年底卸任 CEO 並於 2026 年 9 月卸任主席。",
-            "商界與接班人致敬：今年 1 月接任 CEO 的格雷格·阿貝爾（Greg Abel）讚揚其為「史上最偉大的投資者」；蘋果主席庫克（Tim Cook）致敬稱其「在眾人質疑時堅信蘋果」，蘋果為巴郡史上最賺錢股票持倉。",
-            "重塑日本商社與全球資本配置格局：巴菲特大舉押注日本五大商社被市場視為引爆本輪日經長牛的關鍵催化劑；其平穩交棒機制令巴郡營運與資本配置延續性備受機構肯定。"
-          ]
+            "GPT-6.2 反響平淡致營收失速：WSJ 披露 OpenAI 截至 11 月底年化營收約 $500 億，與兩個月前幾乎持平並落後 Q4 內部目標約 20%，受 GPT-6.2 市場反應冷淡及 Anthropic 等競爭拖累。",
+            "全球 AI 算力與代理股全線承壓：儘管 Q3 末握逾 $1,300 億現金緩衝，軟銀週五重挫高達 10%、日經跌 2.7%、KOSPI 急瀉 5.0%，美股盤前納指 100 期指跌逾 2%，CoreWeave、Nebius、IREN 及 NVDA/AMD/AVGO 齊跌。",
+            "分析師警示 AI 變現焦慮重燃：Capital.com 高級分析師 Kyle Rodda 指報導正呼應 10–11 月市場對「AI 商業化變現不如預期、資本開支軌跡趨平」的深層恐懼。"
+          ],
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-falling-behind-internal-revenue-target-report",
+          "ul": "Business Times / WSJ ↗"
         },
         {
           "tag": "全球 2",
-          "title": "黃仁勳國會閉門作證引發質疑、邁威爾盤前瀉 8%，特斯拉與 SpaceX 合併談判升溫",
-          "sum": "眾議員斥黃仁勳「故意盲視」；Tesla ($1.68T) 與 SpaceX ($1.87T) 委任五名董事評估合併。",
+          "title": "NSA 後量子加密警報重擊幣市創 FTX 後最大單日跌幅；網安巨頭飆升、C3.ai 撤財測崩 34.5%",
+          "sum": "八大科企聯署催促遷移 NIST PQC；BTC 暴跌 13.66% 續探 $50K、MSTR 挫 15.5% vs. PANW +14.21%。",
           "bullets": [
-            "英偉達國會聽證會風險發酵：納斯達克期貨盤前曾跌約 1%、Nvidia 挫近 2%。黃仁勳出席眾議院閉門質詢遭斥對晶片走私中國採「故意盲視（willful blindness）」態度；總法律顧問 Tim Teter 接力閉門質詢，並銜接參議院銀行委員會公開聽證會。",
-            "邁威爾重申大科企 AI 開支放緩挫股價：Marvell 儘管上季業績亮眼，但 CEO 提及大科企 AI 資本開支增速放緩，加上擬議 1,150 億美元收購 Lumentum 的監管不確定性，股價曾於盤前急挫約 8%。",
-            "特斯拉與 SpaceX 委任特別委員會評估合併：FT 與路透報導，Tesla（$1.68T，收 $424.46）與 SpaceX（$1.87T，收 $137.50）委任五名董事（Tesla 3 人、SpaceX 2 人）推進合併磋商；Wedbush 丹·艾夫斯估 2027 年底前合併機率達 80%–90%，基準估值 $475–$500。"
-          ]
+            "美當局與八大科企緊急呼籲遷移 PQC：FT 與 NYT 指 OpenAI/Anthropic 研究雖未攻破 RSA-2048，但促使 NSA、CISA 與亞馬遜、蘋果、Google、微軟、Cloudflare 等八大科企聯署催促遷移 NIST PQC；DoorDash 同日證實遭 AI 協助外泄。",
+            "比特幣兩日重挫逼近 $50,000、MSTR 爆四倍天量挫 15.5%：受約 36% BTC 地址脆弱憂慮及 Coinbase 紅色警報衝擊，BTC 週四暴跌 13.66%（爆倉逾 $10 億）、週五續挫 ~5% 探 $50K；MSTR 爆 9,310 萬股天量挫 15.49% 至 $70.96。",
+            "網安股狂飆與無能見度軟件股遭清倉：PANW 飆 14.21%、CSCO 漲 7.51%；反之 C3.ai 撤回 FY27 指引暴瀉 34.46%，DexCom 因 Medicare 給付疑慮挫 15.92%。"
+          ],
+          "url": "https://www.tradingview.com/news/cryptobriefing:0e4aecb77094b:0-bitcoin-falls-13-66-its-biggest-one-day-drop-since-ftx/",
+          "ul": "TradingView / FT ↗"
         },
         {
           "tag": "全球 3",
-          "title": "美國強勁數據推升 10 年期美債息穩守 5.06%+，現貨金一度失守 $3,600、布油逼近 $96",
-          "sum": "ISM 製造業 PMI 55.4、JOLTS 躍升至 774 萬鎖定下週加息 >94%；荷姆茲油輪遇襲推升原油。",
+          "title": "黃仁勳參院聽證會遭兩黨嚴厲質詢；美日財長緊急通話盯緊日圓、印度央行意外加息 50 基點",
+          "sum": "議員擬傳喚輝達董事會並於 12/17 質詢盧特尼克；片山皋月與貝森特緊急盯緊 160.90；RBI 爆冷加息至 6.00%。",
           "bullets": [
-            "就業與製造業數據鎖定下週聯儲加息：美國 11 月 ISM 製造業 PMI 報 55.4 勝預期、JOLTS 職位空缺躍升至 774 萬個（2024 年 5 月以來新高），推升 10Y 美債企穩 5.06%–5.07%（2Y 4.84%、30Y 5.42%），市場對加息 25bps 定價維持 94% 以上。",
-            "美元創 21 個月新高一度壓低金價：受高債息及美元攀上 21 個月高位拖累，現貨黃金 12/2 一度跌穿 $3,600 關口報 $3,595.41 (-0.34%)；Equiti 分析師提醒若 AI 股市波動再起須留意 $3,400 關鍵支撐。",
-            "荷姆茲襲擊推升油價：受荷姆茲海峽油輪遇襲及沙特能源設施受襲影響，WTI 曾連升兩日站上 $87/桶 (+4.5%)、布倫特原油逼近 $96/桶。"
-          ]
+            "黃仁勳公開致歉惟議員擬傳喚董事會：主席 Tim Scott 下令保存文件，議員稱法務長 Tim Teter 閉門證詞與黃仁勳「完全矛盾」，排期 12/17 質詢商務部長盧特尼克；NVDA 週四收跌 0.84%。",
+            "片山皋月與貝森特緊急線上通話盯緊 161 關口：面對 USD/JPY 逼近 160.80–160.90 心理防線，美日財長緊急會談承諾高度警惕與密切協調，隨時應對過度單邊波動。",
+            "印度央行意外加息 50 基點至 6.00%：RBI 行長 Sanjay Malhotra 週五爆冷加息 50 bps 並維持鷹派立場，壓抑突破 6% 上限的零售通脹。"
+          ],
+          "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+          "ul": "Japan Times / PBS ↗"
         },
         {
           "tag": "全球 4",
-          "title": "日圓跌穿 160.90 測試東京干預神經，日經連升至 60,632、韓股 Kospi 飆破 5,400",
-          "sum": "前日銀理事料 12 月加息、2027 見 2.25%；道富指關鍵在 1.75%+ 中性利率路徑。",
+          "title": "A 股放量至 2.02 萬億惟創業板重挫 4.48%、量子科技逆市漲停；港股四連跌、MINIMAX-W 飆逾 17%",
+          "sum": "A 股逾 4,900 股下跌、CPO/PCB 領跌，但量子科技掀漲停潮與茅台返 1,500；恒指收 22,272。",
           "bullets": [
-            "美日息差擴大令日圓承壓於 160 上方：受 10Y 美債息升穿 5% 帶動，USD/JPY 急升至 160.90 敏感關口；日本官員重申干預取決於波動速度及無序程度而非單一價位。",
-            "日銀 12 月加息路徑與中性利率成關鍵：前日銀執行理事前田榮治預期 12 月加息並於 2027 年將利率推升至 2.25%；道富環球指日圓能否止跌取決於日銀是否明確邁向 1.75%+ 中性利率。",
-            "日韓科技股領漲亞太主要市場：東京威力科創 (+5.9%)、愛德萬測試 (+5.7%) 領漲，日經 225 收漲 0.46% 報 60,632.73 點；韓國 Kospi 在 SK 海力士 (+5.1%) 與三星電子 (+2.7%) 推動下漲 2.2% 至 5,400.89 點。"
-          ]
+            "A 股算力硬體集體殺跌、量子加密與白酒逆市撐盤：上證跌 1.24%、深成指跌 3.03%、創業板挫 4.48%，成交 2.02 萬億；CPO 光通信與 PCB 領跌，但量子科技掀漲停潮、貴州茅台重返 1,500 元。",
+            "港股連跌四日失守 22,300 關、MINIMAX-W 逆市暴漲：疊加美眾院下週快速表決禁中國車至 2042 陰霾，恒指跌 1.17% 報 22,272.52（成交 2,554.3 億港元）；惟 MINIMAX-W 憑 2.74 萬億參數 M4 大模型逆市再飆逾 17%。"
+          ],
+          "url": "https://www.cls.cn/detail/2552939",
+          "ul": "財聯社 / 搜狐 ↗"
         },
         {
           "tag": "全球 5",
-          "title": "中港股市走勢分化：A 股科創 50 彈 1.9%、恒指跌 0.6% 報 22,663，傳監管窗口指導穩市",
-          "sum": "傳內地監管要求險資及量化避免大舉淨賣出；摩通料中央經濟工作會議前內房或現超跌反彈。",
+          "title": "美國 11 月非農決戰前美元衝 21 個月新高壓抑金價；波斯灣油運腰斬、美交易所籌備 23/5 交易",
+          "sum": "非農共識 +90K–92K、FOMC 加息 25bps 定價 ~91%；波斯灣出口腰斬至 902 萬桶；納指與紐交所籌備 23/5 全天候交易。",
           "bullets": [
-            "A 股國產晶片領漲、港股受科網拖累：上證綜指收漲 0.40% 至 3,667.76 點、深成指升 0.8%、科創 50 靠國產半導體彈 1.9%；港股恒指跌 0.6% 報 22,663 點、恒生科指跌 1.3%。",
-            "監管層傳窗口指導險資及量化基金穩市：彭博指內地監管機構近期向險資及量化對沖基金發出指導，要求避免大舉淨賣出股票；另新加坡 Megaspeed 涉逾 10 億美元英偉達算力消息與機械人出口限制壓抑本港科網。",
-            "內房憧憬經濟工作會議反彈：首 11 月百強房企銷售跌幅收窄，摩根大通料中央經濟工作會議前內房或現超跌反彈；分析師溫傑看恒指 22,500 支持、年底望 23,000–23,200。"
-          ]
+            "非農就業共識 +9 萬人成下週 FOMC 最後變數：市場等待美東 08:30 非農（共識 +90K–92K vs 前值 +165K、失業率 4.1%）；此前 ISM 服務業就業跌穿 50 至 48.9、初領失業金降至 18.1 萬（1969 年來最低），12/09 加息 25bps 定價約 91%。",
+            "強美元令金價回吐、波斯灣原油出口腰斬至 902 萬桶：DXY 破 105.1 令現貨金週五回吐 ~2.5% 至 $3,640 附近；荷姆茲海峽襲擊令波斯灣日均出口由 2,329 萬桶腰斬至 902 萬桶、美國 SPR 剩 2.705 億桶，托住布蘭特 $96.30。",
+            "納斯達克與紐交所籌備 23/5 全天候交易引發機構警戒：Nasdaq 與 NYSE Arca 準備推出每日 23 小時、每週 5 日股票交易，惟華爾街機構憂隔夜流動性不足與價差擴闊。"
+          ],
+          "url": "https://live.euronext.com/en/financial-news/round-clock-trading-looms-bringing-headaches-and-opportunities",
+          "ul": "Reuters / Investing ↗"
         }
       ]
     },
     "en": {
-      "wrap": "Sources: WSJ, Bloomberg Markets, Financial Times, MarketWatch, Cailian Press, HKET & Nikkei Asia. U.S. Dec 1 close: S&P 500 7,404.20 (+0.8%), Nasdaq 24,800.05 (+1.3%), Dow 50,935.33 (+0.2%). Asia Dec 2 close: Nikkei 225 60,632.73 (+0.46%), Kospi 5,400.89 (+2.2%), Shanghai 3,667.76 (+0.40%), HSI 22,663 (-0.60%). Treasuries: 2Y 4.84%, 10Y 5.06%–5.07%, 30Y 5.42% (>94% odds of a 25bps Dec Fed hike); USD/JPY 160.86–160.90.",
+      "wrap": "Wall Street closed mixed Thursday (Dec 3): Nasdaq +0.34% (24,773), S&P 500 +0.07% (7,406), Dow -0.20% (51,157). Risk sentiment soured sharply Friday (Dec 4) after WSJ reported OpenAI revenue stalled ~20% short of internal Q4 targets: Nasdaq 100 futures dropped >2% premarket, STOXX 600 fell 0.25%–0.43%, Nikkei slid 2.7% to 59,944.73 (SoftBank -10% intraday), KOSPI plunged 5.0% to 5,241.55, ChiNext sank 4.48% (RMB 2.02T turnover), and HSI fell 1.17% to 22,272.52 (4th loss). 10Y yield held 5.07%, DXY broke 105.1 (21-month high), USD/JPY hovered at 160.80–160.90, gold cooled ~2.5% to ~$3,640, and Bitcoin tested $50,000.",
       "list": [
         {
           "tag": "Global 1",
-          "title": "Warren Buffett, Legendary Investor and Architect of $1.1T Berkshire Hathaway, Dies at 96",
-          "sum": "Greg Abel leads smooth transition; Apple's Tim Cook pays tribute; Japan trading houses remain an enduring legacy.",
+          "title": "WSJ Reports OpenAI Revenue Stalled at $50B—20% Short of Internal Q4 Target—Sparking Global AI Rout",
+          "sum": "Lukewarm GPT-6.2 debut triggers SoftBank -10%, KOSPI -5%, and >2% drop in Nasdaq 100 futures.",
           "bullets": [
-            "End of an Era on Wall Street: Berkshire Hathaway announced Dec 1 that Warren Buffett died at 96, leaving a $1.1T conglomerate and a $158B–$160B fortune after stepping down as CEO at end-2025 and chair in Sept 2026.",
-            "Global Business Leaders Pay Tribute: Successor CEO Greg Abel called him 'the greatest investor of all time,' while Apple Chair Tim Cook praised Buffett for believing in Apple when skeptics doubted it.",
-            "Enduring Imprint on Global Markets: Beyond U.S. blue chips, Buffett's high-conviction bet on Japan's five major trading houses helped ignite the Nikkei's multi-year bull market."
-          ]
+            "GPT-6.2 Debut Slows Momentum: WSJ reported OpenAI ended Nov with ~$50B annualized revenue—virtually flat from two months earlier and ~20% behind internal Q4 goals amid Anthropic competition.",
+            "Global Tech, Neocloud & Chip Selloff: Despite a $130B+ cash cushion, SoftBank dropped up to 10%, Nikkei -2.7%, KOSPI -5.0%, and Nasdaq 100 futures fell >2% alongside CoreWeave, Nebius, IREN, NVDA, AMD, and AVGO.",
+            "Analyst Warning: Capital.com's Kyle Rodda said the report echoes Wall Street's October–November fears of weaker AI monetization and flatter capex trajectories."
+          ],
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-falling-behind-internal-revenue-target-report",
+          "ul": "Business Times / WSJ ↗"
         },
         {
           "tag": "Global 2",
-          "title": "Nasdaq Futures Slide as Congress Grills Nvidia CEO and Marvell Drops 8%; Tesla–SpaceX Merger Talks Advance",
-          "sum": "House lawmakers cite 'willful blindness'; five directors named to Tesla–SpaceX merger committees (80%–90% odds by 2027).",
+          "title": "NSA Post-Quantum Alert Triggers Worst Bitcoin Drop Since FTX; Cybersecurity Soars While C3.ai Plunges 34.5%",
+          "sum": "Federal agencies & 8 tech giants push NIST PQC migration; BTC -13.66% tests $50K, MSTR -15.5% vs PANW +14.21%.",
           "bullets": [
-            "Nvidia Faces 'Willful Blindness' Pushback on Capitol Hill: Lawmakers pushed back on Jensen Huang's closed-door House defense over China chip-smuggling allegations, followed by General Counsel Tim Teter's interview ahead of the public Senate Banking hearing.",
-            "Marvell Premarket Pullback on CapEx Pace & M&A Overhang: Despite strong results, Marvell initially fell ~8% premarket on big-tech CapEx pace comments and regulatory scrutiny around its $115B Lumentum acquisition.",
-            "Tesla & SpaceX Formalize Merger Committees: FT and Reuters reported Tesla ($1.68T) and SpaceX ($1.87T) appointed five directors to special merger committees; Wedbush's Dan Ives puts odds by end-2027 at 80%–90% with a $475–$500 baseline for Tesla."
-          ]
+            "Federal Agencies & Eight Tech Giants Push PQC Upgrade: NSA, CISA, White House, Amazon, Apple, Google, Microsoft, Cloudflare, Oracle, OpenAI, and Anthropic urged rapid NIST PQC migration; DoorDash confirmed an AI-assisted data breach.",
+            "Bitcoin Drops Toward $50K & MSTR Tumbles 15.5%: Fears over ~36% of BTC in vulnerable addresses sparked a 13.66% Thursday crash (>$1B liquidated) and Friday slide toward $50K; MSTR plunged 15.49% on 93.1M shares (>4x avg volume).",
+            "Sharp Software Divergence: PANW rallied 14.21% and CSCO rose 7.51% on PQC demand, while C3.ai plunged 34.46% on withdrawn FY27 guidance and DXCM fell 15.92%."
+          ],
+          "url": "https://www.tradingview.com/news/cryptobriefing:0e4aecb77094b:0-bitcoin-falls-13-66-its-biggest-one-day-drop-since-ftx/",
+          "ul": "TradingView / FT ↗"
         },
         {
           "tag": "Global 3",
-          "title": "Hot U.S. Data Keeps 10-Year Yield Above 5.06%; Gold Breaks $3,600 Before Rebound as Oil Climbs Near $96",
-          "sum": "ISM Manufacturing (55.4) and JOLTS (7.74M) lock in >94% Fed hike odds; Hormuz tanker attacks lift crude.",
+          "title": "Jensen Huang Faces Senate Grilling; Katayama & Bessent Hold Emergency Yen Call; RBI Delivers Surprise 50 bps Hike",
+          "sum": "Senators weigh Nvidia board subpoenas & Dec 17 Lutnick interview; U.S.–Japan coordinate near 161; RBI hikes to 6.00%.",
           "bullets": [
-            "Yields Surge on ISM & JOLTS: Hot 55.4 ISM Manufacturing PMI and JOLTS openings jumping to 7.74M (highest since May 2024) anchored the 10Y yield at 5.06%–5.07% with >94% odds of a 25bps Fed hike.",
-            "Gold Under Dollar Pressure: With DXY hitting a 21-month high, spot gold briefly broke $3,600 to $3,595.41/oz (-0.34%) before its subsequent Dec 3 breakout.",
-            "Hormuz Tanker Attacks Lift Crude: Tanker attacks in the Strait of Hormuz and strikes on Saudi energy sites pushed WTI above $87/bbl (+4.5%) and Brent near $96/bbl."
-          ]
+            "Senate Warns of Board Subpoenas for Nvidia: Chair Tim Scott ordered record preservation as lawmakers cited 'absolute' contradictions with GC Tim Teter's closed testimony ahead of Commerce Secretary Lutnick's Dec 17 interview (NVDA -0.84% Thu).",
+            "Japan–U.S. Emergency FX Coordination Near 161: Finance Minister Satsuki Katayama and Treasury Secretary Scott Bessent pledged high vigilance and readiness against excessive one-sided FX moves.",
+            "RBI Surprises With 50 bps Hike to 6.00%: Governor Sanjay Malhotra delivered an outsized 50 bps repo hike with a hawkish bias after headline inflation breached 6%."
+          ],
+          "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+          "ul": "Japan Times / PBS ↗"
         },
         {
           "tag": "Global 4",
-          "title": "Yen Breaches 160.90 Red Line Testing Tokyo as Nikkei Reaches 60,632 and Kospi Tops 5,400",
-          "sum": "Ex-BOJ executive director sees 2.25% rate in 2027; State Street stresses 1.75%+ neutral rate clarity.",
+          "title": "China's ChiNext Sinks 4.48% on RMB 2.02T Turnover While Quantum Plays Hit Limit-Up; Hang Seng Logs 4th Loss",
+          "sum": "Over 4,900 A-shares fall on AI hardware rout while quantum stocks limit-up; HSI slips to 22,272 as MINIMAX-W jumps 17%+.",
           "bullets": [
-            "Weak Yen Tests Intervention Threshold: USD/JPY jumped to 160.90 as U.S. 10Y yields topped 5%, with Japanese officials stressing that speed and disorderliness dictate intervention.",
-            "BOJ Hike Path & Terminal Rate Debate: Former BOJ executive director Eiji Maeda expects a Dec hike and 2.25% policy rate in 2027; State Street noted yen stabilization requires commitment to ~1.75%+ neutral midpoint.",
-            "North Asian Chipmakers Extend Gains: Tokyo Electron (+5.9%) and Advantest (+5.7%) lifted Nikkei 225 (+0.46% to 60,632.73), while SK Hynix (+5.1%) and Samsung (+2.7%) drove Kospi up 2.2% to 5,400.89."
-          ]
+            "A-Share Hardware Rout vs. Quantum Rally: Shanghai -1.24%, Shenzhen -3.03%, ChiNext -4.48% on RMB 2.02T turnover as CPO and PCB stocks fell, while quantum-tech stocks hit daily limit-ups and Kweichow Moutai reclaimed RMB 1,500.",
+            "Hang Seng Falls to 22,272; MINIMAX-W Jumps 17%+: Weighed by AI selling and next week's U.S. House vote on banning Chinese vehicles through 2042, HSI fell 1.17% (HK$255.43B turnover), while MINIMAX-W surged 17%+ on its 2.74T-parameter M4 model."
+          ],
+          "url": "https://www.cls.cn/detail/2552939",
+          "ul": "Cailian Press ↗"
         },
         {
           "tag": "Global 5",
-          "title": "Greater China Diverges: STAR 50 Gains 1.9% as Hang Seng Slips to 22,663 Amid Window Guidance",
-          "sum": "Regulators guide insurers and quants to curb heavy net selling; JPMorgan flags pre-CEWC property bounce.",
+          "title": "Dollar Hits 21-Month High Ahead of U.S. Payrolls; Persian Gulf Oil Exports Halve; Exchanges Prep 23/5 Trading",
+          "sum": "NFP consensus +90K–92K before ~91% priced Fed hike; Hormuz crunch cuts Gulf exports to 9.02M bpd; 23/5 equity trading looms.",
           "bullets": [
-            "Domestic Chips Lift A-Shares While HK Tech Lags: Shanghai Composite gained 0.40% to 3,667.76 and STAR 50 rose 1.9%, while Hang Seng fell 0.6% to 22,663 (HSTECH -1.3%).",
-            "Beijing Guides Institutions: Bloomberg reported Chinese regulators instructed insurers and quant funds to avoid large net equity sales; HK tech weighed by Singapore Megaspeed compute reports and robotics export curbs.",
-            "Property & Policy Watch Ahead of CEWC: Narrowing top-100 developer sales declines prompted JPMorgan to flag oversold property rebound potential ahead of the Central Economic Work Conference."
-          ]
+            "November NFP Consensus at +90K–92K Before Dec 9 FOMC: ISM Services Employment contracted to 48.9 while initial jobless claims dropped to 181K (lowest since 1969), leaving ~91% odds of a 25 bps Fed hike next Wednesday.",
+            "Strong DXY Cools Gold as Hormuz Disruptions Keep Brent Near $96: DXY above 105.1 pushed gold down ~2.5% toward $3,640; Hormuz attacks cut Persian Gulf exports from 23.29M to 9.02M bpd as U.S. SPR fell to 270.5M barrels.",
+            "Nasdaq & NYSE Arca Prepare 23/5 Trading Rollout: U.S. exchanges plan 23-hour, 5-day equity trading despite institutional concerns over thin overnight liquidity and wider spreads."
+          ],
+          "url": "https://live.euronext.com/en/financial-news/round-clock-trading-looms-bringing-headaches-and-opportunities",
+          "ul": "Reuters / Investing ↗"
         }
       ]
     }

@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>每日財經情報總匯｜Web Story Hub</title>
+<meta name="description" content="每日 09:00 HKT 自動更新：全球財經頭條、深度市場分析、廣東話總結拆局、COT 26 週極端倉位、正負面影響矩陣與未來 7 日累積追蹤清單。" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8fafc" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1120" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="財經情報總匯" />
+<meta name="mobile-web-app-capable" content="yes" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png" />
+<style>
+  :root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --soft: #f1f5f9;
+    --border: #cbd5e1;
+    --border-subtle: #e2e8f0;
+    --fg: #0f172a;
+    --muted: #475569;
+    --primary: #1d4ed8;
+    --primary-hover: #1e40af;
+    --primary-fg: #ffffff;
+    --link: #1d4ed8;
+    --pos: #15803d;
+    --pos-bg: #dcfce7;
+    --neg: #b91c1c;
+    --neg-bg: #fee2e2;
+    --mix: #b45309;
+    --mix-bg: #fef3c7;
+    --info: #0369a1;
+    --info-bg: #e0f2fe;
+    --neon: #0f766e;
+    --neon-bg: #ccfbf1;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.12);
+    --reader: 17px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b1120;
+      --card: #111827;
+      --soft: #1e293b;
+      --border: #334155;
+      --border-subtle: #1f2937;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --primary-fg: #ffffff;
+      --link: #60a5fa;
+      --pos: #4ade80;
+      --pos-bg: rgba(34, 197, 94, 0.16);
+      --neg: #f87171;
+      --neg-bg: rgba(239, 68, 68, 0.16);
+      --mix: #fbbf24;
+      --mix-bg: rgba(245, 158, 11, 0.16);
+      --info: #38bdf8;
+      --info-bg: rgba(56, 189, 248, 0.16);
+      --neon: #2dd4bf;
+      --neon-bg: rgba(45, 212, 191, 0.16);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.55);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b1120;
+    --card: #111827;
+    --soft: #1e293b;
+    --border: #334155;
+    --border-subtle: #1f2937;
+    --fg: #f8fafc;
+    --muted: #94a3b8;
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --primary-fg: #ffffff;
+    --link: #60a5fa;
+    --pos: #4ade80;
+    --pos-bg: rgba(34, 197, 94, 0.16);
+    --neg: #f87171;
+    --neg-bg: rgba(239, 68, 68, 0.16);
+    --mix: #fbbf24;
+    --mix-bg: rgba(245, 158, 11, 0.16);
+    --info: #38bdf8;
+    --info-bg: rgba(56, 189, 248, 0.16);
+    --neon: #2dd4bf;
+    --neon-bg: rgba(45, 212, 191, 0.16);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.55);
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  button { font-family: inherit; cursor: pointer; }
+  button:focus-visible, a:focus-visible, input:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  .wrap {
+    max-width: 1260px;
+    margin: 0 auto;
+    padding: 0 max(14px, env(safe-area-inset-left, 14px));
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: calc(10px + env(safe-area-inset-top, 0px)) 0 10px;
+    box-shadow: var(--shadow-sm);
+  }
+  .hdr-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+  .logo {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    background: linear-gradient(160deg, #0c1e4a 0%, #1d4ed8 100%);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 17px;
+    line-height: 1;
+    position: relative;
+    box-shadow: 0 2px 6px rgba(29, 78, 216, 0.28);
+  }
+  .logo::after {
+    content: "";
+    width: 18px;
+    height: 2.5px;
+    border-radius: 99px;
+    background: #fbbf24;
+    margin-top: 2px;
+  }
+  .brand-sub {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 600;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .brand-title {
+    font-size: 17px;
+    font-weight: 900;
+    margin: 1px 0 0;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+  .status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--pos);
+    vertical-align: middle;
+  }
+  .status-dot.offline { background: var(--mix); }
+
+  .ctrl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--fg);
+    border-radius: 9px;
+    padding: 7px 11px;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 36px;
+    transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+    text-decoration: none;
+  }
+  .btn:hover { border-color: var(--primary); text-decoration: none; }
+  .btn:active { transform: scale(0.98); }
+  .btn-primary {
+    background: var(--primary);
+    color: var(--primary-fg);
+    border-color: var(--primary);
+  }
+  .btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; min-height: 32px; }
+  .seg {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    background: var(--card);
+    border-radius: 9px;
+    padding: 2px;
+  }
+  .seg button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 5px 9px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 800;
+    min-height: 30px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  .seg button.active { background: var(--primary); color: var(--primary-fg); }
+
+  nav.tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 10px 0 2px;
+    scrollbar-width: none;
+  }
+  nav.tabs::-webkit-scrollbar { display: none; }
+  nav.tabs button {
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+    border-radius: 10px;
+    padding: 9px 14px;
+    font-size: 14px;
+    font-weight: 800;
+    min-height: 40px;
+    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+  }
+  nav.tabs button:hover { border-color: var(--primary); color: var(--fg); }
+  nav.tabs button.active {
+    background: var(--primary);
+    color: var(--primary-fg);
+    border-color: var(--primary);
+  }
+
+  .tape {
+    background: var(--soft);
+    border-bottom: 1px solid var(--border);
+    padding: 8px 0;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .tape-inner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  .tape-inner::-webkit-scrollbar { display: none; }
+  .tape-sep { color: var(--border); font-weight: 400; }
+
+  .c-pos { color: var(--pos); }
+  .c-neg { color: var(--neg); }
+  .c-mix { color: var(--mix); }
+  .c-info { color: var(--info); }
+  .c-neon { color: var(--neon); }
+
+  main { padding: 18px 0 56px; }
+  .section { display: block; }
+  .hidden { display: none !important; }
+  .stack { display: flex; flex-direction: column; gap: 20px; }
+
+  .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: start; }
+  @media (min-width: 980px) { .grid-3 { grid-template-columns: 1fr 1fr 1fr; } }
+  .grid-2 { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 760px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
+  .grid-cot { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  @media (min-width: 760px) { .grid-cot { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 1024px) { .grid-cot { grid-template-columns: repeat(6, 1fr); } }
+
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: var(--shadow-sm);
+  }
+  .panel-accent { border: 2px solid var(--primary); }
+  .panel-hdr {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+  }
+  .h2 { font-size: 20px; font-weight: 900; margin: 4px 0 0; line-height: 1.32; letter-spacing: -0.01em; }
+  .h3 { font-size: 17px; font-weight: 800; margin: 4px 0 0; line-height: 1.35; }
+  .sub { font-size: 13px; color: var(--muted); margin: 4px 0 0; line-height: 1.5; }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 999px;
+    line-height: 1.3;
+  }
+  .p-pos { background: var(--pos-bg); color: var(--pos); }
+  .p-neg { background: var(--neg-bg); color: var(--neg); }
+  .p-mix { background: var(--mix-bg); color: var(--mix); }
+  .p-info { background: var(--info-bg); color: var(--info); }
+  .p-neon { background: var(--neon-bg); color: var(--neon); }
+
+  .hcard {
+    background: var(--soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+  }
+  .hcard:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-sm);
+  }
+  .hcard.static { cursor: default; }
+  .hcard.static:hover { box-shadow: none; }
+  .hcard.selected { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
+  .hcard-title { font-size: 16px; font-weight: 800; margin: 8px 0 6px; line-height: 1.42; color: var(--fg); }
+  .hcard-desc { font-size: 14px; color: var(--muted); margin: 0; line-height: 1.62; }
+  .row-between { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+  .more-btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--soft);
+    color: var(--fg);
+    font-size: 14px;
+    font-weight: 800;
+    min-height: 42px;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .more-btn:hover { border-color: var(--primary); }
+
+  .reader { font-size: var(--reader); line-height: 1.85; }
+  .reader p { margin: 10px 0; }
+  .reader ul { padding-left: 20px; margin: 10px 0; }
+  .reader li { margin-bottom: 11px; }
+
+  .bar-bg {
+    width: 100%;
+    height: 9px;
+    border-radius: 999px;
+    background: var(--border);
+    overflow: hidden;
+    margin: 7px 0;
+  }
+  .bar-fg { height: 100%; border-radius: 999px; transition: width 0.35s ease; }
+
+  .cot-meta {
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px dashed var(--border);
+    font-size: 11.5px;
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    line-height: 1.45;
+  }
+
+  .exec-box {
+    background: var(--soft);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+  }
+
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
+  th {
+    text-align: left;
+    padding: 10px 8px;
+    border-bottom: 2px solid var(--border);
+    color: var(--muted);
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  td {
+    padding: 12px 8px;
+    border-bottom: 1px solid var(--border-subtle);
+    vertical-align: top;
+    line-height: 1.58;
+  }
+  tbody tr:hover { background: var(--soft); }
+
+  .input-search {
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--fg);
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-size: 14px;
+    min-height: 38px;
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .ticker-line {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--pos);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    word-break: break-word;
+  }
+
+  /* Bottom Sheet on Mobile / Centered Modal on Desktop */
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: rgba(2, 6, 23, 0.72);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0;
+  }
+  @media (min-width: 640px) {
+    .modal-bg { align-items: center; padding: 20px; }
+  }
+  .modal-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    width: 100%;
+    max-width: 840px;
+    max-height: 90vh;
+    border-radius: 18px 18px 0 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-md);
+  }
+  @media (min-width: 640px) {
+    .modal-card { border-radius: 18px; }
+  }
+  .modal-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px 18px;
+    background: var(--soft);
+    border-bottom: 1px solid var(--border);
+  }
+  .modal-body {
+    padding: 18px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  pre.prompt-box {
+    background: var(--soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+    line-height: 1.62;
+    color: var(--fg);
+  }
+
+  .toast {
+    position: fixed;
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 80;
+    background: var(--primary);
+    color: var(--primary-fg);
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 800;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    max-width: 92vw;
+    text-align: center;
+  }
+
+  .loading-box {
+    text-align: center;
+    padding: 48px 16px;
+    color: var(--muted);
+    font-weight: 700;
+  }
+
+  footer.site-foot {
+    border-top: 1px solid var(--border-subtle);
+    padding: 18px 0 28px;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  .spin { display: inline-block; animation: spin 0.8s linear infinite; }
+  @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="hdr-top">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">財</div>
+        <div style="min-width:0">
+          <div class="brand-sub">
+            <span id="net-dot" class="status-dot" title="連線狀態"></span>
+            <span id="hdr-meta">載入最新情報中…</span>
+          </div>
+          <h1 class="brand-title">每日財經情報總匯 · Web Story Hub</h1>
+        </div>
+      </div>
+      <div class="ctrl-row">
+        <button class="btn btn-primary" id="btn-install" onclick="handleInstall()" title="安裝為桌面或主畫面 App">📲 安裝 App</button>
+        <button class="btn" id="btn-refresh" onclick="refreshData()" title="立即重新讀取最新 data/latest.json"><span id="ref-ico">🔄</span> 更新</button>
+        <a class="btn" id="btn-notion" href="https://app.notion.com/p/42ccc99481ff814c8bddc42fa8fd7dcb?pvs=204" target="_blank" rel="noopener">🌐 Notion ↗</a>
+        <button class="btn" onclick="toggleTheme()" id="theme-btn" aria-label="切換日夜模式">🌗 日/夜</button>
+        <div class="seg" role="group" aria-label="閱讀字體大小">
+          <button onclick="setFS(15.5,'fs1')" id="fs1">A-</button>
+          <button onclick="setFS(17,'fs2')" id="fs2" class="active">A</button>
+          <button onclick="setFS(20,'fs3')" id="fs3">A+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Left to Right: Hub | Step 1 | Step 2 | Step 3 -->
+    <nav class="tabs" aria-label="主頁導覽">
+      <button onclick="go('hub')" id="t-hub" class="active">頭版總覽</button>
+      <button onclick="go('step1')" id="t-step1">Step 1｜Daily Global News</button>
+      <button onclick="go('step2')" id="t-step2">Step 2｜Daily Financial Analysis</button>
+      <button onclick="go('step3')" id="t-step3">Step 3｜每日財經總結拆局</button>
+    </nav>
+  </div>
+</header>
+
+<div class="tape" aria-label="市場即時數據條">
+  <div class="wrap tape-inner" id="tape-inner">
+    <span>正在載入市場報價…</span>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="loading-state" class="loading-box">正在讀取每日最新情報（data/latest.json）…</div>
+  <div id="error-state" class="panel hidden" style="text-align:center">
+    <h2 class="h2">無法讀取 data/latest.json</h2>
+    <p class="sub" id="error-msg">請檢查網路連線後重試。</p>
+    <button class="btn btn-primary" style="margin-top:12px" onclick="refreshData()">🔄 重新載入</button>
+  </div>
+
+  <!-- VIEW 1: HEADLINE HUB (LEFT->RIGHT: STEP 1 -> STEP 2 -> STEP 3) -->
+  <section id="v-hub" class="section hidden stack">
+    <div class="row-between">
+      <div>
+        <h2 class="h2" style="margin:0">今日頭條總覽（左至右：Step 1 → Step 2 → Step 3）</h2>
+        <p class="sub">純文字大字體速讀 · 點擊任何頭條頁內直讀全文（Step 1 &amp; 2 支援繁中／英文即時切換）</p>
+      </div>
+      <div class="ctrl-row">
+        <button class="btn" onclick="toggleAllCols()" id="btn-all-hl">展開全部</button>
+        <button class="btn" onclick="toggleNeon()" id="btn-neon-toggle">✨ Neon 研究：<span id="neon-lbl" class="c-neon">顯示</span></button>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <!-- LEFT: STEP 1 -->
+      <div class="panel">
+        <div class="panel-hdr">
+          <div>
+            <span class="pill p-info">STEP 1 · 全球新聞</span>
+            <h3 class="h3">Daily Global News</h3>
+          </div>
+          <button class="btn btn-sm" onclick="go('step1')">全文 →</button>
+        </div>
+        <div id="col-s1" class="stack" style="gap:10px"></div>
+        <button class="more-btn" id="m-s1" onclick="toggleCol('s1')"></button>
+      </div>
+
+      <!-- CENTER: STEP 2 -->
+      <div class="panel">
+        <div class="panel-hdr">
+          <div>
+            <span class="pill p-mix">STEP 2 · 深度分析</span>
+            <h3 class="h3">Daily Financial Analysis</h3>
+          </div>
+          <button class="btn btn-sm" onclick="go('step2')">全文 →</button>
+        </div>
+        <div id="col-s2" class="stack" style="gap:10px"></div>
+        <button class="more-btn" id="m-s2" onclick="toggleCol('s2')"></button>
+      </div>
+
+      <!-- RIGHT: STEP 3 -->
+      <div class="panel panel-accent">
+        <div class="panel-hdr">
+          <div>
+            <span class="pill p-pos">STEP 3 · 核心拆局</span>
+            <h3 class="h3">每日財經總結拆局</h3>
+          </div>
+          <button class="btn btn-sm" onclick="go('step3')">儀表板 →</button>
+        </div>
+        <div id="col-s3" class="stack" style="gap:10px"></div>
+        <button class="more-btn" id="m-s3" onclick="toggleCol('s3')"></button>
+      </div>
+    </div>
+
+    <!-- ROLLING 7-DAY WATCHLIST -->
+    <div class="panel">
+      <div class="panel-hdr">
+        <div>
+          <div class="ctrl-row" style="gap:6px">
+            <span class="pill p-info">每日累積建立 · 僅過期自動取消</span>
+            <a id="wl-ledger-link" class="pill p-pos" href="https://drive.google.com/file/d/1CMHVW4pD4EgGiliXfkmKenbz836-cssZ/view" target="_blank" rel="noopener">Drive 帳本同步 ↗</a>
+          </div>
+          <h2 class="h2" id="wl-heading">未來 7 日累積追蹤清單 (Rolling 7-Day Watchlist)</h2>
+          <p class="sub">勾選或點擊項目一鍵生成追蹤排程指令（同步自 Google Drive 7-Day Watchlist Ledger.json，僅 event_date &lt; 今日之過期項目才會自動移出）</p>
+        </div>
+        <button class="btn btn-primary" onclick="bulkSchedule()">⏰ 批次建立排程 (<span id="wl-sel">0</span>)</button>
+      </div>
+      <div id="wl-grid" class="grid-2"></div>
+    </div>
+
+    <!-- GEMINI NEON DEEP RESEARCH -->
+    <div id="neon-box" class="panel panel-accent">
+      <div class="panel-hdr">
+        <div>
+          <span class="pill p-neon">✨ Gemini (Neon) 延伸深度研究專題</span>
+          <h2 class="h2">點擊專題即交由 Gemini (Neon) 深度跟進</h2>
+          <p class="sub">內置專屬高階研究 Prompt，點擊即複製並直連 gemini.google.com/app 啟動</p>
+        </div>
+        <button class="btn btn-sm" onclick="toggleNeon()">收合 ✕</button>
+      </div>
+      <div id="neon-grid" class="grid-2"></div>
+    </div>
+
+    <!-- COT QUICK STRIP -->
+    <div class="panel">
+      <div class="panel-hdr" style="margin-bottom:12px">
+        <div>
+          <h3 class="h3" style="margin:0" id="hub-cot-title">COT 商業大戶 26 週極端倉位速覽</h3>
+          <p class="sub" id="hub-cot-sub"></p>
+        </div>
+        <button class="btn btn-sm" onclick="go('step3', 'matrix-panel')">完整影響矩陣 →</button>
+      </div>
+      <div id="hub-cot" class="grid-cot"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: STEP 1 FULL WEB STORIES -->
+  <section id="v-step1" class="section hidden stack">
+    <div class="panel">
+      <div class="row-between">
+        <div>
+          <span class="pill p-info">Step 1 · Web Story 全文版</span>
+          <h2 class="h2" id="s1-title">Daily Global Financial Briefing</h2>
+        </div>
+        <div class="ctrl-row">
+          <div class="seg" role="group" aria-label="Step 1 語言切換">
+            <button onclick="setLang('s1','zh')" id="s1-zh" class="active">繁中</button>
+            <button onclick="setLang('s1','en')" id="s1-en">EN</button>
+          </div>
+          <a class="btn" id="s1-src-link" href="#" target="_blank" rel="noopener">原檔 ↗</a>
+        </div>
+      </div>
+    </div>
+    <div id="s1-body" class="stack"></div>
+  </section>
+
+  <!-- VIEW 3: STEP 2 FULL WEB STORIES -->
+  <section id="v-step2" class="section hidden stack">
+    <div class="panel">
+      <div class="row-between">
+        <div>
+          <span class="pill p-mix">Step 2 · Web Story 全文版</span>
+          <h2 class="h2" id="s2-title">Daily Financial Analysis</h2>
+        </div>
+        <div class="ctrl-row">
+          <div class="seg" role="group" aria-label="Step 2 語言切換">
+            <button onclick="setLang('s2','zh')" id="s2-zh" class="active">繁中</button>
+            <button onclick="setLang('s2','en')" id="s2-en">EN</button>
+          </div>
+          <a class="btn" id="s2-src-link" href="#" target="_blank" rel="noopener">原檔 ↗</a>
+        </div>
+      </div>
+    </div>
+    <div id="s2-body" class="stack"></div>
+  </section>
+
+  <!-- VIEW 4: STEP 3 FULL CANTONESE REPORT + COT + FILTERABLE MATRIX -->
+  <section id="v-step3" class="section hidden stack">
+    <div class="panel">
+      <div class="panel-hdr">
+        <div>
+          <span class="pill p-pos">Step 3 · 繁體廣東話完整拆局</span>
+          <h2 class="h2" id="s3-title">每日財經總結拆局 (News Follow-Up Analysis)</h2>
+          <p class="sub" id="s3-sub">第一性原理 (First Principles) × 第二層思維 (Second-Level Thinking)</p>
+        </div>
+        <a class="btn" id="s3-src-link" href="#" target="_blank" rel="noopener">Google Doc ↗</a>
+      </div>
+      <div id="s3-exec" class="exec-box reader"></div>
+      <div id="s3-prose" class="stack reader"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-hdr">
+        <div>
+          <span class="pill p-info">Williams 26 週商業大戶分位</span>
+          <h3 class="h3" id="s3-cot-title">COT 商業大戶 26 週極端倉位雷達</h3>
+          <p class="sub" id="s3-cot-sub"></p>
+        </div>
+        <a class="btn btn-sm" id="cot-src-link" href="#" target="_blank" rel="noopener">COT 原檔 ↗</a>
+      </div>
+      <div id="s3-cot" class="grid-cot"></div>
+      <div id="s3-cot-extra" class="sub" style="margin-top:12px;line-height:1.65"></div>
+    </div>
+
+    <div class="panel" id="matrix-panel">
+      <div class="panel-hdr" style="flex-direction:column;align-items:stretch">
+        <div class="row-between">
+          <div>
+            <h3 class="h3" style="margin:0">正負面影響矩陣（板塊 · 行業 · 個股）</h3>
+            <p class="sub" id="m-count"></p>
+          </div>
+          <input id="m-search" class="input-search" type="search" oninput="renderMatrix()" placeholder="搜尋 Ticker 如 MU, PANW, 金, OpenAI..." aria-label="搜尋影響矩陣" />
+        </div>
+        <div class="ctrl-row" style="margin-top:8px">
+          <button class="btn btn-primary btn-sm" id="mf-all" onclick="setMF('all')">全部</button>
+          <button class="btn btn-sm" id="mf-pos" onclick="setMF('pos')">受惠 +</button>
+          <button class="btn btn-sm" id="mf-neg" onclick="setMF('neg')">受壓 -</button>
+          <button class="btn btn-sm" id="mf-mix" onclick="setMF('mix')">分化 ±</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>層級</th>
+              <th>標的</th>
+              <th>方向</th>
+              <th>第一性原理驅動</th>
+              <th>第二層思維傳導</th>
+            </tr>
+          </thead>
+          <tbody id="m-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    每日財經情報總匯 Web Story Hub · GitHub Pages PWA（零外部 CDN · 離線快取支援）· 僅供研究及資訊參考，不構成投資建議。
+  </div>
+</footer>
+
+<!-- In-Page Reader & Action Modal -->
+<div id="modal" class="modal-bg hidden" role="dialog" aria-modal="true" onclick="if(event.target===this) closeModal()">
+  <div class="modal-card">
+    <div class="modal-top">
+      <div id="m-tag" style="font-size:13px;font-weight:800;color:var(--info)"></div>
+      <div class="ctrl-row" id="m-top-actions">
+        <button class="btn btn-sm" onclick="closeModal()">關閉 ✕</button>
+      </div>
+    </div>
+    <div id="m-body" class="modal-body reader"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+<script>
+'use strict';
+
+let DATA = null;
+const exp = { s1: false, s2: false, s3: false };
+const langState = { s1: 'zh', s2: 'zh' };
+const selWL = new Set();
+let mf = 'all';
+let neonOn = localStorage.getItem('dfh_neon') !== '0';
+let deferredPrompt = null;
+let activeView = 'hub';
+
+const esc = (s) => String(s == null ? '' : s)
+  .replace(/&/g, '&amp;')
+  .replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;');
+
+const toast = (msg) => {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.remove('hidden');
+  clearTimeout(window._tt);
+  window._tt = setTimeout(() => el.classList.add('hidden'), 2800);
+};
+
+const copyStr = (txt, msg) => {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt)
+      .then(() => toast(msg || '已複製！'))
+      .catch(() => fallbackCopy(txt, msg));
+  } else {
+    fallbackCopy(txt, msg);
+  }
+};
+
+function fallbackCopy(txt, msg) {
+  const ta = document.createElement('textarea');
+  ta.value = txt;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); toast(msg || '已複製！'); } catch (_) { toast('請手動複製內容'); }
+  ta.remove();
+}
+
+// Theme & Font Persistence
+(function initPrefs() {
+  const savedTheme = localStorage.getItem('dfh_theme');
+  if (savedTheme === 'dark' || savedTheme === 'light') {
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  }
+  const savedFS = localStorage.getItem('dfh_fs');
+  const savedFSId = localStorage.getItem('dfh_fs_id');
+  if (savedFS && savedFSId && document.getElementById(savedFSId)) {
+    setFS(parseFloat(savedFS), savedFSId, true);
+  }
+})();
+
+function toggleTheme() {
+  const attr = document.documentElement.getAttribute('data-theme');
+  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const isDark = attr ? attr === 'dark' : prefersDark;
+  const next = isDark ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  localStorage.setItem('dfh_theme', next);
+  toast(next === 'dark' ? '已切換深色模式' : '已切換淺色模式');
+}
+
+function setFS(px, id, silent) {
+  document.documentElement.style.setProperty('--reader', px + 'px');
+  ['fs1', 'fs2', 'fs3'].forEach((k) => {
+    const btn = document.getElementById(k);
+    if (btn) btn.classList.toggle('active', k === id);
+  });
+  localStorage.setItem('dfh_fs', String(px));
+  localStorage.setItem('dfh_fs_id', id);
+  if (!silent) toast('字體大小已調整');
+}
+
+function go(v, scrollTargetId) {
+  if (!['hub', 'step1', 'step2', 'step3'].includes(v)) v = 'hub';
+  activeView = v;
+  ['hub', 'step1', 'step2', 'step3'].forEach((k) => {
+    document.getElementById('v-' + k).classList.toggle('hidden', k !== v);
+    document.getElementById('t-' + k).classList.toggle('active', k === v);
+  });
+  if (location.hash !== '#' + v) {
+    history.replaceState(null, '', '#' + v);
+  }
+  if (scrollTargetId) {
+    setTimeout(() => {
+      const el = document.getElementById(scrollTargetId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+  } else {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
+function toggleNeon() {
+  neonOn = !neonOn;
+  localStorage.setItem('dfh_neon', neonOn ? '1' : '0');
+  applyNeonState();
+}
+
+function applyNeonState() {
+  document.getElementById('neon-box').classList.toggle('hidden', !neonOn);
+  document.getElementById('neon-lbl').textContent = neonOn ? '顯示' : '隱藏';
+}
+
+// HKT Date helper for rolling 7-day watchlist auto-expiry
+function getTodayHKT() {
+  try {
+    const parts = new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'Asia/Hong_Kong',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit'
+    }).formatToParts(new Date());
+    const map = {};
+    parts.forEach((p) => { map[p.type] = p.value; });
+    return `${map.year}-${map.month}-${map.day}`;
+  } catch (_) {
+    return new Date().toISOString().slice(0, 10);
+  }
+}
+
+function getActiveWatchlist() {
+  if (!DATA || !DATA.watchlist || !Array.isArray(DATA.watchlist.items)) return [];
+  const today = getTodayHKT();
+  // Remove ONLY expired items where event_date < today (HKT)
+  // If user views on a device clock earlier than data.date, keep all items >= data.date
+  const cutoff = today >= (DATA.date || '') ? today : (DATA.date || today);
+  return DATA.watchlist.items
+    .filter((item) => (item.event_date || '') >= cutoff)
+    .sort((a, b) => (a.event_date || '').localeCompare(b.event_date || ''));
+}
+
+function toneClass(tone) {
+  if (tone === 'pos') return 'c-pos';
+  if (tone === 'neg') return 'c-neg';
+  if (tone === 'mix') return 'c-mix';
+  if (tone === 'info') return 'c-info';
+  return 'c-neon';
+}
+
+function toneVar(tone) {
+  if (tone === 'pos') return 'var(--pos)';
+  if (tone === 'neg') return 'var(--neg)';
+  if (tone === 'mix') return 'var(--mix)';
+  return 'var(--info)';
+}
+
+function renderAll() {
+  if (!DATA) return;
+  document.title = `每日財經情報總匯｜Web Story Hub (${DATA.date})`;
+  const onlineLabel = navigator.onLine ? '在線' : '離線快取';
+  document.getElementById('hdr-meta').textContent =
+    `${DATA.date} · 更新 ${DATA.updated_at_hkt || '09:00 HKT'} · ${onlineLabel}`;
+
+  if (DATA.notion_url) {
+    document.getElementById('btn-notion').href = DATA.notion_url;
+  }
+
+  // Tape
+  document.getElementById('tape-inner').innerHTML = (DATA.tape || []).map((t, i) => `
+    ${i > 0 ? '<span class="tape-sep">·</span>' : ''}
+    <span>${esc(t.label)} <span class="${toneClass(t.tone)}">${esc(t.value)}</span></span>
+  `).join('');
+
+  // Source Links & Titles
+  const src = DATA.sources || {};
+  document.getElementById('s1-title').textContent = (DATA.step1 && DATA.step1.subtitle) || 'Daily Global Financial Briefing';
+  document.getElementById('s2-title').textContent = (DATA.step2 && DATA.step2.subtitle) || 'Daily Financial Analysis';
+  document.getElementById('s3-title').textContent = (DATA.step3 && DATA.step3.title) || '每日財經總結拆局';
+  document.getElementById('s3-sub').textContent = (DATA.step3 && DATA.step3.subtitle) || '第一性原理 × 第二層思維';
+  if (src.step1 && src.step1.url) document.getElementById('s1-src-link').href = src.step1.url;
+  if (src.step2 && src.step2.url) document.getElementById('s2-src-link').href = src.step2.url;
+  if (src.step3 && src.step3.url) document.getElementById('s3-src-link').href = src.step3.url;
+  if (src.cot && src.cot.url) document.getElementById('cot-src-link').href = src.cot.url;
+  if (src.watchlist && src.watchlist.url) document.getElementById('wl-ledger-link').href = src.watchlist.url;
+
+  renderCols();
+  renderWL();
+  renderNeon();
+  renderCOT();
+  renderStep3Prose();
+  renderMatrix();
+  renderFull('s1', langState.s1);
+  renderFull('s2', langState.s2);
+  applyNeonState();
+
+  document.getElementById('loading-state').classList.add('hidden');
+  document.getElementById('error-state').classList.add('hidden');
+  const initialHash = (location.hash || '').replace('#', '');
+  go(['hub', 'step1', 'step2', 'step3'].includes(initialHash) ? initialHash : activeView);
+}
+
+function renderCols() {
+  const s1List = DATA.step1.zh.list || [];
+  const s2List = DATA.step2.zh.list || [];
+  const s3List = DATA.step3.stories || [];
+  const total = s1List.length + s2List.length + s3List.length;
+
+  const draw = (elId, mId, arr, lim, isS3, pfx) => {
+    const list = exp[pfx] ? arr : arr.slice(0, lim);
+    document.getElementById(elId).innerHTML = list.map((x, i) => `
+      <div class="hcard" role="button" tabindex="0"
+        onclick="${isS3 ? `openS3(${i})` : `openSt('${pfx}',${i})`}"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();${isS3 ? `openS3(${i})` : `openSt('${pfx}',${i})`}}">
+        <div class="row-between">
+          <span class="pill ${isS3 ? esc(x.cls || 'p-pos') : (pfx === 's1' ? 'p-info' : 'p-mix')}">${esc(isS3 ? x.badge : x.tag)}</span>
+          <span style="font-size:12px;font-weight:700;color:var(--link)">讀全文 →</span>
+        </div>
+        <div class="hcard-title">${isS3 ? `${i + 1}. ` : ''}${esc(x.title)}</div>
+        <p class="hcard-desc">${esc(x.sum)}</p>
+      </div>
+    `).join('');
+
+    const btn = document.getElementById(mId);
+    const hiddenCount = Math.max(0, arr.length - lim);
+    if (hiddenCount === 0) {
+      btn.classList.add('hidden');
+    } else {
+      btn.classList.remove('hidden');
+      btn.textContent = exp[pfx] ? '收合頭條 ▲' : `顯示更多頭條 (+${hiddenCount} 篇) ▼`;
+    }
+  };
+
+  draw('col-s1', 'm-s1', s1List, 2, false, 's1');
+  draw('col-s2', 'm-s2', s2List, 2, false, 's2');
+  draw('col-s3', 'm-s3', s3List, 2, true, 's3');
+
+  const allExp = exp.s1 && exp.s2 && exp.s3;
+  document.getElementById('btn-all-hl').textContent = allExp
+    ? '精簡頭版（每欄 2 篇）'
+    : `展開全部 ${total} 篇`;
+}
+
+function toggleCol(k) { exp[k] = !exp[k]; renderCols(); }
+function toggleAllCols() {
+  const t = !(exp.s1 && exp.s2 && exp.s3);
+  exp.s1 = exp.s2 = exp.s3 = t;
+  renderCols();
+}
+
+function wlBadge(item) {
+  const today = DATA.date || getTodayHKT();
+  if (item.event_date === today) return { text: `今日大考 · 累積自 ${(item.added_date || '').slice(5)}`, cls: 'p-neg' };
+  if (item.added_date === today) return { text: `今日新增 · ${today.slice(5)}`, cls: 'p-info' };
+  return { text: `累積自 ${(item.added_date || '').slice(5)}`, cls: 'p-mix' };
+}
+
+function renderWL() {
+  const list = getActiveWatchlist();
+  const validIds = new Set(list.map((w) => w.id));
+  for (const id of Array.from(selWL)) { if (!validIds.has(id)) selWL.delete(id); }
+
+  document.getElementById('wl-sel').textContent = selWL.size;
+  if (list.length) {
+    const first = list[0].event_date;
+    const last = list[list.length - 1].event_date;
+    document.getElementById('wl-heading').textContent =
+      `未來 7 日累積追蹤清單（${first} 至 ${last.slice(5)} · 共 ${list.length} 項活躍）`;
+  } else {
+    document.getElementById('wl-heading').textContent = '未來 7 日累積追蹤清單（目前無未到期項目）';
+  }
+
+  document.getElementById('wl-grid').innerHTML = list.length ? list.map((w) => {
+    const b = wlBadge(w);
+    const tickersStr = Array.isArray(w.tickers) ? w.tickers.join(', ') : String(w.tickers || '');
+    return `
+      <div class="hcard static ${selWL.has(w.id) ? 'selected' : ''}">
+        <div class="row-between">
+          <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;color:var(--info);cursor:pointer">
+            <input type="checkbox" ${selWL.has(w.id) ? 'checked' : ''} onchange="togWL('${esc(w.id)}')" style="width:18px;height:18px" />
+            到期：${esc(w.event_date)}
+          </label>
+          <span class="pill ${b.cls}">${esc(b.text)}</span>
+        </div>
+        <div style="font-size:12px;color:var(--muted);margin-top:5px;font-weight:700">${esc(w.window_label)}</div>
+        <div class="hcard-title">${esc(w.title)}</div>
+        <p class="hcard-desc">${esc(w.confirmation_invalidation)}</p>
+        <div class="row-between" style="margin-top:10px;padding-top:9px;border-top:1px solid var(--border)">
+          <span class="ticker-line">${esc(tickersStr)}</span>
+          <button class="btn btn-sm" onclick="oneSched('${esc(w.id)}')">⏰ 建立排程</button>
+        </div>
+      </div>
+    `;
+  }).join('') : '<div class="sub" style="padding:12px">所有追蹤項目已到期並自動移出，將於下次 09:00 HKT 排程載入新催化劑。</div>';
+}
+
+function togWL(id) {
+  selWL.has(id) ? selWL.delete(id) : selWL.add(id);
+  renderWL();
+}
+
+const fmtSched = (arr) => arr.map((w, i) => {
+  const tk = Array.isArray(w.tickers) ? w.tickers.join(', ') : (w.tickers || '');
+  return `${i + 1}. 建立一次性追蹤排程 (Gemini Neon / pro)\n   - 執行時間：${w.fire_hint_hkt}\n   - 時間窗口：${w.window_label}\n   - 追蹤事件：${w.title}\n   - 確認／推翻重點：${w.confirmation_invalidation}\n   - 監察標的：${tk}`;
+}).join('\n\n');
+
+function oneSched(id) {
+  const w = getActiveWatchlist().find((x) => x.id === id);
+  if (!w) return;
+  const cmd = `請為以下追蹤項目建立一次性自動排程與即時拆局：\n\n${fmtSched([w])}`;
+  openM('⏰ 建立單項追蹤排程', `
+    <h3 class="h3">${esc(w.title)}</h3>
+    <p class="sub">建議觸發時間：${esc(w.fire_hint_hkt)}（到期日 ${esc(w.event_date)} 後自動移出）</p>
+    <pre id="sp" class="prompt-box">${esc(cmd)}</pre>
+    <div class="ctrl-row" style="margin-top:12px">
+      <button class="btn btn-primary" onclick="copyStr(document.getElementById('sp').textContent,'已複製單項排程指令！')">📋 複製排程指令</button>
+    </div>
+  `);
+}
+
+function bulkSchedule() {
+  const active = getActiveWatchlist();
+  const arr = selWL.size ? active.filter((x) => selWL.has(x.id)) : active;
+  if (!arr.length) { toast('目前無可排程項目'); return; }
+  const cmd = `請為以下 ${arr.length} 項「未來 7 日累積追蹤清單」建立一次性排程：\n\n${fmtSched(arr)}`;
+  openM(`⏰ 批次建立 ${arr.length} 項排程`, `
+    <p class="sub">${selWL.size ? `已選取 ${selWL.size} 個項目` : `未個別勾選，預設匯出全部 ${arr.length} 個活躍項目`}</p>
+    <pre id="spb" class="prompt-box">${esc(cmd)}</pre>
+    <div class="ctrl-row" style="margin-top:12px">
+      <button class="btn btn-primary" onclick="copyStr(document.getElementById('spb').textContent,'已複製全部排程指令！')">📋 複製全部排程指令</button>
+    </div>
+  `);
+}
+
+function renderNeon() {
+  const list = DATA.neon_research || [];
+  document.getElementById('neon-grid').innerHTML = list.map((r, i) => `
+    <div class="hcard" role="button" tabindex="0" onclick="openNeon(${i})"
+      onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openNeon(${i});}">
+      <div class="row-between">
+        <span class="pill p-neon">${esc(r.priority)}</span>
+        <span style="font-size:12px;font-weight:700;color:var(--muted);font-family:monospace">${esc(r.tickers)}</span>
+      </div>
+      <div class="hcard-title">${i + 1}. ${esc(r.title)}</div>
+      <p class="hcard-desc">${esc(r.why)}</p>
+      <div style="margin-top:10px;text-align:right">
+        <span class="btn btn-primary btn-sm">🚀 複製 Prompt 並開 Gemini →</span>
+      </div>
+    </div>
+  `).join('');
+}
+
+function openNeon(i) {
+  const r = (DATA.neon_research || [])[i];
+  if (!r) return;
+  openM(`✨ Gemini (Neon) 深度跟進 · 專題 ${i + 1}`, `
+    <span class="pill p-neon">${esc(r.priority)}</span>
+    <h2 class="h2">${esc(r.title)}</h2>
+    <p class="sub">${esc(r.why)}</p>
+    <pre id="np" class="prompt-box">${esc(r.prompt)}</pre>
+    <div class="ctrl-row" style="margin-top:12px">
+      <a class="btn btn-primary" href="https://gemini.google.com/app" target="_blank" rel="noopener"
+         onclick="copyStr(document.getElementById('np').textContent,'已複製專屬研究 Prompt 並開啟 Gemini！直接貼上即可執行')">
+         🚀 複製並打開 Gemini (Neon) ↗
+      </a>
+      <button class="btn" onclick="copyStr(document.getElementById('np').textContent,'已複製研究 Prompt！')">📋 僅複製 Prompt</button>
+    </div>
+  `);
+}
+
+function renderCOT() {
+  const c = DATA.cot || {};
+  const items = c.items || [];
+  document.getElementById('hub-cot-title').textContent = `COT 商業大戶 26 週極端倉位速覽 (as-of ${c.as_of || ''})`;
+  document.getElementById('hub-cot-sub').textContent = c.reason || '';
+  document.getElementById('s3-cot-title').textContent = `COT 商業大戶 26 週極端倉位雷達 (as-of ${c.as_of || ''})`;
+  document.getElementById('s3-cot-sub').textContent =
+    `Released: ${c.released || ''} ｜ Regime: ${c.regime || ''} ｜ Allow Longs: ${(c.allow_longs || []).join(', ')} ｜ Allow Shorts: ${(c.allow_shorts || []).join(', ')}`;
+
+  const cardHtml = (x, detailed) => {
+    const color = toneVar(x.tone);
+    return `
+      <div class="hcard static" style="padding:11px">
+        <div class="row-between" style="font-size:13px;font-weight:800">
+          <span>${esc(x.name)}</span>
+          <span style="color:${color};font-family:monospace">${esc(x.pct)}%</span>
+        </div>
+        <div class="bar-bg"><div class="bar-fg" style="width:${Math.max(Number(x.pct) || 0, 6)}%;background:${color}"></div></div>
+        <div style="font-size:12px;font-weight:700;color:${color}">${esc(x.dir)}</div>
+        ${detailed ? `
+          <div class="cot-meta">
+            Net: ${esc(x.comm_net)} (${esc(x.wow)})<br/>
+            Trend: ${esc(x.trend)} · ${esc(x.align)}
+          </div>
+        ` : ''}
+      </div>
+    `;
+  };
+
+  document.getElementById('hub-cot').innerHTML = items.map((x) => cardHtml(x, false)).join('');
+  document.getElementById('s3-cot').innerHTML = items.map((x) => cardHtml(x, true)).join('');
+
+  const watchText = (c.watch || []).map((w) => `${w.name} ${w.pct}% (WoW ${w.wow})`).join(' ｜ ');
+  document.getElementById('s3-cot-extra').innerHTML = `
+    ${watchText ? `<div><strong>中位大變動觀察 (Watch)：</strong>${esc(watchText)}</div>` : ''}
+    ${c.equity_note ? `<div><strong>股指軟狀態備註：</strong>${esc(c.equity_note)}</div>` : ''}
+    ${c.disclaimer ? `<div style="margin-top:4px;opacity:0.85">${esc(c.disclaimer)}</div>` : ''}
+  `;
+}
+
+function renderStep3Prose() {
+  const s3 = DATA.step3 || {};
+  const execEl = document.getElementById('s3-exec');
+  if (s3.executive_summary) {
+    execEl.classList.remove('hidden');
+    execEl.innerHTML = `<strong>總覽摘要：</strong>${esc(s3.executive_summary)}`;
+  } else {
+    execEl.classList.add('hidden');
+  }
+  document.getElementById('s3-prose').innerHTML = (s3.stories || []).map((x, i) => `
+    <article class="hcard static">
+      <div class="row-between">
+        <h3 class="h3" style="margin:0">${i + 1}. ${esc(x.title)}</h3>
+        <span class="pill ${esc(x.cls || 'p-pos')}">${esc(x.badge)}</span>
+      </div>
+      <p><strong class="c-info">【第一性原理】</strong>${x.fp}</p>
+      <p style="margin-bottom:0"><strong class="c-pos">【第二層思維】</strong>${x.l2}</p>
+    </article>
+  `).join('');
+}
+
+function setMF(v) {
+  mf = v;
+  ['all', 'pos', 'neg', 'mix'].forEach((k) => {
+    document.getElementById('mf-' + k).className = k === v ? 'btn btn-primary btn-sm' : 'btn btn-sm';
+  });
+  renderMatrix();
+}
+
+function renderMatrix() {
+  const allRows = DATA.matrix || [];
+  const q = (document.getElementById('m-search').value || '').trim().toLowerCase();
+  const rows = allRows.filter((r) =>
+    (mf === 'all' || r.dir === mf) &&
+    (!q || `${r.level} ${r.target} ${r.badge} ${r.fp} ${r.l2}`.toLowerCase().includes(q))
+  );
+  document.getElementById('m-count').textContent = `顯示 ${rows.length} / ${allRows.length} 項影響分析`;
+  document.getElementById('m-tbody').innerHTML = rows.map((r) => `
+    <tr>
+      <td style="font-weight:700;color:var(--muted);white-space:nowrap">${esc(r.level)}</td>
+      <td style="font-weight:800">${esc(r.target)}</td>
+      <td style="white-space:nowrap"><span class="pill ${r.dir === 'pos' ? 'p-pos' : r.dir === 'neg' ? 'p-neg' : 'p-mix'}">${esc(r.badge)}</span></td>
+      <td style="color:var(--muted)">${esc(r.fp)}</td>
+      <td>${esc(r.l2)}</td>
+    </tr>
+  `).join('') || '<tr><td colspan="5" style="text-align:center;color:var(--muted);padding:20px">搵唔到符合條件嘅項目，請清除關鍵字或切換篩選條件。</td></tr>';
+}
+
+function renderFull(pfx, lang) {
+  const obj = pfx === 's1' ? DATA.step1[lang] : DATA.step2[lang];
+  if (!obj) return;
+  const wrapLabel = lang === 'en' ? 'Market Wrap: ' : '市場綜述：';
+  document.getElementById(pfx + '-body').innerHTML = `
+    <div class="panel reader" style="background:var(--soft)"><strong>${wrapLabel}</strong>${esc(obj.wrap)}</div>
+    ${(obj.list || []).map((x, i) => `
+      <article class="panel reader">
+        <div class="row-between">
+          <span class="pill ${pfx === 's1' ? 'p-info' : 'p-mix'}">${esc(x.tag)}</span>
+          ${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener" style="font-size:13px;font-weight:800">${esc(x.ul || 'Source ↗')}</a>` : ''}
+        </div>
+        <h3 class="h2" style="margin-top:8px">${i + 1}. ${esc(x.title)}</h3>
+        <ul>${(x.bullets || []).map((li) => `<li>${esc(li)}</li>`).join('')}</ul>
+      </article>
+    `).join('')}
+  `;
+}
+
+function setLang(pfx, lang) {
+  langState[pfx] = lang;
+  ['zh', 'en'].forEach((l) => {
+    document.getElementById(`${pfx}-${l}`).classList.toggle('active', l === lang);
+  });
+  renderFull(pfx, lang);
+}
+
+// Modal Reader (with live ZH/EN switch for Step 1 & Step 2!)
+function openM(tag, html, topExtraHtml) {
+  document.getElementById('m-tag').textContent = tag;
+  document.getElementById('m-top-actions').innerHTML =
+    `${topExtraHtml || ''}<button class="btn btn-sm" onclick="closeModal()">關閉 ✕</button>`;
+  document.getElementById('m-body').innerHTML = html;
+  document.getElementById('modal').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modal').classList.add('hidden');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+function openSt(pfx, i, forcedLang) {
+  const lang = forcedLang || langState[pfx] || 'zh';
+  const stepObj = pfx === 's1' ? DATA.step1 : DATA.step2;
+  const list = stepObj[lang].list || [];
+  const x = list[i];
+  if (!x) return;
+  const lbl = pfx === 's1' ? 'Step 1｜Daily Global News' : 'Step 2｜Daily Financial Analysis';
+  const hasPrev = i > 0;
+  const hasNext = i < list.length - 1;
+
+  const langSwitch = `
+    <div class="seg" role="group" aria-label="全文語言切換">
+      <button class="${lang === 'zh' ? 'active' : ''}" onclick="openSt('${pfx}',${i},'zh')">繁中</button>
+      <button class="${lang === 'en' ? 'active' : ''}" onclick="openSt('${pfx}',${i},'en')">EN</button>
+    </div>
+  `;
+
+  openM(`${lbl} · ${x.tag}`, `
+    <h2 class="h2">${esc(x.title)}</h2>
+    <ul>${(x.bullets || []).map((li) => `<li>${esc(li)}</li>`).join('')}</ul>
+    <div class="row-between" style="margin-top:16px;padding-top:12px;border-top:1px solid var(--border)">
+      <div class="ctrl-row">
+        ${hasPrev ? `<button class="btn btn-sm" onclick="openSt('${pfx}',${i - 1},'${lang}')">← 上一篇</button>` : ''}
+        ${hasNext ? `<button class="btn btn-sm" onclick="openSt('${pfx}',${i + 1},'${lang}')">下一篇 →</button>` : ''}
+      </div>
+      <div class="ctrl-row">
+        ${x.url ? `<a class="btn btn-sm" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.ul || '外部原文 ↗')}</a>` : ''}
+        <button class="btn btn-primary btn-sm" onclick="closeModal();setLang('${pfx}','${lang}');go('${pfx === 's1' ? 'step1' : 'step2'}')">全部 ${list.length} 篇 →</button>
+      </div>
+    </div>
+  `, langSwitch);
+}
+
+function openS3(i) {
+  const list = (DATA.step3 && DATA.step3.stories) || [];
+  const x = list[i];
+  if (!x) return;
+  const hasPrev = i > 0;
+  const hasNext = i < list.length - 1;
+
+  openM(`Step 3｜每日財經總結拆局 · 焦點 ${i + 1}`, `
+    <span class="pill ${esc(x.cls || 'p-pos')}">${esc(x.badge)}</span>
+    <h2 class="h2">${esc(x.title)}</h2>
+    <p><strong class="c-info">【第一性原理】</strong>${x.fp}</p>
+    <p><strong class="c-pos">【第二層思維】</strong>${x.l2}</p>
+    <div class="row-between" style="margin-top:16px;padding-top:12px;border-top:1px solid var(--border)">
+      <div class="ctrl-row">
+        ${hasPrev ? `<button class="btn btn-sm" onclick="openS3(${i - 1})">← 上一篇</button>` : ''}
+        ${hasNext ? `<button class="btn btn-sm" onclick="openS3(${i + 1})">下一篇 →</button>` : ''}
+      </div>
+      <button class="btn btn-primary btn-sm" onclick="closeModal();go('step3')">前往 Step 3 完整儀表板 →</button>
+    </div>
+  `);
+}
+
+// Data Loading
+async function loadData(isManual) {
+  const ico = document.getElementById('ref-ico');
+  if (isManual && ico) ico.classList.add('spin');
+  try {
+    const url = isManual ? `./data/latest.json?t=${Date.now()}` : './data/latest.json';
+    const res = await fetch(url, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    DATA = await res.json();
+    renderAll();
+    if (isManual) toast(`已同步最新情報（${DATA.updated_at_hkt || DATA.date}）`);
+  } catch (err) {
+    if (!DATA) {
+      document.getElementById('loading-state').classList.add('hidden');
+      document.getElementById('error-state').classList.remove('hidden');
+      document.getElementById('error-msg').textContent = `載入失敗：${err.message}`;
+    } else {
+      toast('離線狀態：繼續顯示本機快取資料');
+    }
+  } finally {
+    if (ico) ico.classList.remove('spin');
+  }
+}
+
+function refreshData() { loadData(true); }
+
+// PWA Install Handling (Android / Mac / Windows Chromium + iOS Safari guide)
+const isStandalone = () =>
+  window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+
+function updateInstallButton() {
+  const btn = document.getElementById('btn-install');
+  if (!btn) return;
+  if (isStandalone()) {
+    btn.classList.add('hidden');
+  }
+}
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  const btn = document.getElementById('btn-install');
+  if (btn) btn.classList.remove('hidden');
+});
+
+window.addEventListener('appinstalled', () => {
+  deferredPrompt = null;
+  updateInstallButton();
+  toast('已成功安裝「財經情報總匯」App！');
+});
+
+async function handleInstall() {
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    const { outcome } = await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    if (outcome === 'accepted') {
+      toast('正在安裝 App…');
+    }
+    return;
+  }
+  const ua = navigator.userAgent || '';
+  const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  openM('📲 安裝「每日財經情報總匯」為獨立 App', isIOS ? `
+    <h3 class="h3">iPhone / iPad（Safari）安裝步驟</h3>
+    <ol style="padding-left:20px;line-height:1.9">
+      <li>點擊 Safari 底部工具列的 <strong>「分享」按鈕（方框加向上箭嘴）</strong>。</li>
+      <li>向下滑動選擇 <strong>「加入主畫面 (Add to Home Screen)」</strong>。</li>
+      <li>點擊右上角 <strong>「加入」</strong>，主畫面即出現專屬「財」App 圖示，支援全螢幕獨立開啟與離線快取閱讀。</li>
+    </ol>
+  ` : `
+    <h3 class="h3">桌面（Mac / Windows）與 Android 安裝方式</h3>
+    <ul>
+      <li><strong>Chrome / Edge（Mac &amp; Windows）：</strong>點擊網址列右側的 <strong>「安裝」圖示</strong>（或選單 →「投放、儲存及分享」→「安裝頁面作為應用程式」）。</li>
+      <li><strong>Safari（macOS Sonoma+）：</strong>上方選單 <strong>「檔案」→「加入 Dock」</strong>。</li>
+      <li><strong>Android Chrome：</strong>點擊右上角 <strong>⋮ →「安裝應用程式」</strong>或「加入主畫面」。</li>
+    </ul>
+  `);
+}
+
+// Network Status Indicator
+function updateOnlineStatus() {
+  const dot = document.getElementById('net-dot');
+  if (dot) dot.classList.toggle('offline', !navigator.onLine);
+  if (DATA) {
+    document.getElementById('hdr-meta').textContent =
+      `${DATA.date} · 更新 ${DATA.updated_at_hkt || '09:00 HKT'} · ${navigator.onLine ? '在線' : '離線快取'}`;
+  }
+}
+window.addEventListener('online', () => { updateOnlineStatus(); toast('網路已恢復，可按更新同步最新資料'); });
+window.addEventListener('offline', () => { updateOnlineStatus(); toast('已進入離線模式（顯示快取內容）'); });
+
+// Service Worker Registration
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').then((reg) => {
+      reg.addEventListener('updatefound', () => {
+        const nw = reg.installing;
+        if (!nw) return;
+        nw.addEventListener('statechange', () => {
+          if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+            toast('App 新版本已就緒，下次開啟自動更新');
+          }
+        });
+      });
+    }).catch(() => {});
+  });
+}
+
+updateInstallButton();
+updateOnlineStatus();
+loadData(false);
+</script>
+</body>
+</html>

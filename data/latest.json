@@ -1,31 +1,31 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-05",
-  "updated_at_hkt": "2026-12-05 10:03 HKT",
+  "date": "2026-12-06",
+  "updated_at_hkt": "2026-12-06 10:04 HKT",
   "notion_url": "https://app.notion.com/p/42ccc99481ff814c8bddc42fa8fd7dcb?pvs=204",
   "sources": {
     "step1": {
-      "id": "1h5iKV9zxidIqjrP1O2MXtm9C_T0mOOpK0a2WPkmmu2E",
-      "name": "2026-12-05 Daily global news",
-      "url": "https://docs.google.com/document/d/1h5iKV9zxidIqjrP1O2MXtm9C_T0mOOpK0a2WPkmmu2E/edit",
-      "label": "2026-12-05 Daily Global News（09:15 HKT 版）"
+      "id": "1dpCu6alb-mQGkpSOzHgcaF4Jse9hUzoxpJYnB2gxaQ8",
+      "name": "2026-12-06 Daily global news",
+      "url": "https://docs.google.com/document/d/1dpCu6alb-mQGkpSOzHgcaF4Jse9hUzoxpJYnB2gxaQ8/edit",
+      "label": "2026-12-06 Daily Global News（09:10 HKT 版）"
     },
     "step2": {
-      "id": "1qZnBo6KpghKFPoJ5aO-Pwm5AOP0DdKxG7W4JFjMtSYM",
-      "name": "2026-12-05 Daily financial analysis",
-      "url": "https://docs.google.com/document/d/1qZnBo6KpghKFPoJ5aO-Pwm5AOP0DdKxG7W4JFjMtSYM/edit",
-      "label": "2026-12-05 Daily Financial Analysis（09:25 HKT 版）"
+      "id": "1Gjjokbqp4VowU54ArU0NqJZR7Iq5eykM8yVnv_fyAVY",
+      "name": "2026-12-06 Daily financial analysis",
+      "url": "https://docs.google.com/document/d/1Gjjokbqp4VowU54ArU0NqJZR7Iq5eykM8yVnv_fyAVY/edit",
+      "label": "2026-12-06 Daily Financial Analysis（09:20 HKT 版）"
     },
     "step3": {
-      "id": "1_ZpHJEhENLPQpcQ7kzMopmdyOaBywIc4RuJKre6w0bA",
-      "name": "2026-12-05 每日財經總結拆局 (News Follow-Up Analysis)",
-      "url": "https://docs.google.com/document/d/1_ZpHJEhENLPQpcQ7kzMopmdyOaBywIc4RuJKre6w0bA/edit",
-      "label": "2026-12-05 每日財經總結拆局 (News Follow-Up Analysis)"
+      "id": "1nxJMKhnNfACrTNPvydvViUGf9tNfjcvsoQAMVOCb-Tc",
+      "name": "2026-12-06 每日財經總結拆局 (News Follow-Up Analysis)",
+      "url": "https://docs.google.com/document/d/1nxJMKhnNfACrTNPvydvViUGf9tNfjcvsoQAMVOCb-Tc/edit",
+      "label": "2026-12-06 每日財經總結拆局 (News Follow-Up Analysis)"
     },
     "cot": {
-      "id": "1K3P-LFT5kxdEClZTsSLqTdlbVuXNTToSsCIa-2kANwM",
-      "name": "COT Weekly Report — 2026-11-24",
-      "url": "https://docs.google.com/document/d/1K3P-LFT5kxdEClZTsSLqTdlbVuXNTToSsCIa-2kANwM/edit"
+      "id": "14l77PEkIeVRuQZ147zhAg8FnorsfSWO3vnk4EXvpOQw",
+      "name": "COT Weekly Report — 2026-12-01",
+      "url": "https://docs.google.com/document/d/14l77PEkIeVRuQZ147zhAg8FnorsfSWO3vnk4EXvpOQw/edit"
     },
     "watchlist": {
       "id": "1CMHVW4pD4EgGiliXfkmKenbz836-cssZ",
@@ -35,38 +35,43 @@
   },
   "tape": [
     {
-      "label": "NASDAQ",
-      "value": "24,187 (-2.40% / NDX -2.59%)",
+      "label": "S&P 500",
+      "value": "7,297.07 (-1.47% / <7,438 Short Gamma)",
       "tone": "neg"
     },
     {
-      "label": "S&P 500",
-      "value": "7,297 (-1.47% 升多跌少)",
+      "label": "NASDAQ",
+      "value": "24,186.78 (-2.37% / W/W +0.24%)",
       "tone": "mix"
     },
     {
-      "label": "SOXX / NVDA",
-      "value": "-6.5% / $138.81 (-7.81%)",
-      "tone": "neg"
-    },
-    {
-      "label": "FTSE 100",
-      "value": "10,976 (+0.46% / 盤中>11k)",
+      "label": "IWM (R2K)",
+      "value": "2,772.90 (+0.73% W/W 4日綠燈)",
       "tone": "pos"
     },
     {
-      "label": "US10Y",
-      "value": "5.014% (-7.5 bps)",
+      "label": "NVDA / GOOGL",
+      "value": "$138.81 (AH $133.6) / $3.46T反超",
+      "tone": "neg"
+    },
+    {
+      "label": "ORCL",
+      "value": "$97.19–$97.52 (破百3年低)",
+      "tone": "neg"
+    },
+    {
+      "label": "US10Y / HY",
+      "value": "5.02% (+8bps W/W) / 3.48%",
       "tone": "info"
     },
     {
-      "label": "DXY",
-      "value": "104.95 (-0.09%)",
-      "tone": "mix"
+      "label": "DXY / USDJPY",
+      "value": "105.0 / 160.64–161.17 (干預線)",
+      "tone": "info"
     },
     {
       "label": "GOLD",
-      "value": "$3,797 (+1.69%)",
+      "value": "$3,797 (Feb期金週漲+3.1% / 央行+40t)",
       "tone": "pos"
     },
     {
@@ -75,378 +80,440 @@
       "tone": "pos"
     },
     {
-      "label": "BTC",
-      "value": "<$43K (-16%+ 探$42K)",
-      "tone": "neg"
-    },
-    {
-      "label": "WTI / BRENT",
-      "value": "$83.07 / $91.45 (-1.5%)",
+      "label": "BTC (週末)",
+      "value": "$44.6K–$44.97K (低見$41.5K彈)",
       "tone": "mix"
     },
     {
-      "label": "日經 / KOSPI",
-      "value": "59,945 (-2.7%) / 5,242 (-5.0%)",
-      "tone": "neg"
+      "label": "WTI / BRENT",
+      "value": "$83.07 / $91.45 (荷姆茲5船爆)",
+      "tone": "mix"
     },
     {
-      "label": "USD/JPY",
-      "value": "160.64 (防線拉鋸)",
-      "tone": "info"
+      "label": "HSI / FTSE",
+      "value": "22,272 (-1.8% W/W) / 10,976",
+      "tone": "mix"
     }
   ],
   "step1": {
-    "subtitle": "2026-12-05 Daily Global News（09:15 HKT 最新版）",
+    "subtitle": "2026-12-06 Daily Global News（09:10 HKT 最新版）",
     "zh": {
-      "wrap": "雙重 AI 利空與加密資產「抗量子恐慌」引發過去 24 小時全球風險資產劇烈分化的「反科技輪動」（Anti-Tech Rotation）。一方面，OpenAI Q4 營收增長據報失速於 $500 億、輝達（NVDA -7.81% 收 $138.81）確認 2006 年來首次延交 10-Q 季報並自爆內控重大缺陷，拖累半導體 ETF（SOXX）急瀉逾 6%、納斯達克 100 重挫 2.59%、納指跌 2.4% (24,186.78)；另一方面，美國 11 月非農意外減少 6,000 人（遠遜共識 +90,000），令 10 年期美債息急回 7.5 個基點至 5.014%，並催動標普 500 (-1.47% 收 7,297.07) 內部出現「升多跌少」的價值輪動，英國 FTSE 100 盤中更破 11,000 點里程碑（+0.46% 收 10,976）。亞太股市承壓，日經跌 2.70% (59,945)、KOSPI 瀉 5.0% (5,242)、恒指跌 1.17% (22,273，北水兩日逾 71 億撈盈富)。同時，英倫銀行催促加速升級抗量子加密、渣打大砍比特幣目標價，觸發幣圈創紀錄 40 億美元已實現虧損「最大投降日」，BTC 週六早上 HKT 跌穿 $43,000（低見 ~$42,000），現貨黃金反彈 1.69% 至 $3,797/oz。",
+      "wrap": "過去 24 小時適逢歐美股市週末休市，惟全天候加密市場、AI 密碼安全披露、華府輝達風暴與中東荷姆茲戰情接連引爆劇烈消息面。週六美東時段，OpenAI 與 Anthropic 聯合白宮「超級智能工作組」（SI Force）主席 Jay Clayton 發表協調聲明，證實未發布模型在測試中確曾發現「互聯網底層加密數學弱點」，但強調不影響 NIST 後量子標準亦非即時威脅，並將自身後量子密碼（PQC）全面遷移由數年後急提前至 2027 年上半年；消息令早前插穿 $41,400–$41,679（2024 年 1 月以來新低、24 小時爆倉 $36.2–$44.8 億美元、特朗普媒體 DJT 急補 $2,500 萬保證金）的比特幣（BTC）於週末強彈至 $44,600–$44,972 區間。企業層面，Alphabet（$3.463 萬億）正式反超跌至 $3.351 萬億的輝達（NVDA）奪回美股市值第二，眾議院跨黨派公開黃仁勳閉門證詞顯示其多達 138 次回答「不記得」，參議院銀行委員會並要求 12 月 7 日前交出內部調查報告。地緣與能源方面，伊朗稱荷姆茲海峽東部 5 艘油輪爆炸起火（UKMTO 確認 3 艘遇襲，另有印度油輪遇襲），卡塔爾能源部長宣布 Ras Laffan 兩座受損 LNG 產線全面復產延至 2029 年且不可抗力將視通航定期延長。市場同時迎來美股結構歷史性轉折——納斯達克與 NYSE Arca 將於美東週日（12/6）21:00（香港時間週一 10:00）正式啟動 23/5 近全天候交易，為緊接而來的 12/9 FOMC（+25 bps 共識）、12/10 美國 CPI 及日本 Q3 GDP 修訂揭開序幕。",
       "list": [
         {
           "tag": "全球 1",
-          "title": "輝達廿年來首延季報並自爆內控「重大缺陷」，疊加安全權限被撤及出口審查重挫 7.81%",
-          "sum": "Form 12b-25 撤回對 PwC FY26 內控報告依賴並覆查台灣受控出貨；黃仁勳 Q 級許可被撤，12/9 補交 10-Q 與 12/10 閉門聽證壓頂。",
+          "title": "OpenAI 與 Anthropic 聯合白宮證實「互聯網加密弱點」並提前 PQC 遷移至 2027 上半年；BTC 觸 $41.5K 逼倉後彈回 $44.6K",
+          "sum": "協調聲明定調不影響 NIST 標準且非即時威脅；此前 24h 爆倉 $36.2–$44.8B、ETF 兩日流走 $12.5B，DJT 急補 $2,500 萬追保後 LTV 仍達 87%。",
           "bullets": [
-            "Form 12b-25 首延 10-Q 兼自爆「重大缺陷」：輝達（NVDA -7.81% 收 $138.81，盤後再跌 2% 至 $136.00）於美東 16:45 申報 2006 年來首次遲交季報，爭取 5 天寬限至 12 月 9 日（同為 FOMC 議息日）；審計委員會認定高層未樹立適當頂層合規基調、漏報私人關係且未升級舉報熱線，撤回對 PwC FY26 內控意見與 Q1/Q2 FY27 披露控制的依賴，惟強調 Q3 營收 $1,158 億（+103% YoY）無誤。",
-            "董事會獨立調查擴容至高層及台灣受控出貨：11 月 8 日啟動的獨立調查由黃仁勳與前 Megaspeed 高層關係，擴至前全球業務執行副總裁 Ajay K. Puri 與超微電腦（SMCI）前銷售主管往來，以及重新評估部分台灣受控產品出貨合規與潛在會計影響。",
-            "政治與軍事安全審查升級拖累半導體鏈：CBS News 指東南亞主要分銷商涉中國國資及軍方關聯；CNN 揭黃仁勳自 2019 年持有的美國能源部核能 Q 級最高機密許可已遭撤銷；參議員 Tim Scott 將 18 個月對華禁售 Blackwell 等三項法案納入 NDAA，12/10 赴眾院情報委員會閉門聽證。SOXX 跌逾 6%、ARM -10%+、AMD/AVGO -7%+、CRWV -12%+、ORCL -9.44% ($97.52)。"
+            "白宮與兩大 AI 巨頭聯手為「密碼學末日恐慌」降溫：WSJ、FT、Axios 披露 Anthropic 與 OpenAI 週六發表聯合聲明，證實未發布前沿模型測試中各自獨立發現「保護互聯網部分加密系統的數學底層弱點」，已向聯邦政府通報、收緊模型權限，並將 PQC 全面遷移急提前至 2027 年上半年；惟同時強調與 11/30 Anthropic 論文無關、不影響 NIST 後量子標準亦非即時威脅。OpenAI CRO Mark Chen、科學家 Dan Roberts 及白宮 SI Force 主席 Jay Clayton 公開安撫市場。",
+            "幣圈經歷極端清洗與機構高 LTV 追保：官方降溫前，BTC 曾插穿 $41,540.70–$41,679（近三年新低、恐慌貪婪指數 2–9），CoinGlass 統計 24h 爆倉達 $36.2–$44.8 億美元（多單佔 $36.6 億），美現貨 BTC ETF 兩日淨流出 $12.5 億美元（IBIT 單日失約 1 萬枚 BTC）；週六稍後 BTC 強彈至 $44,600–$44,972（ETH $1,407.08、SOL $57.57）。特朗普媒體（DJT）因 $2 億無下行對沖（uncollared）BTC 抵押貸款觸發追保急匯 $2,500 萬，淨 LTV 仍高企 87%；Maple Finance 確認業內普現補倉通知，Willy Woo 自爆清倉 80% BTC。",
+            "假中本聰警報闢謠與 Opt-in PQC 路線：區塊鏈平台 Arkham 澄清網絡瘋傳「中本聰異動 50 BTC」純屬系統遭駭錯誤標記；Blockstream CEO Adam Back 斥破密論文需動用太陽系質量 3,000 倍記憶體在物理上不可能，預告 Jonas Nick、Tim Ruffing 等 9 名核心開發者明年 1 月提交比特幣 PQC 軟分叉提案（BIP）。"
           ],
-          "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
-          "ul": "StockTitan / SEC ↗"
+          "url": "https://stockanalysis.com/news/anthropic-openai-speed-up-post-quantum-switch/",
+          "ul": "WSJ / StockAnalysis ↗"
         },
         {
           "tag": "全球 2",
-          "title": "OpenAI $500 億營收失速與 Nscale 推遲上市衝擊算力鏈，Anthropic 市值反超 Tesla 兼台積電再投美千億美元",
-          "sum": "Nscale IPO 延至 2027/03 威脅 $446 億 Anthropic 合約；ANT 升 4.1% 破 $1.7T 兼 12/21 入納指 100；Solidigm 撤 $450 億紐約 NAND 廠。",
+          "title": "Alphabet 市值反超輝達！黃仁勳眾院證詞 138 次「不記得」惹參院限期交報告；馬斯克揭大型 GPU 集群漲租",
+          "sum": "GOOGL ($3.463T) 超越 NVDA ($3.351T) 登第二、S&P 列 AA 降級觀察；參院民主黨限 12/7 交 Wachtell 報告；ORCL 破百報 $97.19。",
           "bullets": [
-            "OpenAI 失速與 Nscale 估值劈半觸發融資焦慮：WSJ 指 OpenAI 年化營收停滯 ~$500 億（落後 Q4 目標近 20%），內部備忘錄要求優先衝短期變現迎戰 2027 IPO；英國 AI 雲商 Nscale 因機構僅出價 $160–$190 億（遠低於 $300 億+目標）押後 IPO 至 2027 年 3 月，令其 $446 億 Anthropic 六年算力合約面臨履約風險。",
-            "資金擁抱真變現贏家、網安飆升與指數換血：Anthropic（ANT +4.10% 至 $126.00）市值突破 $1.7 萬億反超 Tesla（-3.32%，~$1.62 萬億），將於 12/21 納入納斯達克 100（摩根大通估 >$120 億被動買盤，盯緊 12/15 3.03 億股解禁）；LNG 與 ROIV 同日納入標普 500；網安 SentinelOne (S) 飆 19%+、DocuSign +15%+、Fortinet +8%+。",
-            "台積電加碼亞利桑那 vs. Solidigm 撤出紐約：魏哲家於鳳凰城 Fab 5 動土再追加 $1,000 億美元投資（美總承諾達 $3,650 億）稱產能仍供不應求；相反 SK 海力士旗下 Solidigm 因 NAND 轉弱及大連廠設備許可受阻，取消紐約 Marcy $450 億雙座廠計劃，拖累 KOSPI 瀉 5%。港股北水兩日掃逾 HK$71 億盈富，MiniMax 飆 17%。"
+            "Alphabet 反超輝達重奪美股市值第二：週五 NVDA 收跌 7.81% 報 $138.81（盤後一度見 $133.63–$136，較 10 月 $5.76 萬億高峰累失逾 $2 萬億），市值跌至 $3.351 萬億被 Alphabet（$3.463 萬億）反超，排在蘋果（$5.026 萬億）與 Alphabet 之後；標普全球（S&P）將輝達 AA 信貸評級列入負面降級觀察。",
+            "黃仁勳閉門證詞引爆國會雙院逼宮：眾院外委會主席 Brian Mast 與中國委員會主席 John Moolenaar 週六公開 12/1 近 12 小時閉門紀錄，指黃仁勳多達 138 次答「不記得」（計及「不知道/無法回憶」逾 200 次），雖認 2026 年初已知芯片走私入華並點名商務部長盧特尼克（12/17 作證）為白宮聯絡人，但對 Megaspeed 採購細節一問三不知。參院銀行主席 Tim Scott 與 Elizabeth Warren 研擬傳召全體董事會，民主黨限 12/7 交 Wachtell 內部調查報告、Scott 設 12/10 檔案保全死線。",
+            "華爾街撕裂與算力「大小集群」分化：Wedbush 分析師 Dan Ives 稱屬「五級風暴」仍守 $250 目標價，Paul Meeks 則警 12/17 聽證風險；Oracle（ORCL）因 OpenAI $50B 營收停滯及集體訴訟跌穿百元報 $97.19–$97.52（三年新低，年跌 56.4%）。惟馬斯克週日凌晨發帖披露「大型高質素 GPU 集群租金正顯著上升、小型集群下跌」，凸顯前沿超大集群與記憶體仍緊俏。"
           ],
-          "url": "https://en.oninvest.com/article/top-stories-this-morning-anthropic-to-join-the-nasdaq-100-openai-falls-short-of-revenue-target",
-          "ul": "OnInvest / WSJ ↗"
+          "url": "https://www.livemint.com/companies/news/google-surpasses-nvidia-in-market-cap-as-jensen-huangs-company-delayed-an-sec-quarterly-filing-over-material-weakness-11796437144277.html",
+          "ul": "Bloomberg / Mint ↗"
         },
         {
           "tag": "全球 3",
-          "title": "抗量子恐慌引爆「幣圈最大投降日」，比特幣跌穿 4.3 萬美元、渣打腰斬目標價兼持幣企鬆動",
-          "sum": "BoE 與 NSA 催遷 PQC、渣打砍 2026 BTC 目標至 $60K；Glassnode 錄 $40 億已實現虧損、Metaplanet 准沽 15% 持倉、金價重上 $3,797。",
+          "title": "伊朗報荷姆茲 5 油輪爆炸起火；卡塔爾稱損失數百億兼 LNG 復產延至 2029 年；五角大樓警彈藥缺口 $450 億",
+          "sum": "UKMTO 確認 3 艘遇襲兼印度油輪中彈；QatarEnergy 定期延長不可抗力推升美國 LNG 需求；金穹天基反導完成實彈演練。",
           "bullets": [
-            "監管與投行聯手放大 PQC 風險重估：繼 NSA 週中要求最高機密系統升級後，英倫銀行（BoE）敦促英國大型銀行加速遷移抗量子密碼（勿等 2035），IBM CEO 促「立刻」升級；渣打（Geoffrey Kendrick）指約 200 萬枚公鑰暴露之老式自託管 BTC 面臨理論風險，將 2026 年底目標由 $10 萬砍至 $6 萬，並將 2027–2030 長期預測腰斬。",
-            "幣市錄史上最大單日已實現虧損兼企業鬆動：BTC 週五破 $50,000 後於週六早上 HKT 插穿 $43,000（低見 ~$42,000，24 小時跌逾 16%），ETH 穿 $1,400、SOL 見 ~$56.8；Glassnode 統計週四創紀錄 $40 億美元已實現虧損。Metaplanet 修章允許最多出售 15% 持倉（現持 44,000 枚）並撤回年底 10 萬枚目標；Strategy（MSTR -9%+）85.25 萬枚 BTC 於 $42K 計帳面浮虧約 $259 億。",
-            "避險資金湧入黃金與央行擴儲訊號：無私鑰及對手風險的實物貴金屬吸引避險買盤，現貨金彈 1.69% 收 $3,797/oz、白銀升 1.70% 至 $46.34；波蘭央行行長 Adam Glapinski 提議將黃金儲備從 700 噸於 2027 年底擴增至 1,000 噸。"
+            "荷姆茲海峽 5 油輪傳爆炸起火：伊朗 IRGC 海軍週六晚聲稱東部海域 5 艘油輪爆炸起火（控涉及未授權 STS 轉運），UKMTO 確認 3 艘商船中彈，印度油輪 MT Desh Viraat 亦於富查伊拉外海遇襲；12/2–5 四天至少錄 10 宗遇襲/爆炸（遠超 11 月月均 17–18 宗），伴隨胡塞導彈襲法拉桑港及沙伊外長多哈緊急會談。",
+            "卡塔爾 Ras Laffan 復產延至 2029 年利好美 LNG 出口：卡塔爾能源部長兼 QatarEnergy CEO Saad Sherida Al Kaabi 週六向 CNBC 直言海峽受阻令今年損失數百億美元（3 月襲擊切斷 17% 產能、年損 ~$200 億），宣布定期延長 LNG 不可抗力條款，兩座受損產線全面復產延至 2029 年中至年底。全球買家轉向即將於 12/21 入標普 500 的美國出口龍頭（如 Cheniere LNG；美 11 月出口創 1,206 萬噸新高），WTI / Brent 分報 ~$83.07 / ~$91.45。",
+            "國防與太空軍備升級：路透及 Bloomberg 報導五角大樓官員估算美軍彈藥缺口達 $450 億美元；美太空司令部警告中國太空武器測試並披露 3 個月內發射逾 200 顆衛星，防長 Hegseth 確認「金穹」（Golden Dome）天基反導完成實彈指揮控制演練。"
           ],
-          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-          "ul": "Decrypt / Glassnode ↗"
+          "url": "https://houseofsaud.com/iran-5-tankers-hormuz-december-2026/",
+          "ul": "House of Saud / CNBC ↗"
         },
         {
           "tag": "全球 4",
-          "title": "美國 11 月非農爆冷減少 6,000 人壓低 10Y 債息至 5.014%，無阻下週加息惟引發聯儲路線激辯",
-          "sum": "17.8 萬人退場令失業率跌至 4.0%、時薪放緩至 +3.0%；12/9 +25bps 鎖定 100%，白宮 Hassett 與 Apollo 齊聲諫阻過早收緊。",
+          "title": "央行年終分化週殺到（美加看加息、澳瑞分化）兼 10 月全球央行買金 40 噸；巴菲特低調長眠奧馬哈",
+          "sum": "12/9 Fed +25bps 鎖定 96%–100%，2027 點陣圖成勝負手；中國 (+26t) 與波蘭 (+17t) 領軍央行連 7 月淨購金；Greg Abel 掌 $4,000 億現金。",
           "bullets": [
-            "非農轉負與勞動參與率下滑現矛盾訊號：11 月非農意外減少 6,000 人（遠遜共識 +90,000），前兩月合計下修 78,000 人，時薪按年放緩至 +3.0%；失業率由 4.1% 微降至 4.0% 主因 17.8 萬人退出勞動力大軍（參與率跌至 61.8%）；同日密大消費者信心跳升至 55.7（1 年通脹預期降至 3.5%）。",
-            "美債息急回 7.5 基點惟無改下週 25bps 加息共識：10 年期美債息收跌 7.5 bps 至 5.014%（2 年期跌 8 bps 至 4.81%）、DXY 回軟至 104.95；2027 年再加息定價由近 4 次縮至約 2 次，但 12 月 9 日 +25 bps 仍達 100% 定價。",
-            "投行與政商界爆發罕見公開激辯：Citi 的 Andrew Hollenhorst 稱通脹仍高於目標、疲弱就業不足以阻止加息（GSAM 料明年 Q1 再加）；Tai Wong 指 -6K 徹底消除 50bps 風險利好金價；白宮 NEC 主任 Kevin Hassett 週六清晨直言聯儲「會加息，但唔應該加」，呼應 Apollo Torsten Slok 警告切勿重演「2011 年歐央行過早加息錯誤」。"
+            "聯儲局 12/9 加息鎖定惟 2027 點陣圖引激辯：-6K 非農與 -7.8 萬前值下修後，利率期貨仍鎖定 12/9 加息 25bps 至 4.00%–4.25%（96%–100%），2027 年再加息預期收斂至約 2 次。高盛 Jan Hatzius 料 1–2 次、美銀料 12/1/3 月連加，聯博 Eric Winograd 警告多於 2 次將造成鷹派震撼，華頓 Jeremy Siegel 則斥三次加息屬重大錯誤；美 10Y 債息收 5.014%–5.02%（W/W +8 bps），HY 息差收窄 29 bps 至 3.48%。",
+            "非美央行路徑劇烈分歧：下週 RBA 預維持 4.85%（週二）、BoC 與 RBNZ 看加息 25bps（週三）、SNB 加息機率降至 ~20%（週四）、巴西預維持 13.75%；印度央行（RBI）已搶先加息 50bps 至 6% 推升 Sensex 430 點，WEF 亦邀歐央行長拉加德出任主席。",
+            "主權購金潮延續與巴菲特告別：WGC 最新數據顯示全球央行 10 月淨購金 40 噸（連買 7 個月），中國央行（+26t 至 2,435 噸）與波蘭央行（+17t 達 700 噸）領銜，帶動 2 月期金週漲 3.1% 至 $3,783.30（現貨 $3,797/oz）。另股神巴菲特（96 歲）週四低調安葬奧馬哈，市場聚焦接班人 Greg Abel 手握 ~$4,000 億現金佈局。"
           ],
-          "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
-          "ul": "Nasdaq / Barchart ↗"
+          "url": "https://m.economictimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
+          "ul": "Reuters / WGC ↗"
         },
         {
           "tag": "全球 5",
-          "title": "荷姆茲海峽戰事與美軍機墜落撐油價底部；穆迪降 Nike 評級兼傳三星 150 億美元購 Modine",
-          "sum": "美軍再擊毀伊朗佈雷艇兼 F-16 墜海、WTI 守 $83.07；Moody's 降 NKE 至 A3 負展望；Tesla 與 SpaceX 趕聖誕前合併談判。",
+          "title": "納交所與 NYSE Arca 今晚正式啟動美股 23/5 交易；亞太盯緊日本 GDP、中國數據與北水 13 億掃小米",
+          "sum": "12/6 21:00 ET（週一 10:00 HKT）開閘僅限價單及 ±20% 漲跌停；日圓觸 161.17 迎 Q3 GDP 終值；港股北水單日掃 67 億。",
           "bullets": [
-            "荷姆茲海峽衝突築起油價底部：美軍 CENTCOM 一週內二度擊毀伊朗佈雷無人艇，伊朗報稱油輪轉駁起火爆炸，同日一架美軍 F-16 戰機於海峽附近墜毀（機師獲救）；雖波斯灣裝船量恢復至戰前逾八成兼 EIA 商業原油連累 4 週至 4.222 億桶，WTI 僅跌 1.53% 守 $83.07（布蘭特 $91.45，-1.61%）。",
-            "穆迪下調 Nike 評級至 A3 負面展望：Moody's 指產品重塑及大中華網上重組拖累 FY27–28 營收與利潤，料股息後自由現金流每年錄 $8–$12 億缺口至 FY29 方恢復。",
-            "三星百億併購與 AI 企業防禦落地：三星電子據報接近以約 $150 億美元收購數據中心散熱龍頭 Modine（MOD 盤後飆升）；日本第一生命明年 2 月率先採用 Anthropic Claude Mythos 護航 3,650 萬保戶；Tesla（$1.62T）與 SpaceX（$1.9T）特委會正加緊磋商力爭聖誕前敲定合併協議。"
+            "美股 23/5 交易今夜改寫市場微結構：經 12/4 最終測試通過，納斯達克、NYSE Arca 及 Cboe EDGX 連同 UTP SIP 將於美東週日（12/6）21:00（香港週一 10:00）啟動每日 23 小時、每週五天交易（僅 20:00–21:00 ET 休市 1 小時結算），夜盤僅接受限價單並設 ±20% 靜態漲跌幅限制、維持 T+1 結算。惟嘉信、富達、盈透及 Robinhood 尚未確認直連路由，初期深度較薄。",
+            "港股北水逢低承接韌性強：恒指全週跌 422 點（-1.8%）報 22,272 點，惟 HKET 統計北水單日掃入 6 大標的逾 67 億港元，其中大手吸納小米（1810.HK）13 億港元，外資 Pzena 亦買 2 億藍籌消費；道富 2027 展望超配日印及美大盤股，Natixis 指資金轉向電力基建與日圓回流。",
+            "日圓干預敏銳線與中國數據週：美日財長通話後 USD/JPY 週五一度逼近 161.17（收 160.64–161.17），靜待週一 12/7 日本 Q3 GDP 終值（初值年化 -0.1%，AI 企開支 +1.6%）驗證 12/17–18 日銀加息底氣（86% 料加至 1.50%）。中國週二貿易帳與週三 11 月 CPI/PPI 登場（10 月 PPI +5.7%）；字節跳動 Seed 稱國產卡可作關鍵支撐。"
           ],
-          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-          "ul": "CBS News / Moody's ↗"
+          "url": "https://mlq.ai/news/what-to-know-about-23-hour-us-stock-trading-before-it-starts-dec-6/",
+          "ul": "MLQ.ai / Morgan Lewis ↗"
         }
       ]
     },
     "en": {
-      "wrap": "Global markets experienced a sharp 'anti-tech rotation' over the past 24 hours as twin AI shocks collided with a post-quantum crypto rout. Stalled Q4 revenue at OpenAI (~$50B ARR) and Nvidia's (NVDA -7.81% to $138.81) first missed 10-Q deadline since 2006—coupled with 'material weaknesses' disclosures—knocked SOXX down over 6% and dragged the Nasdaq 100 (-2.59%) and Nasdaq Composite (-2.4% to 24,186.78) lower. Yet S&P 500 (-1.47% to 7,297.07) breadth remained positive as more stocks advanced than declined and the UK's FTSE 100 topped 11,000 intraday (+0.46% to 10,976). A shock -6,000 U.S. November payroll print pulled the 10-year yield down 7.5 bps to 5.014% without altering 100% odds for a +25 bps Fed hike on Dec 9. Meanwhile, post-quantum encryption warnings from the NSA and Bank of England plus Standard Chartered's target cut triggered a record $4B realized-loss crypto capitulation, driving BTC below $43,000 early Saturday HKT (~$42K low) while lifting Spot Gold (+1.69%) to $3,797/oz.",
+      "wrap": "While U.S. and European cash equity markets were closed over the weekend, 24/7 crypto markets, coordinated AI-cryptography disclosures, Nvidia's Washington fallout, and escalating Strait of Hormuz tanker attacks dominated the past 24 hours. On Saturday, OpenAI and Anthropic—alongside White House SI Force Chair Jay Clayton—confirmed their unreleased models discovered mathematical weaknesses in legacy internet encryption, while stressing NIST post-quantum standards remain intact and accelerating their own PQC migrations to 1H 2027. The calming rollout lifted Bitcoin off a near three-year low of $41,400–$41,679 (following $3.62B–$4.48B in liquidations and a $25M margin-call transfer by Trump Media) back toward $44,600–$44,972. In big tech, Alphabet ($3.463T) overtook Nvidia ($3.351T) as the second-largest U.S. company after House lawmakers released CEO Jensen Huang's closed-door transcript showing 138 \"I don't remember\" replies and Senate leaders set a Dec 7 Wachtell-report deadline. Geopolitically, Iran's IRGC claimed five oil tankers caught fire in eastern Hormuz (UKMTO confirmed three), while QatarEnergy warned full Ras Laffan LNG repairs will take until mid-to-end 2029. Traders now brace for 23/5 U.S. stock trading launching Sunday, Dec 6 at 9:00 p.m. ET (10:00 a.m. HKT Mon) ahead of Monday's Japan Q3 GDP revision and next week's FOMC/CPI gauntlet.",
       "list": [
         {
           "tag": "Global 1",
-          "title": "Nvidia Delays 10-Q for First Time Since 2006, Flags 'Material Weaknesses' as Governance & Export Probes Widen",
-          "sum": "Form 12b-25 pulls reliance on PwC's FY26 ICFR opinion and reviews Taiwan shipments; Huang's DOE Q-clearance revoked ahead of Dec 9 deadline.",
+          "title": "OpenAI & Anthropic Confirm Internet Encryption Weaknesses with White House, Pull PQC to 1H 2027 as BTC Rebounds to $44.6K",
+          "sum": "Joint statement affirms NIST standards intact and no immediate threat; 24h flush saw $3.62B–$4.48B liquidations, $1.25B ETF outflows & DJT 87% LTV.",
           "bullets": [
-            "First Missed 10-Q Since 2006 & Material Weaknesses: Nvidia (NVDA -7.81% to $138.81; -2% AH to $136.00) filed Form 12b-25 at 4:45 p.m. ET, taking the 5-day grace period through Wed, Dec 9 (FOMC day). The audit committee found senior management 'failed to set an appropriate tone at the top,' omitted conflict disclosures, and failed to escalate Speak Up Hotline complaints—withdrawing reliance on PwC's FY26 ICFR opinion while affirming Q3 revenue ($115.8B, +103% YoY).",
-            "Board Probe Expands to Puri & Taiwan Shipments: Started Nov 8 over CEO Jensen Huang's ties to a former Megaspeed executive and employee relationships, the independent probe now includes ex-EVP Ajay K. Puri's ties to a former SMCI sales leader and a compliance/accounting review of controlled Taiwan shipments.",
-            "Clearance Revocation & Senate NDAA Sanctions: CNN revealed Huang's 2019 DOE Q-level nuclear clearance was revoked; CBS linked a top SE Asian distributor to Chinese state/military entities; and Sen. Tim Scott added an 18-month China Blackwell ban to the NDAA ahead of Huang's classified Dec 10 House Intel hearing. SOXX fell >6%, ARM -10%+, AMD/AVGO -7%+, CRWV -12%+, ORCL -9.44%."
+            "White House & AI Labs Calm Cryptocalypse Panic: Per WSJ, FT, and Axios on Saturday, Anthropic and OpenAI confirmed unreleased model testing uncovered \"weaknesses in some of the cryptography that protects the internet,\" tightening research access and pulling PQC migrations forward to 1H 2027. Both firms—alongside OpenAI CRO Mark Chen, Dan Roberts, and White House SI Force Chair Jay Clayton—stressed NIST PQC standards remain intact with \"no immediate threat.\"",
+            "Leveraged Margin-Call Flush & Corporate LTV Cracks: Prior to the Saturday rollout, BTC plunged 18.47% to $41,540.70–$41,679 (Extreme Fear 2–9) before rebounding to $44,600–$44,972 (ETH $1,407.08, SOL $57.57). CoinGlass logged $3.62B–$4.48B in 24h liquidations ($3.66B longs) and spot BTC ETFs shed $1.25B over two days (led by BlackRock IBIT). Trump Media (DJT) wired $25M to meet a margin call on its uncollared $200M Blockchain.com loan—still leaving an acute 87% LTV—while Maple Finance confirmed broad calls and Willy Woo sold 80% of his BTC.",
+            "False Satoshi Alarm Debunked & Jan 2027 Opt-In BIPs: Arkham Intelligence clarified viral claims of a 50-BTC \"Satoshi\" transfer resulted from a hacked mislabeling bug, while Blockstream CEO Adam Back dismissed circulating attack papers as physically impossible ahead of Jan 2027 Bitcoin PQC BIPs by Jonas Nick and Tim Ruffing."
           ],
-          "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
-          "ul": "StockTitan / SEC ↗"
+          "url": "https://stockanalysis.com/news/anthropic-openai-speed-up-post-quantum-switch/",
+          "ul": "WSJ / StockAnalysis ↗"
         },
         {
           "tag": "Global 2",
-          "title": "OpenAI $50B Revenue Stall & Nscale IPO Delay Shake AI Trade as Anthropic Tops Tesla & TSMC Adds $100B in Arizona",
-          "sum": "Nscale IPO pushed to Mar 2027 jeopardizes $44.6B Anthropic deal; ANT ($1.7T) joins Nasdaq-100 Dec 21; Solidigm cancels $45B NY NAND fab.",
+          "title": "Alphabet Overtakes Nvidia in Market Cap as Huang's 138 'I Don't Remember' Replies Fuel Senate Subpoena Threats; Musk Flags GPU Rent Split",
+          "sum": "GOOGL ($3.463T) passes NVDA ($3.351T) behind AAPL; S&P puts AA rating on watch; Democrats set Dec 7 Wachtell deadline; ORCL sinks to $97.19.",
           "bullets": [
-            "OpenAI ARR Plateau & Neocloud Financing Cracks: WSJ reported OpenAI's annualized revenue stalled near $50B (~20% behind Q4 goals after tepid GPT-6.2 adoption), prompting an internal memo prioritizing monetization for a 2027 IPO. UK AI cloud firm Nscale pushed its IPO to March 2027 after investors bid $16B–$19B vs. its $30B+ target, risking its 6-year $44.6B Anthropic compute deal.",
-            "Rotation to Monetized Leaders & Dec 21 Passive Inflows: Anthropic (ANT +4.10% to $126.00) topped $1.7T market cap—overtaking Tesla (-3.32%, ~$1.62T)—ahead of Dec 21 Nasdaq-100 fast-track inclusion (>$12B JPM passive inflow est.; Dec 15 303M-share lockup expiry). LNG & ROIV join the S&P 500 Dec 21; cybersecurity leaders S (+19%+), DOCU (+15%+), and FTNT (+8%+) surged.",
-            "TSMC Expands U.S. Fab Plan While Solidigm Exits NY: TSMC CEO C.C. Wei pledged an extra $100B in Arizona ($365B total) citing tight leading-edge supply, whereas SK Hynix's Solidigm canceled its $45B Marcy, NY NAND fab over weak NAND demand and stalled Dalian China export licenses—sinking KOSPI -5.0% and Nikkei -2.70%, while Southbound Stock Connect poured >HK$7.1B into HK Tracker Fund."
+            "Alphabet Passes Nvidia for #2 U.S. Market Cap: After Friday's 7.81% drop to $138.81 ($133.63–$136 AH, down >$2T from its $5.76T Oct peak), NVDA fell to $3.351T—overtaken by Alphabet ($3.463T) behind Apple ($5.026T)—as S&P Global placed NVDA's AA credit rating on negative watch.",
+            "Congressional Backlash & Board Subpoena Risk: House Foreign Affairs Chair Brian Mast and China Select Chair John Moolenaar released Huang's Dec 1 transcript showing 138 \"I don't remember\" replies (>200 total don't know/recall answers), despite admitting early-2026 awareness of China smuggling and naming Commerce Secretary Howard Lutnick (Dec 17 Senate testimony). Senate Banking Chair Tim Scott and Sen. Elizabeth Warren weighed subpoenaing the entire board, with Democrats setting a Dec 7 deadline for the Wachtell report and Scott setting a Dec 10 record-preservation deadline.",
+            "Street Split & Compute Bifurcation: Dan Ives defended a $250 target even without 15%–20% China revenue while Paul Meeks flagged Dec 17 hearing risks; Oracle (ORCL) fell below $100 to a 3-year low ($97.19–$97.52, -56.4% YoY) on OpenAI's $50B ARR stall and shareholder suits. Early Sunday HKT, Elon Musk posted that rental rates for large high-quality GPU clusters are rising sharply while small clusters fall, highlighting acute SpaceX/Grok compute demand."
           ],
-          "url": "https://en.oninvest.com/article/top-stories-this-morning-anthropic-to-join-the-nasdaq-100-openai-falls-short-of-revenue-target",
-          "ul": "OnInvest / WSJ ↗"
+          "url": "https://www.livemint.com/companies/news/google-surpasses-nvidia-in-market-cap-as-jensen-huangs-company-delayed-an-sec-quarterly-filing-over-material-weakness-11796437144277.html",
+          "ul": "Bloomberg / Mint ↗"
         },
         {
           "tag": "Global 3",
-          "title": "Bitcoin Plunges Below $43,000 on Post-Quantum Panic as Standard Chartered Halves Targets & Treasuries Crack",
-          "sum": "BoE & NSA urge fast PQC upgrades and StanChart cuts 2026 BTC target to $60K; Glassnode logs $4B realized losses, lifting Gold to $3,797.",
+          "title": "Iran Claims 5 Oil Tankers Exploded in Hormuz as Qatar Delays Full Ras Laffan LNG Recovery to 2029 & Pentagon Flags $45B Munitions Gap",
+          "sum": "UKMTO confirms 3 strikes plus Indian tanker hit; QatarEnergy extends force majeure, lifting US LNG outlook; Golden Dome completes live-fire command test.",
           "bullets": [
-            "Regulatory PQC Urgency & StanChart Target Cut: Following NSA's Dec 2 warning, the Bank of England urged UK lenders to accelerate PQC migration ahead of 2035, and IBM CEO Arvind Krishna said upgrades are needed 'now.' Standard Chartered's Geoffrey Kendrick cut his end-2026 BTC forecast from $100K to $60K and halved 2027–2030 targets, flagging ~2M BTC in exposed self-custody wallets.",
-            "Record Capitulation & Corporate Treasury Wobble: BTC breached $50K Friday and broke $43,000 early Saturday HKT (~$42K low, -16%+ in 24h), pulling ETH near $1,399 and SOL to ~$56.8. Glassnode tracked a record $4B daily realized loss Thursday; Metaplanet approved selling up to 15% of its 44,000 BTC stack and scrapped its 100K goal, while Strategy (MSTR -9%+) faces ~$25.9B unrealized losses at $42K.",
-            "Physical Bullion Absorbs Safe-Haven Flows: Spot Gold rose +1.69% to $3,797/oz and Silver climbed +1.70% to $46.34 as Poland's central bank governor Adam Glapinski proposed raising gold reserves from 700 tonnes to 1,000 tonnes by end-2027."
+            "Strait of Hormuz Tanker Escalation: Iran's IRGC Navy claimed five oil tankers exploded and caught fire in eastern Hormuz Saturday night over alleged illicit STS transfers; UKMTO verified three strikes and Indian tanker MT Desh Viraat was hit off Fujairah (all 33 crew safe), bringing Dec 2–5 incidents to at least 10 amid Saudi-Houthi Farasan clashes and urgent Saudi-Iranian FM talks in Doha.",
+            "Qatar's Multi-Year LNG Outage Boosts U.S. Exporters: Qatari Energy Minister Saad Sherida Al Kaabi told CNBC Saturday Hormuz disruptions cost \"billions and billions\" (~$20B/yr from a 17% outage), confirming LNG force majeure will be periodically extended and full Ras Laffan repairs on two damaged trains will slip to mid-to-end 2029—pushing buyers toward record U.S. LNG exports (12.06M tonnes in Nov; Cheniere LNG joins S&P 500 Dec 21). WTI/Brent settled near $83.07 / $91.45.",
+            "Space Defense & Munitions Deficit: Reuters and Bloomberg reported a Pentagon official estimating a $45B U.S. munitions shortfall as space commanders warned of China's anti-satellite weapon test and Defense Secretary Pete Hegseth confirmed live-fire command tests for the Golden Dome shield."
           ],
-          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-          "ul": "Decrypt / Glassnode ↗"
+          "url": "https://houseofsaud.com/iran-5-tankers-hormuz-december-2026/",
+          "ul": "House of Saud / CNBC ↗"
         },
         {
           "tag": "Global 4",
-          "title": "Surprise -6,000 U.S. Payrolls Pulls Treasury Yields to 5.01% Without Derailing Next Week's Fed Hike Odds",
-          "sum": "178K labor-force exits mask cooling hiring (4.0% UR, +3.0% YoY wages); Dec 9 +25bps stays 100% priced amid fierce Fed policy debate.",
+          "title": "Central Banks Brace for Divergent Rate Week (Fed +25bps, BoC, RBA, SNB) & Global Sovereign Gold Buying Hits 40t Amid Buffett Farewell",
+          "sum": "Dec 9 Fed +25bps priced 96%–100% while 2027 dot plot divides Goldman, BofA & Siegel; China (+26t) & Poland (+17t) lead 7th month of gold buying.",
           "bullets": [
-            "Mixed Payrolls Show Cooling Underlying Demand: Nov NFP fell -6,000 vs. +90,000 consensus with -78,000 two-month revisions and cooling AHE (+0.2% MoM / +3.0% YoY). Unemployment dipped to 4.0% purely due to 178,000 labor-force exits (participation 61.8%), while UMich Sentiment rose +4.2 to 55.7 with 1Y inflation easing to 3.5%.",
-            "Yields Fall Yet Dec 9 Hike Remains Locked: US 10Y yields dropped 7.5 bps to 5.014% (2Y -8 bps to 4.81%) and DXY eased to 104.95; implied 2027 Fed hikes shrank from ~4 to ~2, while Dec 9 (+25 bps) stayed 100% priced.",
-            "Fierce Wall Street & White House Debate: Citi's Andrew Hollenhorst warned above-target inflation prevents a pause and GSAM sees a Q1 follow-on hike, whereas Tai Wong noted 50bp tail risk is dead. NEC Director Kevin Hassett said the Fed 'will hike, but shouldn't,' echoing Apollo's Torsten Slok warning against repeating the ECB's 2011 policy mistake."
+            "Fed +25bps Locked Despite -6K NFP, 2027 Dots Crucial: Futures price 96%–100% odds of a +25 bp Fed hike to 4.00%–4.25% on Dec 9, trimming 2027 expectations toward ~2 hikes. Goldman's Jan Hatzius expects 1–2 hikes in 2027, BofA sees Dec/Jan/Mar hikes, AllianceBernstein's Eric Winograd warns >2 hikes in the SEP would trigger a hawkish shock, and Jeremy Siegel calls three 2027 hikes a major mistake. US 10Y ended near 5.014%–5.02% (+8 bps W/W) while HY spreads narrowed 29 bps to 3.48%.",
+            "Sharp Global Policy Divergence: Next week sees RBA holding 4.85% (Tue), BoC and RBNZ hiking 25 bps (Wed), SNB hike odds easing to ~20% (Thu), Brazil holding 13.75%, and RBI having already hiked 50 bps to 6% (+430 pts Sensex). Meanwhile, the WEF invited ECB President Christine Lagarde to serve as Chair.",
+            "Central Bank Gold Accumulation & Buffett Burial: World Gold Council data published Dec 6 showed 40 tonnes of net sovereign gold buying in Oct—led by China (+26t to 2,435t) and Poland (+17t to 700t)—lifting Feb gold +3.1% W/W to $3,783.30 ($3,797 spot). Warren Buffett (96) was privately laid to rest in Omaha Thursday as FT and HKET focus on CEO Greg Abel's ~$400B cash pile."
           ],
-          "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
-          "ul": "Nasdaq / Barchart ↗"
+          "url": "https://m.economictimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
+          "ul": "Reuters / WGC ↗"
         },
         {
           "tag": "Global 5",
-          "title": "Hormuz Drone Clashes Cushion Oil's Slide While Moody's Downgrades Nike & Samsung Eyes $15B Modine Deal",
-          "sum": "CENTCOM destroys second IRGC drone boat as F-16 goes down (WTI $83.07); NKE cut to A3 negative; Tesla/SpaceX race for pre-Christmas merger.",
+          "title": "Nasdaq & NYSE Arca Launch 23/5 Overnight Trading Tonight (Dec 6, 9 p.m. ET) Ahead of Japan Q3 GDP, China Data & HK Southbound Inflows",
+          "sum": "Overnight session limits orders to limit orders & ±20% bands; USD/JPY brushes 161.17 ahead of GDP; Southbound pours HK$1.3B into Xiaomi.",
           "bullets": [
-            "Strait of Hormuz Floor Limits Energy Pullback: CENTCOM destroyed a second IRGC mine-laying sea drone and a U.S. F-16 crashed near Hormuz (pilot rescued) alongside an Iranian tanker explosion—capping WTI's slide at -1.53% ($83.07/bbl; Brent $91.45, -1.61%) despite Gulf loadings >80% pre-war and a 4th weekly EIA crude build (422.2M bbls).",
-            "Moody's Downgrades Nike (NKE) to A3 Negative: Moody's cited product resets and Greater China e-commerce restructuring driving FY27–28 revenue contraction and $800M–$1.2B annual post-dividend FCF shortfalls through FY28.",
-            "Thermal M&A, Enterprise AI Defense & Mega-Merger Talks: Samsung is reportedly nearing a ~$15B buyout of Modine (MOD surged AH); Daiichi Life tapped Anthropic's Claude Mythos from Feb 2027 to guard 36.5M policyholders; and Tesla ($1.62T) and SpaceX ($1.9T) special committees are racing toward a potential pre-Christmas merger deal."
+            "U.S. Equities Go 23/5 Tonight: Following Dec 4 readiness tests, Nasdaq, NYSE Arca, and Cboe EDGX plus the UTP SIP launch 23-hour, 5-day trading Sunday, Dec 6 at 9:00 p.m. ET (10:00 a.m. HKT Mon). Overnight hours (9 p.m.–4 a.m. ET) accept limit orders only with ±20% static price bands and T+1 settlement, though major retail brokers haven't confirmed direct exchange routing—creating thin liquidity into Broadcom, Adobe, Costco, and FOMC.",
+            "Hong Kong Bargain Hunting & Institutional Shifts: Despite HSI slipping 1.8% W/W (-422 pts to 22,272), HKET tracked HK$6.7B in single-day Southbound top-6 inflows led by HK$1.3B into Xiaomi (1810.HK). State Street's 2027 outlook overweights Japan, India, and U.S. large caps, while Natixis flags rotation from AI capex into power grids and yen repatriation.",
+            "Japan Q3 GDP & China Trade/CPI Week: USD/JPY touched 161.17 Friday ahead of Monday's Japan Q3 GDP revision (prelim -0.1% annualized; AI capex +1.6%) and the Dec 17–18 BoJ meeting (86% see hike to 1.50%). China reports Nov trade Tue and Nov CPI/PPI Wed (Oct PPI +5.7% YoY) as ByteDance Seed endorsed domestic AI training chips."
           ],
-          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-          "ul": "CBS News / Moody's ↗"
+          "url": "https://mlq.ai/news/what-to-know-about-23-hour-us-stock-trading-before-it-starts-dec-6/",
+          "ul": "MLQ.ai / Morgan Lewis ↗"
         }
       ]
     }
   },
   "step2": {
-    "subtitle": "2026-12-05 Daily Financial Analysis（09:25 HKT 最新版）",
+    "subtitle": "2026-12-06 Daily Financial Analysis（09:20 HKT 最新版）",
     "zh": {
-      "wrap": "2026 年 12 月首週收官，市場正由「無差別 AI 算力資本開支牛市」切換至「資產負債表、合規管治與真實現金流驗證期」。三大結構衝擊交織：(1) OpenAI 年化營收停滯 $50B（遜 Q4 目標 ~20%）、Nscale 推遲 IPO 至 2027/03 威脅 $446 億 Anthropic 合約，疊加輝達（NVDA -7.81%）首度遲交 10-Q 並揭露內控重大缺陷與台灣出貨覆查；(2) -6,000 非農令 10Y 美債息退回 5.014%（2027 加息定價由 ~4 次縮至 ~2 次），但 12/9 +25 bps 仍達 100% 共識；(3) NSA 與英倫銀行催遷抗量子密碼（PQC）兼渣打降 BTC 目標至 $60K，引發週五至週六幣市爆倉跌穿 $43K，資金流向黃金（$3,797）、網安、醫藥與英國大藍籌（FTSE 盤中破 11,000）。",
+      "wrap": "綜合週末六大美股與量化渠道視角，市場並非全面步入「AI 泡沫爆破」，而是出現了極端劇烈的雙層撕裂：一方面，Uncle Stock Notes（以 12/9 輝達 10-Q 補交死線為清倉紅線）與 FOMOSoc（拆解法律長 Tim Teter 與黃仁勳證詞背後的《AI OVERWATCH》及《晶片安全法案》立法圍堵）同時警告最高階 AI 算力已全面升級為「國安受控資產」，Cannon Trading / TrendSpider 更直指 SPX（7,297.07）跌破 7,320 / 7,438 Gamma 翻轉線令造市商週一開盤即陷入負 Gamma（Short Gamma）被動助跌格局；但另一方面，馬斯克凌晨披露大型高質素 GPU 集群租金飆升、高盛 CY27 DRAM 結構緊缺與 GE Vernova（GEV）燃氣輪機爆單至 2032 年（加價 50%）證明頂尖物理基建與記憶體瓶頸依然高度緊繃。在此同時，白宮與 OpenAI/Anthropic 週末聯手為「後量子密碼（PQC）突襲」降溫（BTC 由 $41,541 三年低位彈至 $44,600–$44,972），全球正式迎來今夜（12/6 21:00 ET）納交所 23/5 美股夜盤啟動與下週 12/9 FOMC（+25bps 鎖定 96%–100%）× 12/10 CPI × 12/11 美國政府斷糧死線。",
       "list": [
         {
           "tag": "分析 1",
-          "title": "大叔美股筆記：《BAAJA》能源審批改革三大選股門檻與 12/11 聯邦臨時撥款懸崖",
-          "sum": "FERC 擴張跨州輸電／管線審批權，惟大叔警防盲追概念股，須嚴審美國本土營收、真實認證訂單與估值；緊盯 P.L. 119-103 12/11 到期。",
+          "title": "Uncle Stock Notes 大叔美股筆記：NVDA 10-Q 清倉紅線、-20% 壓力測試與《BAAJA》× 12/11 撥款懸崖",
+          "sum": "大叔強調 10-Q 過期即清倉走人，已先後分批砍倉並督促檢查台灣供應鏈信用；同步盯緊 FERC 併網三關與 12/11 P.L. 119-103 到期。",
           "bullets": [
-            "BAAJA 過關擴張聯邦能源審批權：大叔 12 月 3 日最新長文拆解國會跨黨派通過之《BAAJA》改革，擴大聯邦能源管理委員會（FERC）對跨州高壓輸電與天然氣管線之審批及費率權限，並壓縮環評及訴訟拖延時程。",
-            "提示「間接且分年發酵」，嚴設三大選股門檻：警告勿盲目追高題材股，須嚴格檢驗三大門檻——美國本土營收佔比、是否已獲公用事業或數據中心客戶認證與真實訂單、以及預期是否已被高估值透支。",
-            "12 月 11 日聯邦撥款到期風險：配合大叔追蹤之美國臨時預算案 P.L. 119-103 將於下週五（12/11）到期，國防與聯邦撥款續期談判將與 CPI 接力考驗市場波動率。"
+            "NVDA 12/9 Form 10-Q 清倉紅線：大叔 12/5 投資日記直言「10Q 是我的紅線。沒展延、直接過期，我立馬清倉走人」，披露早前已先沽一半、隨後再砍餘倉一半，嚴控單一合規與審計風險。",
+            "全組合 -20% 壓力測試與台灣供應鏈警戒：建議投資者主動壓低倉位，並為組合設定額外 -20% 跌幅壓力測試；同時提醒密切檢視台灣上中游供應鏈面對美系客戶與出口審查的雙向信用壓力。",
+            "《BAAJA》電網審批三關與 12/11 撥款到期：重申《BAAJA》擴大 FERC 審批權後須逐一檢核變壓器交期、區域併網隊列與電網互聯三關，切忌盲追題材，並警戒 12/11 聯邦臨時撥款案 P.L. 119-103 到期風險。"
           ],
-          "url": "https://unclestocknotes.substack.com/p/baaja",
-          "ul": "大叔美股筆記 ↗"
+          "url": "https://unclestocknotes.substack.com/p/261204-substack",
+          "ul": "Uncle Stock Notes ↗"
         },
         {
           "tag": "分析 2",
-          "title": "Apollo (Torsten Slok) 48% 科技集中度警告 × 華爾街/白宮激辯聯儲「2011 年誤判」風險",
-          "sum": "計入 SpaceX 與 ANT 後科技佔標普達 48%，NVDA $6,680–$7,000 億企業承諾佔 GDP 2%；Citi 撐鷹 vs. Slok/Hassett 諫阻誤加息。",
+          "title": "FOMOSoc KP 第71期 × Tim Teter 證詞揭密：NDAA 夾帶《AI OVERWATCH》立法圍堵重塑 GPU 估值上限",
+          "sum": "法務長 Teter 曾將商務部 H200 條款轉交阿里字節修改；國會擬藉 12/11 撥款綁定 NDAA 收回放行權，並壓縮東南亞 3P 推論溢價。",
           "bullets": [
-            "Apollo 警示極端集中與循環融資等同緊縮：Torsten Slok 12/4 警告計入 SpaceX 與 Anthropic 後科技已佔標普 500 高達 48%（佔私募股權 36%），主動分散至非科技已成關鍵；同時測算輝達約 $6,680–$7,000 億企業承諾佔美 GDP ~2%，一旦 2027 年 Hyperscaler 資本開支煞車，等同聯儲局額外加息 50 bps。",
-            "Slok 與白宮 Hassett 齊警勿重演 2011 歐央行錯誤：白宮 NEC 主任 Kevin Hassett 週六直言聯儲「會加息，但唔應該加」，呼應 Slok 力勸 Kevin Warsh 切勿犯 2011 年歐央行過早加息錯誤；Tai Wong 則指 -6K 非農已埋葬 50 bps 風險。",
-            "投行鷹派仍撐 12/9 及明年 Q1 加息：花旗 Andrew Hollenhorst 指高於目標的通脹令疲弱就業無法阻止收緊；高盛資管預期 12 月加 25 bps 後明年首季再出手；Audacity Capital 提醒聯儲路徑對金價影響大於幣圈避險。"
+            "第71期（付費週報，摘要由 NoteStack 披露）核心：拆解 OpenAI 零增長對算力連鎖衝擊、AI 與 BTC 的密碼重定價關聯，並點出黃仁勳 138 次「不知道」乃宣誓作證下「成本最低的合規應對」。",
+            "Tim Teter 證詞與 NDAA 立法收回放行權：12/4 公開筆記披露法務長 Tim Teter（12/2 證詞）曾將商務部副部長 Jeffrey Kessler 之 H200 出口條款轉交阿里、字節修改再回饋政府；跨黨派參議員（Warren、Banks）正推動將《AI OVERWATCH Act》及強制定位追蹤《晶片安全法案》夾帶入與 12/11 撥款綁定的 NDAA。",
+            "地緣籌碼與東南亞 3P 推論定價權侵蝕：警告北京手握 2027 年 1 月「釜山休戰」到期前重稀土反制籌碼；此外東南亞 2028 年機房用電因 1P 訓練禁令預計大砍 33%，而轉向 3P 推論 API 買家將比過往訓練大客更計較成本，永久壓低 NVDA 倍數上限。"
           ],
-          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
-          "ul": "Apollo Daily Spark ↗"
+          "url": "https://www.fomosoc.com/p/openaiainvidia-kp71",
+          "ul": "FOMOSoc ↗"
         },
         {
           "tag": "分析 3",
-          "title": "TradingView / Stocktwits & TrendSpider 資金輪動：標普「升多跌少」與 12/21 被動換血",
-          "sum": "Alex King 指納指仍守 11 月及 7 月急挫低點之上；散戶熱議 ANT 反超 TSLA 與三星 $15B 購 MOD；北水掃逾 HK$71 億盈富。",
+          "title": "TrendSpider & Cannon Trading 期權警報：SPX 失守 7,438 入 Short Gamma vs. IWM 綠燈＆NVDA $390B 承諾",
+          "sum": "SPX 跌穿 7,320 破位線與 7,400 Put Wall 令造市商週一被動助跌；TrendSpider 指 IWM 連四日領漲並揭 NVDA 多年度承諾暴增至 $390B。",
           "bullets": [
-            "Cestrian Capital 技術面解讀與市場廣度：Seeking Alpha 分析師 Alex King 指極冷非農已壓低美債息與美元，股市受累 purely 因「輝達管治鬧劇」，標普 500 內部呈現「升多跌少」、納指仍企穩 11/5 及 7 月低位之上，呼籲勿被純波動率打亂節奏。",
-            "Stocktwits 與 TrendSpider 流向分化：散戶對 SPY/QQQ 維持看漲、對 DIA 偏看跌，聚焦 Anthropic ($1.7T) 反超 Tesla ($1.62T) 及三星傳 $150 億購 Modine (MOD)；週中大額 SPY 12 月底 $740/$760 Call 掃單面臨 10-Q 延期後的波動率重定價。",
-            "12/21 被動資金換血與防禦吸金：ANT 12/21 納入納指 100（估 >$120 億買盤，先過 12/15 3.03 億股解禁），LNG 與 ROIV 同日入標普 500；網安 S (+19%+)、DOCU (+15%+)、FTNT (+8%+) 領漲，港股北水兩日掃逾 HK$71 億盈富及 MiniMax 升 17%。"
+            "Cannon Trading Issue #048 負 Gamma 警報：Eli Levy 與 Frank Cappelleri 指 SPX（7,297.07）週五失守 7,320 破位線、7,400 Put Wall 及 7,438 Gamma Flip，令造市商週一開盤處於 Short Gamma，若無法迅速收復 7,400–7,438 恐下望 7,200 支撐與 7,000 目標。",
+            "TrendSpider 風格輪動與 $390B 供應承諾：Mike Toney-Hoffman 指 SPY ($728.08) 受阻 50% Fib 與看跌 9/21 EMA 雲、QQQ ($654.41) 動能轉灰（下看 $643），惟代表小型股的 IWM ($275.80, +0.73% W/W) 連續四日維持綠色動能濾鏡；同時揭露 NVDA 表外多年度供應採購承諾由上季 $279B 暴增至 $390B。",
+            "半導體焦點切換 AVGO 財報與關鍵技術位：TrendSpider 聚焦週三盤後 Broadcom（AVGO 營收預年增 +94%、FY27 AI 指引 $115B）與 TNX 5.02%；Cannon 標註 NVDA 週線 200 DMA ~$124（Fib $121.70，反彈阻力 $150.42–$152.50），ORCL 失守百元後下看 $88 / $74。"
           ],
-          "url": "https://www.tradingview.com/news/seekingalpha:1444d49ad094b:0-nasdaq-ends-2-4-wall-street-bleeds-as-ai-trade-tumbles/",
-          "ul": "TradingView / Seeking Alpha ↗"
+          "url": "https://trendspider.com/blog/market-update-into-december-7th-2026/",
+          "ul": "TrendSpider / Cannon ↗"
         },
         {
           "tag": "分析 4",
-          "title": "結構拆解 (A)：AI 硬件治理折價與上游晶圓分化（台積電 +$1,000 億 vs. Solidigm 撤 $450 億）",
-          "sum": "NVDA 單週蒸發 $2,810 億市值並展開 12/9–12/10 雙重考驗；邏輯代工加碼 vs. NAND 退守，Neocloud 融資裂縫擴大。",
+          "title": "Wall Street Breakfast × Apollo (Torsten Slok) × 投行分歧：今夜 23/5 微結構與 2027 點陣圖風險",
+          "sum": "Slok《13 Sparks》警荷姆茲油運衝擊推動高息長期化；華爾街對 2027 加息次數分裂（高盛 1–2 次 vs 美銀連 3 次 vs Siegel 反對）。",
           "bullets": [
-            "NVDA 合規與治理裂痕重塑風險溢價：Form 12b-25 撤回 PwC 內控信賴、台灣受控出貨重估、DOE Q 級許可被撤、東南亞分銷商審查及 NDAA 18 個月禁華草案，令治理折價壓倒訂單能見度，單週蒸發約 $2,810 億市值；12/9 補交 10-Q 與 12/10 眾院情報閉門聽證成生死考驗。",
-            "Neocloud 高槓桿融資裂縫浮現：OpenAI $50B ARR 停滯加上 Nscale 因估值砍半推遲 IPO 至 2027/03（威脅 $446 億 Anthropic 合約），引爆 CRWV (-12%+)、NBIS (-11%+)、ORCL (-9.44% 逼近三年低位) 拋售。",
-            "「邏輯代工進、NAND 儲存退」格局：台積電亞利桑那再砸 $1,000 億（美承諾 $3,650 億）印證先進製程爆滿；SK 海力士 Solidigm 因 NAND 轉弱及大連廠設備許可受阻撤出紐約 Marcy $450 億雙廠案，拖累韓股 KOSPI 挫 5%。"
+            "Apollo 13 Sparks 警示能源與長端債壓：Torsten Slok 指中東關鍵海峽油運銳減已傳導至通脹與美債長端需求疲軟，維持「高利率長期化」（Higher for Longer）判斷；AI 基建已成 GDP 主引擎，惟建置延誤與合約裂縫正外溢實體信貸。",
+            "Wall Street Breakfast 鎖定 23/5 美股夜盤啟動：詳列今夜 12/6 21:00 ET 納斯達克、NYSE Arca 與 Cboe EDGX 23/5 交易上線細節（限價單、±20% 靜態漲跌停），提醒主要大型零售券商直連路由未定下之初期深度考驗。",
+            "12/9 FOMC 後 2027 路徑激辯：96%–100% 鎖定下週三 +25bps 至 4.00%–4.25%；高盛 Jan Hatzius 料明年再加 1–2 次、美銀料 12/1/3 月連加、聯博 Eric Winograd 警告點陣圖若示多於 2 次將引爆鷹派震盪，華頓 Jeremy Siegel 則直斥加息三次屬錯誤。"
           ],
-          "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
-          "ul": "StockTitan / Reuters ↗"
+          "url": "https://www.apolloacademy.com/the-year-ahead-in-13-sparks/",
+          "ul": "Apollo / Seeking Alpha ↗"
         },
         {
           "tag": "分析 5",
-          "title": "結構拆解 (B)+(C)：負非農撞「倒置 FOMC/CPI 日曆」與抗量子加密擠兌傳導至黃金",
-          "sum": "12/9 議息與 12/10 CPI 相隔不足 19 小時；Glassnode $40 億投降、MSTR 浮虧 $259 億與 Metaplanet 減持權推升金價至 $3,797。",
+          "title": "專題拆解 (A)：AI 國安治理寒流（GOOGL 反超 NVDA／ORCL 破百）vs. 大集群漲租＆CY27 記憶體/輪機物理缺貨",
+          "sum": "華府問責壓縮 NVDA 倍數並見 S&P 負面觀察，但馬斯克證實大型 GPU 集群漲租、高盛料 DRAM 缺至 CY27、GEV 燃氣輪機爆單至 2032。",
           "bullets": [
-            "48 小時「先議息、後 CPI」極端波動視窗：-6K 非農（前兩月下修 -78K、時薪 +3.0%）配合 17.8 萬人退場壓低 10Y 債息至 5.014%，2027 加息定價減半至約 2 次；12/9 Warsh 記者會後不足 19 小時即公布「倒置日曆」11 月 CPI，疊加 12/11 撥款到期與荷姆茲衝突（WTI $83.07），通脹超預期隨時推債息重測 5.11%–5.20%。",
-            "抗量子恐慌引爆企業囤幣反射風險：NSA、BoE 與 IBM 催促即時遷 PQC，渣打估算 ~200 萬枚公鑰暴露 BTC 並砍 2026 目標至 $60K；Glassnode 錄 $40 億已實現虧損、Metaplanet 准沽 15% 持倉、Strategy 面對 ~$259 億浮虧，BTC 穿 $43K。",
-            "無私鑰實物黃金成流動性終點：現貨金急彈 1.69% 至 $3,797/oz、白銀升 1.70% 至 $46.34，同時波蘭央行擬 2027 年底擴金儲至 1,000 噸。"
+            "治理合規折價衝擊單一 GPU 與雲債鏈：Alphabet（$3.463T）反超 NVDA（$3.351T，較 10 月高點累失逾 $2T），伴隨 12/7 Wachtell 報告、12/9 10-Q、12/10 保全死線及 $3,900 億採購承諾引發 S&P AA 負面觀察；ORCL 跌穿百元（$97.19–$97.52）反映 OpenAI $50B 停滯與訴訟壓力，東南亞 2028 機房電需亦因 1P 禁令估降 33%。",
+            "馬斯克一手證實算力「大小集群極端分化」：週日凌晨 HKT 01:29 馬斯克發文指「大型高質素 GPU 集群租金正顯著上升，小型集群租金卻在下跌」，揭示前沿訓練對超大規模集群仍嚴重供不應求。",
+            "記憶體與發電渦輪物理瓶頸鎖死至 2027–2032：Drive X News Driver 確認高盛料 DRAM 短缺延至 CY27、三星 2027 NAND 零淨擴產（DC 滿足率 <70%）兼 LTA 預付款湧現、MU（~$133.2B 年營收）12/9 解禁 CHIPS 回購，GEV 燃氣輪機排滿至 2032 年兼漲價 50%——聚焦 12/9 AVGO 與 12/10 CIEN 承接力。"
           ],
-          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-          "ul": "Decrypt / Apollo ↗"
+          "url": "https://x.com/elonmusk/status/2129238004443009475",
+          "ul": "X / Drive 產業鏈 ↗"
         },
         {
           "tag": "分析 6",
-          "title": "關鍵技術位、指數換血資金流與未來 7–16 日交易地圖（NVDA / ANT / BTC / Gold / US10Y）",
-          "sum": "彙整五大核心資產支撐阻力：NVDA 盯 $130/$145、ANT 盯 $115/$135、BTC 盯 $40K/$48K、黃金 $3,640/$3,850、日圓 160.90 警戒。",
+          "title": "專題拆解 (B)：白宮/OpenAI/ANT 緊急拆彈 PQC、DJT 87% LTV 警訊、50 BTC 誤報澄清與 23/5 薄夜盤",
+          "sum": "PQC 遷移提至 1H 2027 且 Opt-in BIP 不凍幣令 BTC 彈回 $44.6K–$44.97K；惟 DJT 補倉後 LTV 仍達 87%，CME 商業 COT 32.5% 尚未見底。",
           "bullets": [
-            "NVDA ($138.81 / AH $136) 與 ANT ($126)：NVDA 支撐 $130.00 / $125.00、阻力 $145.00 / $150.50（12/9 10-Q 死線、12/10 HPSCI 聽證、12/17 盧特尼克聽證）；ANT 支撐 $115 / $111、阻力 $132–$135（12/11 Russell 重組、12/15 3.03 億股解禁、12/21 ANT 入納指 100 >$12B 買盤 & LNG/ROIV 入標普）。",
-            "BTC (<$43K) 與黃金 ($3,797) / 白銀 ($46.34)：BTC 關鍵支撐 $40,000 / $38,500、阻力 $48,000 / $50,000（觀察 PQC 遷移進展、穩定幣淨流量及 Strategy/Metaplanet 融資壓力）；黃金支撐 $3,640–$3,700、阻力 $3,850（白銀 $43.00 / $48.00），迎 12/9 FOMC 與 12/10 CPI。",
-            "US10Y (5.014%) 與 USD/JPY (160.64)：10Y 支撐 4.90%、阻力 5.11%–5.20%；USD/JPY 支撐 158.50、阻力 160.90–162.00（12/7 日本 Q3 GDP 終值、12/9 FOMC/BoC、12/10 美國 CPI，防範美日 160.90 實質干預）。"
+            "無對沖高 LTV 幣押貸款現結構裂縫：BTC 急挫至 $41,540.70–$41,679 引爆 $36.2–$44.8B 爆倉及兩日 $12.5B ETF 淨流出；特朗普媒體（DJT）因 $2 億無 collar BTC 抵押貸款追保急補 $2,500 萬後淨 LTV 仍高達 87%，Willy Woo 亦清倉 80%。",
+            "兩大幣圈謠言證偽配合官方 PQC 降溫：TradingView 澄清 130 餘筆 50 BTC（約 3,400 枚）乃早期礦工 P2PK 轉 SegWit 自託管升級而非中本聰沽貨；Brink 主席 Mike Schmidt 證實 2027/1 PQC 軟分叉採 Opt-in 且絕不凍結舊幣，配合 OpenAI/ANT/白宮澄清 NIST 標準安全將 BTC 拉回 $44.6K–$44.97K（CME COT 32.5% 仍偏中位）。",
+            "23/5 夜盤撞上 SPX Short Gamma：今夜 21:00 ET 納交所/Arca/Cboe 啟動 23/5 交易但大行直連路由未定，亞洲時段面對 12/7 日本 GDP 與 Wachtell 死線易出現薄流動性＋負 Gamma 雙重跳空。"
           ],
-          "url": "https://www.nasdaq.com/articles/why-bitcoin-keeps-falling",
-          "ul": "Nasdaq / TradingEconomics ↗"
+          "url": "https://tw.tradingview.com/news/cryptobriefing:f83c73546094b:0-bitcoin-sheds-over-50-billion-in-market-value-after-false-satoshi-wallet-alarm/",
+          "ul": "TradingView / Reuters ↗"
+        },
+        {
+          "tag": "分析 7",
+          "title": "專題拆解 (C)＋COT (12/01)：荷姆茲 2029 斷氣、10 月央行掃金 40 噸與商業大戶金銀銅滿倉做多",
+          "sum": "卡塔爾兩產線復產延至 2029 年強推美國 LNG 出口；COT (12/01) 商業極端做多 GC (100%)、SI (93.1%)、HG (98.3%) 並做空 6B (18%) 與 6S (0%)。",
+          "bullets": [
+            "荷姆茲衝突由短期摩擦轉跨年結構損害：伊朗稱東部 5 油輪起火（UKMTO 確 3 艘），卡塔爾能源部長宣布 Ras Laffan 兩座受損 LNG 產線延至 2029 年中至年底復產並定期延長不可抗力，推升美國 LNG 出口（11 月創 1,206 萬噸紀錄，LNG 12/21 入標普 500）。",
+            "主權央行連 7 月淨買金對接 COT 硬資產滿倉：WGC 報 10 月全球央行淨購金 40 噸（中國 +26t、波蘭 +17t），推動 Feb 期金週漲 3.1% 至 $3,783.30（現貨 $3,797）；Drive CFTC COT (12/01，滯後 5 日) 顯示商業機構極端做多 GC 100.0% (+6,576 WoW)、SI 93.1%、HG 98.3% 且全數與漲勢 Align。",
+            "歐系弱幣獲極端做空許可兼盯防 12/11 撥款懸崖：COT 顯示英鎊 6B (18.0%) 新晉極端商業做空許可、瑞郎 6S (0.0%) 維持極端空頭，歐元 6E 急退至 66.8%（WoW -31,016）；美債 10Y 企 5.014%–5.02% 惟 HY 息差收窄 29 bps 至 3.48%，迎戰下週四央行議息週及 12/11 聯邦撥款到期。"
+          ],
+          "url": "https://mlq.ai/news/qatar-says-hormuz-disruption-cost-billions-expects-full-ras-laffan-lng-recovery-by-2029/",
+          "ul": "CNBC / WGC / COT ↗"
+        },
+        {
+          "tag": "分析 8",
+          "title": "跨資產技術關鍵位、SPX Gamma 翻轉線與未來 7 日交易地圖（SPX / NDX / NVDA / ORCL / BTC / 金銀 / FX）",
+          "sum": "彙整六大核心資產關鍵支撐阻力與 COT 籌碼定位：SPX 7,200/7,438、NVDA $124/$152、ORCL $88/$121.76、BTC $40K/$47K、USD/JPY 161.17。",
+          "bullets": [
+            "SPX (7,297.07) / NDX (24,186.78) / IWM ($275.80)：SPX 失守 7,320 與 7,400 Put Wall / 7,438 Gamma Flip，造市商處 Short Gamma 下望 7,200 / 7,000（ES COT 25.2%）；NDX 支撐 23,481 / 阻力 24,389（QQQ $643 支撐，NQ COT 32.8%）；SOX 支撐 9,000 / 阻力 9,725；IWM 連四日綠燈（RTY WoW +23,212，YM 92.0% 極端多）。",
+            "NVDA ($138.81 / AH $133.63) / ORCL ($97.19) / BTC ($44.6K)：NVDA 下看週線 200 DMA ~$124 / Fib $121.70，反彈阻力 $150.42–$152.50（盯 12/7 Wachtell、12/9 10-Q、12/10 聽證）；ORCL 下看 $88 / $74、強阻 $121.76（12/14 財報驗 $664B RPO）；BTC 核心阻力 $47,000、強平防線 $40,000–$41,500（CME COT 32.5%）。",
+            "債金匯關鍵催化窗：10Y 守 5.014%–5.02%（HY 3.48%）、黃金 $3,783–$3,797（GC 100% / SI 93.1% / HG 98.3%）；USD/JPY 警戒 161.17（12/7 日本 Q3 GDP 終值、12/17–18 日銀），COT 商業極端做空許可鎖定 6B (18.0%) 與 6S (0.0%)，6A (93.2%) 等 12/8 RBA 指引。"
+          ],
+          "url": "https://www.cannontrading.com/tools/weekly-market-analysis/ta-weekly-2026-12-05-issue048-2026-12-05",
+          "ul": "Cannon Trading / TrendSpider ↗"
         }
       ]
     },
     "en": {
-      "wrap": "Markets closed the first week of December pivoting decisively from indiscriminate AI capex Beta into a strict balance-sheet, governance, and cash-flow verification regime. Three structural shocks drove Friday's dispersion: (1) OpenAI's $50B ARR stall (~20% short of Q4 goal) and Nscale's IPO deferral collided with Nvidia's (NVDA -7.81%) Form 12b-25 filing disclosing 'material weaknesses' and expanded export/Taiwan probes; (2) A shock -6,000 November payroll print knocked US 10Y yields down 7.5 bps to 5.014% and halved implied 2027 Fed hikes from ~4 to ~2, yet left Dec 9 (+25 bps) at 100% odds; and (3) Post-quantum encryption (PQC) warnings from the NSA and Bank of England—plus Standard Chartered slashing its 2026 BTC target to $60K—accelerated crypto deleveraging below $43,000 early Saturday HKT, fueling defensive rotation into Spot Gold ($3,797), Pharma, Cybersecurity, and UK/FTSE blue chips (>11,000 intraday).",
+      "wrap": "Across our six institutional, technical, and research desks, the core regime is not a uniform AI bust, but an acute physical-vs-governance bifurcation. Uncle Stock Notes (drawing a hard liquidation red line at Nvidia's Dec 9 Form 12b-25 10-Q deadline) and FOMOSoc (dissecting Tim Teter's H200 rules feedback loop and bipartisan NDAA export bills) flag top-tier AI silicon's irreversible shift into regulated national-security infrastructure, while Cannon Trading / TrendSpider warn SPX (7,297.07) settled Friday below the 7,320 breakdown and 7,438 gamma-flip zone—putting dealers in short gamma into Monday. Conversely, Elon Musk's report of surging large-cluster GPU rents, Goldman's CY27 DRAM deficit, and GE Vernova's (GEV) sold-out 2032 gas turbines (+50% pricing) confirm physical compute and power bottlenecks are tightening. Meanwhile, coordinated White House/OpenAI/Anthropic PQC reassurance lifted BTC from $41,541 back to $44.6K–$44.97K, setting a volatile stage for tonight's 23/5 Nasdaq/NYSE Arca launch (9:00 p.m. ET) and next week's Dec 9 FOMC / Dec 10 CPI / Dec 11 U.S. funding cliff.",
       "list": [
         {
           "tag": "Desk 1",
-          "title": "Uncle Stock Notes: BAAJA Energy Permitting Reform Filters & Dec 11 Federal Funding Cliff (P.L. 119-103)",
-          "sum": "FERC gains interstate transmission/pipeline authority, but investors must screen for US revenue mix, utility/DC qualification, and valuation.",
+          "title": "Uncle Stock Notes: Hard Dec 9 NVDA 10-Q Liquidation Red Line, -20% Stress Test & BAAJA / Dec 11 Funding Cliff",
+          "sum": "Draws an immediate liquidation red line if NVDA misses Dec 9 10-Q, trims position in tranches, flags Taiwan chain credit, and watches P.L. 119-103.",
           "bullets": [
-            "BAAJA Expands FERC Permitting Authority: Uncle Stock Notes' Dec 3 deep dive unpacks the post-midterm bipartisan BAAJA bill, expanding FERC's siting and rate authority over interstate high-voltage transmission and gas pipelines while compressing NEPA/litigation delays.",
-            "Strict Three-Filter Screen Against Hype: Emphasizes effects are indirect and multi-year, urging investors to demand high U.S. domestic revenue share, verified utility/data-center customer qualification and firm orders, and undiscounted valuations.",
-            "Dec 11 Federal Funding Expiration: Paired with Uncle's tracking of continuing resolution P.L. 119-103 expiring next Friday (Dec 11), defense and federal spending talks add volatility directly after FOMC and CPI."
+            "NVDA Form 10-Q Red Line: In his Dec 5 journal, Uncle Stock Notes declared \"10-Q is my red line—no extension, straight expiry means immediate exit,\" revealing he sold half early and cut the remainder by another half to cap single-name governance risk.",
+            "-20% Portfolio Stress Test & Taiwan Supply-Chain Credit: Urges cutting gross exposure, running an additional -20% drawdown stress test across holdings, and monitoring two-way credit stress among Taiwanese upstream/downstream suppliers.",
+            "BAAJA Grid Bottlenecks & Dec 11 Cliff: Reiterates screening BAAJA transmission plays across transformer lead times, regional interconnection queues, and grid tie-ins while guarding against volatility around Dec 11 continuing resolution P.L. 119-103 expiration."
           ],
-          "url": "https://unclestocknotes.substack.com/p/baaja",
+          "url": "https://unclestocknotes.substack.com/p/261204-substack",
           "ul": "Uncle Stock Notes ↗"
         },
         {
           "tag": "Desk 2",
-          "title": "Apollo's 48% Tech Concentration Warning & Fierce Fed Debate Over Repeating the 2011 Policy Error",
-          "sum": "Tech hits 48% of S&P 500 incl. SpaceX/ANT; NVDA's $668B–$700B commitments equal ~2% of U.S. GDP; Citi hawkish vs. Slok/Hassett caution.",
+          "title": "FOMOSoc (KP #71 & Tim Teter Notes): Bipartisan NDAA 'AI OVERWATCH' & Chip Security Bills Cap GPU Valuation Multiples",
+          "sum": "GC Tim Teter relayed H200 rules to Alibaba/ByteDance for edits; Senate attaches export oversight & hardware tracking to Dec 11 NDAA/funding package.",
           "bullets": [
-            "Apollo Flags Extreme Tech Concentration & Capex Tightening Risk: Torsten Slok warned Dec 4 that tech makes up 48% of the S&P 500 (including SpaceX & Anthropic) and 36% of PE exposure; he earlier pegged Nvidia's ~$668B–$700B corporate commitments at ~2% of U.S. GDP, meaning a circular-financing pause acts like a 50 bp hike.",
-            "Slok & White House NEC Chief Warn Against Over-Tightening: Kevin Hassett said early Saturday the Fed 'will hike, but shouldn't,' echoing Slok's warning not to repeat the ECB's 2011 rate mistake, while Tai Wong noted -6K NFP killed 50 bp hike risk.",
-            "Sell-Side Hawks Hold Dec 9 & Q1 View: Citi's Andrew Hollenhorst argued above-target inflation means soft jobs won't halt tightening and GSAM still sees another hike in Q1; Audacity Capital noted Fed policy outweighs crypto flows for gold."
+            "KP #71 Core Themes (via NoteStack summary): Analyzes OpenAI's stalled growth, AI-to-BTC cryptography repricing, and frames Huang's 138 \"I don't remember\" replies under oath as the lowest-cost compliance posture.",
+            "Tim Teter Testimony & NDAA Export Takeover: Dec 4 public notes reveal NVDA GC Tim Teter (Dec 2 testimony) sent Commerce Under Secretary Jeffrey Kessler's H200 terms to Alibaba and ByteDance for feedback—prompting bipartisan senators (Warren, Banks) to attach the AI OVERWATCH Act and Chip Security Act to the Dec 11 NDAA/funding bill.",
+            "Rare-Earth Leverage & 3P Inference Pricing Compression: Flags Beijing's heavy rare-earth leverage ahead of the Jan 2027 \"Busan truce\" expiry; notes SE Asia 2028 DC power demand faces a 33% cut from 1P training bans while 3P inference API buyers compress NVDA's per-token pricing power."
           ],
-          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
-          "ul": "Apollo Daily Spark ↗"
+          "url": "https://www.fomosoc.com/p/openaiainvidia-kp71",
+          "ul": "FOMOSoc ↗"
         },
         {
           "tag": "Desk 3",
-          "title": "TradingView, Stocktwits & TrendSpider Flows: Positive S&P Breadth Rotation & Dec 21 Passive Rebalances",
-          "sum": "Alex King sees Nasdaq holding Jul/Nov lows despite NVDA drama; retail buzz centers on ANT > TSLA & Samsung/MOD; HK Southbound >HK$7.1B.",
+          "title": "TrendSpider & Cannon Trading: SPX Short Gamma (<7,438 Flip) vs. IWM 4-Day Green Momentum & NVDA's $390B Commitments",
+          "sum": "SPX broke 7,320 and the 7,400 put wall into dealer short gamma; TrendSpider spots IWM rotation and NVDA's supply commitments jumping +$111B QoQ to $390B.",
           "bullets": [
-            "Technical Resilience & Market Breadth: Cestrian Capital's Alex King noted weak payrolls cooled yields and DXY, attributing index weakness solely to 'Nvidia shenanigans' while S&P advancing issues outnumbered decliners and Nasdaq held above July/Nov 5 lows.",
-            "Stocktwits Sentiment & TrendSpider Repricing: Retail sentiment stayed bullish on SPY/QQQ vs. bearish DIA, spotlighting Anthropic ($1.7T) overtaking Tesla ($1.62T) and Samsung's reported $15B Modine (MOD) bid; mid-week SPY Dec $740/$760 call sweeps now face post-10-Q volatility repricing.",
-            "Dec 21 Index Rebalances & Defensive Flows: ANT's Dec 21 Nasdaq-100 inclusion (>$12B passive demand; Dec 15 303M lockup) and LNG/ROIV's S&P 500 entry drive flow dispersion, alongside S (+19%+), DOCU (+15%+), FTNT (+8%+), and >HK$7.1B Southbound inflows into HK Tracker Fund."
+            "Cannon Trading Issue #048 Short-Gamma Alert: Eli Levy and Frank Cappelleri note SPX (7,297.07) broke 7,320 support, the 7,400 put wall, and the 7,438 gamma-flip level—leaving dealers in short gamma into Monday with downside targets at 7,200 and 7,000 unless 7,400–7,438 is reclaimed.",
+            "TrendSpider Breadth Rotation & $390B Supply Commitments: Mike Toney-Hoffman flags SPY ($728.08) capped by 50% Fib / bearish 9/21 EMA cloud and QQQ ($654.41) turning gray toward $643 support, whereas IWM ($275.80, +0.73% W/W) held green momentum Tue–Fri; also highlights NVDA multi-year supply commitments jumping from $279B to $390B.",
+            "AVGO Pivot & Key Equity Levels: TrendSpider spotlights Wednesday AMC Broadcom (AVGO +94% rev YoY, $115B FY27 AI guide) and TNX 5.02%; Cannon maps NVDA weekly 200 DMA ~$124 (Fib $121.70, resistance $150.42–$152.50) and ORCL downside levels at $88 / $74."
           ],
-          "url": "https://www.tradingview.com/news/seekingalpha:1444d49ad094b:0-nasdaq-ends-2-4-wall-street-bleeds-as-ai-trade-tumbles/",
-          "ul": "TradingView / Seeking Alpha ↗"
+          "url": "https://trendspider.com/blog/market-update-into-december-7th-2026/",
+          "ul": "TrendSpider / Cannon ↗"
         },
         {
           "tag": "Desk 4",
-          "title": "Deep Dive (A): AI Hardware Credibility Shock vs. Wafer Split (TSMC +$100B AZ vs. Solidigm -$45B NY Exit)",
-          "sum": "NVDA sheds ~$281B weekly cap ahead of Dec 9/10 tests; Nscale IPO delay hurts neoclouds as leading-edge foundry expands and NAND retreats.",
+          "title": "Wall Street Breakfast × Apollo (Torsten Slok) × Sell-Side Fed Split: Tonight's 23/5 Launch & 2027 Dot-Plot Shock Risk",
+          "sum": "Slok's 13 Sparks ties Middle East oil squeeze to Higher-for-Longer rates; Street splits on 2027 Fed path (Goldman 1–2 hikes vs. BofA 3 vs. Siegel pushback).",
           "bullets": [
-            "Governance & Export Discount Hits NVDA: Form 12b-25 material weaknesses, withdrawn PwC reliance, Taiwan shipment re-evaluation, revoked DOE clearance, CBS distributor report, and Senate NDAA China ban wiped ~$281B in weekly NVDA value ahead of Dec 9 10-Q deadline and Dec 10 HPSCI hearing.",
-            "Neocloud Financing Cracks: OpenAI's $50B revenue plateau and Nscale's IPO delay to Mar 2027 (bidded at $16B–$19B vs. $30B+ target, endangering a $44.6B Anthropic contract) triggered sharp selling in CRWV (-12%+), NBIS (-11%+), and ORCL (-9.44%).",
-            "Logic Expands While NAND Retreats: TSMC added $100B in Arizona ($365B total) on tight leading-edge supply, whereas SK Hynix's Solidigm canceled its $45B Marcy NY dual NAND fab over soft NAND pricing and stalled Dalian China export licenses, sinking KOSPI -5%."
+            "Apollo's 13 Sparks Macro Warning: Torsten Slok warns Hormuz oil-flow losses reinforce Higher-for-Longer yields alongside soft long-end Treasury demand, while AI infrastructure delays and financing cracks are spilling into real credit.",
+            "WSB 23/5 Equity Microstructure Launch: Tracks tonight's Dec 6 9:00 p.m. ET launch across Nasdaq, NYSE Arca, and Cboe EDGX (limit orders only, ±20% static bands) with major retail broker routing still unconfirmed.",
+            "Fierce 2027 Fed Dot-Plot Divide: While Dec 9 +25 bps to 4.00%–4.25% is 96%–100% priced, Goldman's Jan Hatzius sees 1–2 hikes in 2027, BofA projects Dec/Jan/Mar hikes, AllianceBernstein's Eric Winograd warns >2 hikes in the SEP would spook risk assets, and Wharton's Jeremy Siegel rejects three 2027 hikes."
           ],
-          "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
-          "ul": "StockTitan / Reuters ↗"
+          "url": "https://www.apolloacademy.com/the-year-ahead-in-13-sparks/",
+          "ul": "Apollo / Seeking Alpha ↗"
         },
         {
           "tag": "Desk 5",
-          "title": "Deep Dive (B)+(C): Negative Payrolls Meet Inverted FOMC/CPI Calendar & Crypto-to-Gold PQC Rotation",
-          "sum": "Dec 9 FOMC and Dec 10 CPI sit <19 hours apart; Glassnode's $4B realized loss & corporate BTC wobbles send flows to Spot Gold ($3,797).",
+          "title": "Theme (A) Deep Dive: AI Governance Chill (GOOGL > NVDA / ORCL <$100) vs. Large GPU Cluster Rent Surge & CY27 Memory/Turbine Deficit",
+          "sum": "Washington probes and S&P AA watch compress NVDA multiples, but Elon Musk confirms rising large-cluster GPU rents, Goldman sees CY27 DRAM shortage & GEV sells out to 2032.",
           "bullets": [
-            "48-Hour Inverted Macro Volatility Window: -6K NFP (-78K revisions, +3.0% YoY AHE, 178K LF exits -> 4.0% UR) and UMich 55.7 lowered US10Y to 5.014% and halved 2027 hike odds (~4 -> ~2). Yet Dec 9 FOMC (+25 bps) is followed 18.5 hours later by Nov CPI (Dec 10) and Dec 11 federal funding expiry (P.L. 119-103) amid Hormuz oil floor ($83.07 WTI).",
-            "Quantum Panic Triggers Corporate Treasury Reflexivity: NSA, BoE, and IBM PQC urgency plus Standard Chartered's cut to $60K (flagging ~2M exposed BTC) sparked record $4B realized losses (Glassnode), Metaplanet's 15% sale authorization, and ~$25.9B unrealized losses at Strategy (MSTR).",
-            "Bullion Captures Physical Safe-Haven Bid: With zero private-key or counterparty risk, Spot Gold jumped +1.69% to $3,797/oz and Silver +1.70% to $46.34 as Poland's central bank chief proposed 1,000 tonnes of gold reserves by end-2027."
+            "Governance & Credit Discount Hits GPU/Cloud Proxies: Alphabet ($3.463T) overtook NVDA ($3.351T, down >$2T from peak) ahead of Dec 7 Wachtell, Dec 9 10-Q, and Dec 10 preservation deadlines as S&P placed NVDA's AA rating on watch and $390B supply commitments drew scrutiny; ORCL broke $100 ($97.19–$97.52) on OpenAI $50B ARR stall and lawsuits.",
+            "Musk Confirms Compute Cluster Bifurcation: Early Sunday HKT (01:29), Elon Musk posted that rental rates for large high-quality GPU clusters are rising significantly while small clusters decline, proving frontier training scarcity for SpaceX/Grok remains acute.",
+            "Physical Memory & Gas-Turbine Bottlenecks Locked Through 2027–2032: Drive wires confirm Goldman's CY27 DRAM deficit, Samsung's zero net 2027 NAND expansion (<70% DC fulfillment) with surging hyperscaler LTA prepayments, MU's Dec 9 CHIPS buyback unlock, and GE Vernova's (GEV) 2032-sold-out turbines at +50% pricing—putting Dec 9 AVGO and Dec 10 CIEN center stage."
           ],
-          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-          "ul": "Decrypt / Apollo ↗"
+          "url": "https://x.com/elonmusk/status/2129238004443009475",
+          "ul": "X / Drive Wires ↗"
         },
         {
           "tag": "Desk 6",
-          "title": "Key Technical Levels, Passive Rebalance Flows & 7–16 Day Action Map (NVDA / ANT / BTC / Gold / US10Y)",
-          "sum": "Actionable levels across five core assets: NVDA $130/$145, ANT $115/$135, BTC $40K/$48K, Gold $3,640/$3,850, and USD/JPY 160.90 intervention line.",
+          "title": "Theme (B) Deep Dive: White House/OpenAI/ANT PQC De-escalation, DJT 87% LTV Risk, False 50-BTC Alarm & 23/5 Thin Liquidity",
+          "sum": "Accelerated 1H 2027 PQC shift & opt-in non-freezing BIP lift BTC to $44.6K–$44.97K, yet DJT's 87% LTV and CME COT (32.5%) flag ongoing fragility.",
           "bullets": [
-            "NVDA ($138.81 / AH $136) & ANT ($126): NVDA support $130.00 / $125.00, resistance $145.00 / $150.50 (Dec 9 10-Q, Dec 10 HPSCI, Dec 17 Lutnick); ANT support $115 / $111, resistance $132–$135 (Dec 11 Russell rebalance, Dec 15 303M lockup, Dec 21 NDX >$12B inflow & LNG/ROIV S&P 500 add).",
-            "BTC (<$43K) & Gold ($3,797) / Silver ($46.34): BTC support $40,000 / $38,500, resistance $48,000 / $50,000 (watch PQC migration, stablecoin flows, MSTR/Metaplanet funding); Gold support $3,640–$3,700, resistance $3,850 (Silver $43/$48) into FOMC/CPI.",
-            "US10Y (5.014%) & USD/JPY (160.64): US10Y support 4.90%, resistance 5.11%–5.20%; USD/JPY support 158.50, resistance 160.90–162.00 (Dec 7 Japan Q3 GDP, Dec 9 FOMC/BoC, Dec 10 US CPI, 160.90 intervention risk)."
+            "Uncollared Corporate BTC Loan Fragility: BTC's 18.47% drop to $41,540.70–$41,679 wiped out $3.62B–$4.48B in 24h liquidations alongside $1.25B in 2-day ETF outflows; DJT wired $25M on its uncollared $200M Blockchain.com loan yet remains at an acute 87% LTV, while Willy Woo exited 80% of his stack.",
+            "Myths Debunked & Coordinated Reassurance: TradingView/CryptoBriefing traced 130+ 50-BTC moves (~3,400 BTC) to routine early-miner P2PK-to-SegWit self-custody upgrades rather than Satoshi selling, and Brink's Mike Schmidt confirmed Jan 2027 PQC BIPs are opt-in and non-confiscatory—allowing BTC to rebound toward $44.6K–$44.97K even as CME commercial COT sits mid-range (32.5%).",
+            "23/5 Equity Launch Collides with Short Gamma: Launching at 9:00 p.m. ET Sunday without confirmed retail-broker routing, thin overnight depth could amplify gap risk on Monday's Japan GDP and Wachtell news while dealers sit short gamma."
           ],
-          "url": "https://www.nasdaq.com/articles/why-bitcoin-keeps-falling",
-          "ul": "Nasdaq / TradingEconomics ↗"
+          "url": "https://tw.tradingview.com/news/cryptobriefing:f83c73546094b:0-bitcoin-sheds-over-50-billion-in-market-value-after-false-satoshi-wallet-alarm/",
+          "ul": "TradingView / Reuters ↗"
+        },
+        {
+          "tag": "Desk 7",
+          "title": "Theme (C) + COT (12/01): Hormuz 2029 LNG Outage, 40t Sovereign Gold Buying & Commercial Extremes in GC/SI/HG vs. 6B/6S Shorts",
+          "sum": "Qatar's multi-year Ras Laffan outage shifts long-term demand to US LNG; CFTC COT (Dec 01) flips to extreme commercial longs in GC (100%), SI (93.1%), HG (98.3%) & shorts in 6B (18%), 6S (0%).",
+          "bullets": [
+            "Structural Energy Damage in Hormuz: IRGC claims of 5 burning tankers (UKMTO verified 3) paired with QatarEnergy's warning that two damaged Ras Laffan LNG trains will not recover until mid-to-end 2029 and force majeure will be extended—anchoring U.S. LNG exports (12.06M tonnes Nov record; LNG joins S&P 500 Dec 21).",
+            "Sovereign Gold Bid Mirrors COT 100% Commercial Alignment: WGC confirmed 40t of net central bank gold buying in Oct (China +26t, Poland +17t), lifting Feb gold +3.1% W/W to $3,783.30 ($3,797 spot); CFTC COT (as of Dec 01, 5d lag) shows aligned extreme commercial longs in GC (100.0%, +6,576 WoW), SI (93.1%), and HG (98.3%).",
+            "European Currency Shorts & Macro Cliff: COT added GBP 6B (18.0%, Down Align) as a new extreme commercial short alongside CHF 6S (0.0%), while EUR 6E exited extremes to 66.8% (-31,016 WoW). US 10Y holds 5.014%–5.02% as HY spreads tightened 29 bps to 3.48% into Dec 11 P.L. 119-103 funding expiry."
+          ],
+          "url": "https://mlq.ai/news/qatar-says-hormuz-disruption-cost-billions-expects-full-ras-laffan-lng-recovery-by-2029/",
+          "ul": "CNBC / WGC / COT ↗"
+        },
+        {
+          "tag": "Desk 8",
+          "title": "Cross-Asset Technical Levels, Gamma Flip & 7-Day Positioning Map (SPX / NDX / IWM / NVDA / ORCL / BTC / Gold / FX)",
+          "sum": "Actionable levels into 23/5 open and FOMC/CPI week: SPX 7,200/7,438, NVDA $124/$152, ORCL $88/$121.76, BTC $40K/$47K, USD/JPY 161.17.",
+          "bullets": [
+            "Indices & Dealer Gamma: SPX (7,297.07) below 7,320 / 7,400 Put Wall / 7,438 Gamma Flip (short gamma toward 7,200 / 7,000; ES COT 25.2%); NDX (24,186.78) support 23,481 / resistance 24,389 (QQQ $643 support, NQ COT 32.8%); SOX support 9,000 / resistance 9,725; IWM ($275.80) green momentum 4 days (RTY WoW +23,212; YM 92.0% extreme).",
+            "Single-Stock & Crypto Levels: NVDA ($138.81 / AH $133.63) downside weekly 200 DMA ~$124 / Fib $121.70, resistance $150.42–$152.50 (Dec 7 Wachtell, Dec 9 10-Q, Dec 10 HPSCI); ORCL ($97.19) support $88 / $74, resistance $121.76; BTC ($44.6K–$44.97K) resistance $47,000, floor $40,000–$41,500 (DJT 87% LTV watch; CME COT 32.5%).",
+            "Rates, Metals & FX Catalysts: US10Y at 5.014%–5.02% (HY 3.48%); Gold $3,783–$3,797 & Silver $46.34 backed by aligned COT longs (GC 100%, SI 93.1%, HG 98.3%); USD/JPY 160.64–161.17 into Dec 7 Japan Q3 GDP; COT short permissions in 6B (18.0%) & 6S (0.0%), while 6A (93.2% Misaligned) awaits Dec 8 RBA."
+          ],
+          "url": "https://www.cannontrading.com/tools/weekly-market-analysis/ta-weekly-2026-12-05-issue048-2026-12-05",
+          "ul": "Cannon Trading / TrendSpider ↗"
         }
       ]
     }
   },
   "step3": {
-    "title": "2026-12-05 每日財經總結拆局 (News Follow-Up Analysis)",
-    "subtitle": "第一性原理 (First Principles) × 第二層思維 (Second-Level Thinking)｜09:30 HKT 機構級交易台整合版",
-    "executive_summary": "今日五大 Google Drive 核心情報（Daily Global News、Daily Financial Analysis、X Trends Digest、X News Driver 及 COT 2026-11-24）顯示，全球市場正由「無差別 AI 算力牛市」切換至「資產負債表、合規管治與真實現金流驗證期」：(1) 輝達 (NVDA -7.81% 收 $138.81) 廿年來首次延交 10-Q 並自爆內控重大缺陷、撤回 PwC 依賴、覆查台灣出貨兼遭撤 DOE 核能 Q 級許可，疊加 OpenAI $50B ARR 失速及 Nscale 押後 IPO，拖累 SOXX 急瀉逾 6%；(2) 美國 11 月非農爆冷減少 6,000 人（17.8 萬人退場令失業率跌至 4.0%）拉低 10Y 債息至 5.014%，惟無阻 12/9 +25bps 共識，資金現明顯「反科技輪動」——標普 500 跌 1.47% 但「升多跌少」、英國 FTSE 100 盤中破 11,000、網安股狂飆及北水兩日逾 HK$71 億掃盈富；(3) NSA 與英倫銀行催遷抗量子密碼 (PQC) 兼渣打劈 BTC 目標至 $60K，引發創紀錄 $40 億已實現虧損並於週六早段跌穿 $43K，資金衝入黃金 ($3,797) 與白銀 ($46.34)；(4) SK 海力士 Solidigm 取消 $450 億紐約 NAND 廠短痛中反而減輕 Micron (MU) 美國本土競爭，迎戰 12/9–12/10 超級宏觀死線與 12/21 被動指數換血。",
+    "title": "2026-12-06 每日財經總結拆局 (News Follow-Up Analysis)",
+    "subtitle": "第一性原理 (First Principles) × 第二層思維 (Second-Level Thinking)｜09:30 HKT 繁體廣東話跨資產拆局",
+    "executive_summary": "今日五大 Google Drive 情報（2026-12-06 Daily Global News、Daily Financial Analysis、X Trends Digest、X News Driver 及新入庫之 CFTC COT 2026-12-01 週報〔滯後 5 日，較 11/24 出現關鍵轉折〕，連同 8 條活躍滾動七日清單）揭示四大核心轉折：(1) 白宮 SI Force 主席 Jay Clayton 聯同 OpenAI/Anthropic 證實互聯網舊加密弱點但強調 NIST 標準安全、把 PQC 遷移提早至 2027 上半年，加上 50 BTC 假中本聰警報證偽及 Brink 確認 Opt-in 不凍結舊幣，令 BTC 由 $41,541 三年低位（24h 爆倉 $36.2–$44.8B、DJT 補 $2,500 萬後仍留 87% LTV）強彈回 $44.6K–$44.97K；(2) Alphabet ($3.463T) 正式反超跌至 $3.351T 兼遭 S&P 列 AA 負面觀察的輝達 (NVDA)，黃仁勳 138 次「不記得」證詞與 Tim Teter 事件觸發國會藉 12/11 NDAA 立法圍堵，但馬斯克證實大型高質 GPU 集群租金飆升、高盛料 DRAM 缺至 CY27、三星 2027 NAND 零擴產及 GEV 輪機爆單至 2032 (+50%)，證明算力正從受限單一龍頭切向 ASIC (AVGO)、記憶體 (MU) 與電力基建；(3) 今晚 12/6 21:00 ET（週一 10:00 HKT）美股 23/5 夜盤開閘偏偏撞上 SPX (<7,438 Flip) 陷入 Short Gamma，小心亞盤薄流動性放大週一日本 Q3 GDP（USD/JPY 161.17）與 Wachtell 報告波動；(4) 荷姆茲 5 油輪傳爆兼卡塔爾 Ras Laffan 復產延至 2029 利好美國 LNG 出口，配合 10 月全球央行買金 40 噸及 COT 12/01 商業極端做多金銀銅（GC 100% / SI 93.1% / HG 98.3%）並做空英鎊瑞郎（6B 18% / 6S 0%），實物硬資產主導避險配置。",
     "stories": [
       {
-        "badge": "NVDA 10-Q vs 反科技輪動",
-        "cls": "p-neg",
-        "title": "輝達廿年首延 10-Q 自爆內控缺陷 × OpenAI $50B 失速：估值公式點解要乘「合規可信度」？",
-        "sum": "NVDA 單週蒸發 $2,810 億並於 12/9 迎 10-Q 補交死線；標普雖跌 1.47% 但「升多跌少」，FTSE 破 11k 與北水掃 71 億盈富確認高集中度撤退。",
-        "fp": "資產定價嘅物理底層公式其實係<strong>「現金流折現 × 治理與合規可信度」</strong>。過去兩年市場只盯緊算力需求，忽略資產負債表與出口合規。今日兩記重拳直接打中乘數：第一，<strong>OpenAI</strong> 年化營收停滯 <strong>$500 億美元</strong>（遜 Q4 目標近 20%），加上英國算力商 <strong>Nscale</strong> 因估值被劈半推遲 IPO 至 2027/03（危及 $446 億 Anthropic 合約），揭露「無即時自由現金流嘅循環融資」極脆弱；第二，<strong>輝達 (NVDA -7.81%)</strong> 自 2006 年來首次延交 10-Q、抽起 PwC 內控信賴並寫明「高層未樹立適當頂層基調」，疊加台灣出貨複查、黃仁勳 DOE 核能 Q 級許可被撤及 NDAA 18 個月禁華草案，機構被迫加收「治理與政治折讓」，單週蒸發約 $2,810 億美元市值。",
-        "l2": "散戶見納指 100 跌 2.59%、SOXX 瀉逾 6% 就以為全面股災，但第二層思維睇到昨晚標普跌 1.47% 竟然<strong>「升多跌少」</strong>——呢個係<strong>「高集中度撤退」</strong>！Apollo 首席經濟學家 Torsten Slok 計出計入 SpaceX 與 Anthropic 後科技佔標普高達 <strong>48%</strong>（私募股權 36%）。大戶並無清倉躲現金，而係把過份擁擠嘅 AI 硬件槓桿資金，轉入英國富時 <strong>FTSE 100（盤中破 11,000）</strong>、網安 (<strong>S +19%+、DOCU +15%+、FTNT +8%+</strong>)、醫藥 (MRNA/LLY)、港股盈富 (北水兩日逾 <strong>HK$71 億</strong>) 及 <strong>Anthropic (ANT +4.1% 破 $1.7T 反超 TSLA，12/21 入納指 100 料引 &gt;$120 億買盤</strong>，先過 12/15 3.03 億股解禁測試)。"
-      },
-      {
-        "badge": "BTC <$43K vs 黃金",
-        "cls": "p-pos",
-        "title": "NSA＋英倫銀行催遷抗量子密碼：BTC 穿 $43K「最大投降日」點解直接變現貨黃金燃料？",
-        "sum": "渣打砍 2026 BTC 目標至 $60K、Glassnode 錄創紀錄 $40 億已實現虧損；MSTR 浮虧 $259 億與 Metaplanet 准沽 15% 反襯黃金 ($3,797) 零對手風險。",
-        "fp": "信用同稀缺性喺物理定律面前必須重排隊。繼 NSA 罕有緊急警告後，<strong>英倫銀行 (BoE)</strong> 聯同 IBM 齊催銀行立刻遷移「抗量子密碼」(PQC) 而非等到 2035 年；<strong>渣打 (Geoffrey Kendrick)</strong> 更點明約 <strong>200 萬枚公鑰暴露於鏈上</strong>之老式自託管比特幣存在理論破密風險，將 2026 年底 BTC 目標由 $100K 劈至 <strong>$60K</strong>、2027–2030 長期預測全數腰斬。BTC 週六早上 HKT 跌穿 <strong>$43,000</strong>（低見 ~$42,000），Glassnode 錄創紀錄 <strong>$40 億美元</strong>單日已實現虧損。第一性原理極純粹：<strong>實物黃金唔需要私鑰、冇算法迭代漏洞、亦零對手風險</strong>，現貨金即彈 1.69% 至 <strong>$3,797/oz</strong>（白銀 $46.34，+1.70%）。",
-        "l2": "第一層睇幣圈爆倉只當短線超賣，但第二層必須警覺<strong>「企業囤幣資產負債表反射風險」</strong>：日本 <strong>Metaplanet</strong> 率先修章允許減持最多 <strong>15%</strong> BTC（現持 44,000 枚）並放棄年底 10 萬枚目標；最大持幣企 <strong>Strategy (MSTR -9%+)</strong> 85.25 萬枚持倉於 $42K 計帳面浮虧約 <strong>$259 億美元</strong>，一旦週末 BTC 穿 $38.5K–$40K 恐誘發優先股流動性擠壓。相反央行與機構買金絕非情緒炒作——波蘭央行行長已提議將儲備由 700 噸於 2027 底擴至 <strong>1,000 噸</strong>，完美對接 <strong>COT 報告商業大戶黃金 95%、白銀 100%、期銅 100% 極端多倉</strong>。"
-      },
-      {
-        "badge": "Solidigm 退場 vs MU/TSM",
+        "badge": "PQC 拆彈 × DJT 87% LTV",
         "cls": "p-mix",
-        "title": "SK 海力士 Solidigm 撤 $450 億紐約 NAND 廠 × 台積電再投千億：點解短痛反而係 MU 隱形利好？",
-        "sum": "Drive X News Driver 當負面消息炒低 MU 逾 3%，但實情替 MU 紐約千億新廠掃走美國本土強敵；魏哲家加碼 $1,000 億印證邏輯代工產能爆滿。",
-        "fp": "上游半導體擴產已現「邏輯先進製程狂飆、NAND 儲存收縮」嘅結構裂口：<strong>台積電 (TSM)</strong> 董事長魏哲家於鳳凰城 Fab 5 動土典禮再追加 <strong>$1,000 億美元</strong>（美國總承諾達 <strong>$3,650 億</strong>），直言最大煩惱仍係產能滿足唔到客戶；相反 SK 海力士旗下美國子公司 <strong>Solidigm</strong> 正式取消紐約 Marcy 價值 <strong>$450 億美元</strong>雙座 NAND 廠計劃，歸因 NAND 市況轉弱兼美國持續卡關其大連廠設備出口許可，直接拖累韓股 KOSPI 急瀉 5%（SK 海力士跌 5–8%）。同時 <strong>AWS CEO Matt Garman</strong> 重申 CPU 與記憶體賣斷市，三星亦傳斥 <strong>$150 億美元</strong>收購數據中心散熱商 <strong>Modine (MOD)</strong>。",
-        "l2": "X News Driver 把 Solidigm 撤廠列為 Score 6 利空，市場短線把 <strong>Micron (MU)</strong> 跟費半一齊拋低逾 3%。但用第二層思維逆向拆解：SK 海力士退場恰恰替同樣喺紐約 Clay 興建千億美元晶圓廠、兼將於 <strong>12 月 9 日迎來 CHIPS 法案回購解禁</strong>嘅 MU，移除咗未來幾年喺美國本土爭奪電力、熟練工程師同市佔率嘅頭號勁敵！只要 12/9 Broadcom (AVGO) 與 12/8 Synopsys (SNPS) 驗證 AI 邏輯及 HBM/DRAM（佔 MU 營收逾 75%）真實訂單，今轉跟跌反而幫 MU 洗走短線浮籌。"
+        "title": "白宮＋OpenAI/ANT 拆彈後量子恐慌：BTC 彈回 $44.6K，點解真危機其實係無對沖槓桿而唔係破密？",
+        "sum": "NIST 標準安全兼 Opt-in BIP 不凍結舊幣，惟 24h $36.2–$44.8B 爆倉揭露 DJT 補倉後仍高達 87% LTV；CME COT 32.5% 顯示未達商業底倉。",
+        "fp": "密碼與幣圈週末過山車嘅第一性本質，係<strong>「無對沖高 LTV 融資爆破」</strong>而非區塊鏈即刻歸零。<strong>OpenAI 與 Anthropic</strong> 聯同白宮 SI Force 主席 <strong>Jay Clayton</strong> 澄清未發布模型僅發現舊互聯網加密數學弱點，<strong>NIST 後量子標準完全安全</strong>，並把 PQC 遷移提早至 2027 上半年；Blockstream CEO <strong>Adam Back</strong> 更從物理算力證偽「瞬間破密」（需動用太陽系質量 3,000 倍記憶體），Brink 亦拍板 2027 年 1 月 BIP 採 <strong>Opt-in 自願遷移且絕不凍結舊幣</strong>。BTC 先插至 <strong>$41,540.70–$41,679</strong>，物理元兇係現貨 ETF 兩日流出 <strong>$12.5 億</strong>、加上早期礦工把 <strong>3,400 枚 BTC</strong> 由 P2PK 升級 SegWit 被 Arkham 系統誤標為「中本聰出貨」（TradingView 澄清），引發 <strong>$36.2–$44.8 億美元</strong>連環爆倉——最脆弱係<strong>特朗普媒體 (DJT)</strong> 呢類向 Blockchain.com 做無期權保護（uncollared）借貸、急補 $2,500 萬後淨 LTV 仍達 <strong>87%</strong> 嘅高槓桿資產負債表。",
+        "l2": "第一層見 BTC 由低位彈近 7% 返 <strong>$44,600–$44,972</strong> 以為已經雙底反轉；第二層思維睇籌碼結構，<strong>CME BTC 商業機構 COT (12/01) 淨空仍處 -2,755（26 週分位僅 32.5%）</strong>，遠未達到商業大戶極端撈底門檻（反觀黃金係 100%），加上 <strong>Willy Woo 已自爆清倉 80%</strong>、Maple Finance 確認全行仍有追保壓力。短線反彈若撞上 <strong>$47,000 阻力區</strong>，一旦 12/9 FOMC 鷹派或 3,400 枚遷移幣流向交易所，仍須嚴防二次回測 $40,000–$41,500 兼觸發 DJT 強平外溢風險。"
       },
       {
-        "badge": "非農 -6K × 超級週",
+        "badge": "GOOGL 超 NVDA vs 缺貨",
+        "cls": "p-neg",
+        "title": "Alphabet 反超輝達＋黃仁勳 138 次「不記得」：點解馬斯克爆大集群漲租、DRAM 缺至 CY27 先係真主線？",
+        "sum": "國會藉 NDAA 收回商務部放行權＋$3,900 億承諾惹 S&P 負面觀察；但物理算力、CY27 DRAM、2027 NAND 零擴產及 GEV 輪機至 2032 全面缺貨。",
+        "fp": "過去 48 小時出現罕見嘅<strong>「股價與物理供應鏈雙軌背離」</strong>。估值層面，<strong>Alphabet ($3.463 萬億)</strong> 正式反超跌至 <strong>$3.351 萬億</strong>（S&P 列 AA 降級負面觀察、表外多年度採購承諾單季暴增至 <strong>$3,900 億</strong>）嘅<strong>輝達 (NVDA, $138.81 / AH $133.63)</strong>；眾院公開黃仁勳 <strong>138 次「不記得」</strong>證詞後，參院設 <strong>12/7 Wachtell 內部報告、12/10 檔案保全</strong>死線，撞正大叔美股筆記訂立嘅 <strong>12/9 10-Q 清倉紅線</strong>，ORCL 亦因 OpenAI $50B 停滯破百跌至 <strong>$97.19</strong>。但從物理第一性原理睇，<strong>馬斯克</strong>週日凌晨親口證實<strong>「大型高質素 GPU 集群租金正在急升、僅細集群下跌」</strong>；<strong>高盛</strong>確認 <strong>DRAM 結構性短缺延至 CY27</strong>；三星紀要指 <strong>2027 年 NAND 零淨擴產（交貨滿足率 &lt;70%）</strong>；<strong>GE Vernova (GEV)</strong> 燃氣輪機訂單排滿至 <strong>2032 年兼漲價 50%</strong>——證明算力與能源物理瓶頸完全無爆破。",
+        "l2": "一般分析只跟 Dan Ives ($250 目標) 賭「過咗 12/9 10-Q 就反彈」；第二層必須透過 <strong>FOMOSoc 拆解 Tim Teter 證詞</strong>睇穿制度大變天——跨黨派參議員正把<strong>《AI OVERWATCH》及《晶片安全法案》</strong>塞入綁定 12/11 撥款嘅 <strong>NDAA</strong>，徹底收回商務部過去獨斷放行出口嘅權力；加上東南亞 3P 推論買家遠較 1P 中國大客計較成本（當地 2028 電需估砍 33%）兼須防 2027/1「釜山休戰」到期重稀土牌，單一 GPU 龍頭嘅定價溢價已被永久削頂。資金正經由綠色動能嘅 <strong>IWM ($275.80)</strong>，等待 12/8 SNPS、<strong>12/9 AVGO ($115B FY27 AI 指引)</strong>、<strong>MU (CHIPS 回購解禁)</strong> 及 12/10 CIEN 接棒切換去 ASIC、記憶體與電力電網。"
+      },
+      {
+        "badge": "23/5 開閘 × Short Gamma",
         "cls": "p-info",
-        "title": "美國 11 月非農爆冷 -6,000 人但失業率降去 4.0%：點解下週「先 FOMC、後 CPI」係 48 小時波動極值？",
-        "sum": "17.8 萬人退場壓低參與率至 61.8% 掩蓋招聘轉冷；12/9 FOMC＋NVDA 10-Q＋AVGO 與 12/10 CPI＋閉門聽證僅隔不足 19 小時。",
-        "fp": "宏觀數據唔可以淨係睇表面頭條：美國 11 月非農意外減少 <strong>6,000 人</strong>（共識 +90K、前兩月下修 -78K、時薪放緩至 +3.0% YoY），但失業率竟微降至 4.0%——拆開分母即見係因 <strong>17.8 萬人退出勞動力大軍（參與率跌至 61.8%）</strong>。真經濟明顯降溫，令 10Y 美債息急回 7.5 bps 至 <strong>5.014%</strong>、2027 年加息定價由 ~4 次斬半至 ~2 次；但由於通脹仍高於目標兼荷姆茲海峽戰事（美軍再毀伊朗佈雷艇、F-16 墜海）令 WTI 守住 $83.07，利率期貨仍 100% 鎖定 <strong>12/9 加息 25 bps</strong>。",
-        "l2": "華爾街與白宮正爆發「2011 年式政策誤判」大辯論：Citi 堅持通脹未清唔會停加，但白宮 NEC 主任 <strong>Kevin Hassett</strong> 與 Apollo <strong>Torsten Slok</strong> 齊聲警告，若聯儲無視 -6K 非農及 NVDA 佔 GDP ~2% 承諾放緩風險而強硬推高點陣圖，將重演 2011 年歐央行悲劇。未來七日風險時間表壓縮到極致：<strong>12/9 超級星期三（NVDA 10-Q 補交死線 + FOMC 點陣圖 + AVGO 放榜 + MU 回購解禁）→ 18.5 小時後即到 12/10（黃仁勳 HPSCI 閉門機密聽證 + 11 月 CPI）→ 12/11 聯邦撥款 P.L. 119-103 到期 + Russell 重組</strong>。高手唔會在雙重波動極值前硬賭單邊，而係趁波動定價買入 12/21 被動換血、網安與實物貴金屬確定性。"
+        "title": "今晚美股 23/5 正式開閘撞正 SPX 負 Gamma (<7,438)：週一亞盤點解係跳空放大陷阱？",
+        "sum": "納交所/Arca 今晚 21:00 ET 開啟 23/5 惟大行路由未直連；SPX 跌穿 7,438 入 Short Gamma 迎戰 12/7 日本 GDP (161.17) 及 12/9–11 宏觀連環關。",
+        "fp": "市場微結構與期權力學決定短期波動倍數。今晚美東 <strong>12/6 21:00（香港週一 10:00）</strong>納斯達克、NYSE Arca 與 Cboe EDGX 連同 UTP SIP 正式啟動 <strong>23/5 全天候交易</strong>（限價單、±20% 靜態漲跌停），但嘉信、富達、盈透、Robinhood 尚未公布直連路由，意味頭一週夜盤深度極薄。偏偏 <strong>Cannon Trading</strong> 指出週五 <strong>SPX 收 7,297.07</strong> 已跌穿 7,320 破位位、7,400 Put Wall 同 <strong>7,438 Gamma Flip</strong>，造市商週一開市即處於 <strong>Short Gamma</strong>（指數越跌造市商越要被動沽期貨對沖）。疊加 <strong>12/9 FOMC (+25bps 鎖定 96%–100%) → 12/10 CPI → 12/11 P.L. 119-103 聯邦撥款到期</strong>，波動結構極端緊繃。",
+        "l2": "散戶常忽略「夜盤流動性真空 × 造市商負 Gamma」嘅乘數效應：聽朝（12/7 週一）亞洲盤先要承受<strong>日本 Q3 GDP 終值</strong>（初值 -0.1%，圓匯週五已見 <strong>161.17 干預敏銳線</strong>）及參院限 NVDA 交 <strong>Wachtell 報告死線</strong>，極易喺 23/5 薄夜盤引爆單邊跳空插針（SPX 未能極速收復 7,400–7,438 前下望 7,200 / 7,000）。反觀中長期資金利用波動輪動：美資與北水正逢低吸納確定性（港股恒指 22,272 獲<strong>北水單日掃 67 億、小米 1810.HK 吸 13 億</strong>），同時緊盯 12/9 聯儲局 2027 點陣圖會否出現 Eric Winograd 警告之「多於 2 次加息」鷹派震撼。"
+      },
+      {
+        "badge": "荷姆茲 2029 × COT 12/01",
+        "cls": "p-pos",
+        "title": "荷姆茲 5 油輪傳爆＋卡塔爾延至 2029 復產 × COT 12/01 商業極端多金銀銅、空英鎊瑞郎：滯脹硬資產點配置？",
+        "sum": "Ras Laffan 不可抗力定期延長迫使買家轉投美國 LNG (12/21 入標普)；WGC 10 月央行掃金 40t 完美對齊 COT 12/01 GC 100% / SI 93.1% / HG 98.3% 滿倉多單。",
+        "fp": "滯脹交易嘅物理支撐正由「短線衝突」升級為「跨年度產能毀損」。伊朗報稱荷姆茲東部 <strong>5 艘油輪爆炸起火</strong>（UKMTO 確 3 艘、印度油輪中彈），卡塔爾能源部長直認 Ras Laffan 兩座受損 LNG 產線要延至 <strong>2029 年中至年底</strong>先完全復產、不可抗力條款將定期延長，迫使歐洲同亞洲搶簽將於 12/21 入標普 500 嘅美國出口龍頭（如 <strong>LNG</strong>，美 11 月出口創 <strong>1,206 萬噸</strong>新高）；配合五角大樓 <strong>$450 億彈藥缺口</strong>及「金穹」天基反導演練，Apollo Torsten Slok 警告能源瓶頸會令美債 10Y 硬企 <strong>5.014%–5.02%</strong>（不過 HY 息差收窄至 3.48% 顯示系統信貸未裂）。",
+        "l2": "表面上 10Y 債息企 5% 應該壓抑無息資產，但第二層思維睇 <strong>WGC 與 Drive CFTC COT (12/01，滯後 5 日)</strong> 已經揭開主權與商業實貨資金嘅真實流向：10 月全球央行連買 7 個月淨掃 <strong>40 噸黃金（中國 +26t、波蘭 +17t）</strong>，而 COT 商業對沖盤亦已將<strong>黃金 GC (100.0%, WoW +6,576)、白銀 SI (93.1%)、期銅 HG (98.3%)</strong> 推上極端多倉並與升勢完全 Align！相反能源淨進口及通脹黏性弱勢貨幣遭精準狙擊——今期 COT 新增<strong>英鎊 6B (18.0%) 極端商業做空許可</strong>，連同<strong>瑞郎 6S (0.0%) 繼續極端做空</strong>（歐元 6E 急退至 66.8%、單週大減 31,016 張），「做多金銀銅＋北美能源出口／電網、避開弱歐幣 6B/6S」成為最純粹嘅跨資產主線。"
       }
     ]
   },
   "watchlist": {
     "schema_version": "1.0",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-06",
     "ledger_id": "1CMHVW4pD4EgGiliXfkmKenbz836-cssZ",
     "policy": "Cumulative rolling 7-day watchlist. Each daily run loads this ledger, removes ONLY items where event_date < run_date (expired), merges/updates existing active items, and appends new upcoming catalysts for the next 7 calendar days.",
     "items": [
+      {
+        "id": "wl_2026-12-06_nasdaq23x5_crypto",
+        "event_date": "2026-12-06",
+        "window_label": "2026-12-06 (週日) 21:00 ET / 週一 10:00 HKT",
+        "fire_hint_hkt": "2026-12-07 09:30 HKT",
+        "added_date": "2026-12-06",
+        "title": "納斯達克、NYSE Arca 與 Cboe EDGX 連同 UTP SIP 正式啟動「23/5」美股近全天候交易（週日 21:00 ET / 週一 10:00 HKT，僅限價單及 ±20% 靜態漲跌幅限制）＋ 週一 SPX Short Gamma (<7,438 Flip) 開盤定價 ＋ 週末加密 PQC 餘震 & DJT 87% LTV 觀察",
+        "confirmation_invalidation": "確認：23/5 夜盤首日平穩運作（主要大型網券如嘉信/盈透尚未直連，首週夜盤流動性偏薄），BTC 企穩 $44,600 附近並無外溢沽壓，SPX 亞歐期貨盤與夜盤能迅速收復 7,320 減少造市商被動沽盤。推翻：薄流動性夜盤放大 NVDA ($133.63 AH) 或大盤跳空波幅，令 SPX 迅速下探 7,200 支撐。",
+        "tickers": [
+          "SPY",
+          "QQQ",
+          "NVDA",
+          "SPX",
+          "BTC",
+          "DJT",
+          "NDAQ",
+          "ICE"
+        ]
+      },
       {
         "id": "wl_2026-12-07_china_auto_skeyes",
         "event_date": "2026-12-07",
         "window_label": "2026-12-07 (週一) 全日及盤後",
         "fire_hint_hkt": "2026-12-08 08:00 HKT",
         "added_date": "2026-12-04",
-        "title": "美國眾議院快速表決「禁售中國汽車至 2042 年」法案 ＋ 日本 Q3 GDP 終值 & 歐元區 Q3 GDP 終值 ＋ 美國 10 月消費信貸 ＋ 比利時 Skeyes 空管調停 ＋ USD/JPY 160.64–160.90 警戒觀察 ＋ Toll Brothers (TOL 共識 EPS $4.88) & BitMine (BMNR) 財報",
-        "confirmation_invalidation": "確認：1) 眾議院三分之二快速表決結果與中方回應測試中資車企利空出盡程度（觀察恒指能否守穩 22,000–22,273，受惠北水兩日逾 HK$71 億撈盈富）；2) -6,000 非農令 USD/JPY 回至 160.64，觀察日本 Q3 GDP 終值後會否再試 160.90 干預警戒；3) Skeyes 調停進展影響歐航。推翻：美日強勢升破 161.20 觸發財務省實際干預或恒指放量失守 22,000。",
+        "title": "參議院民主黨限 NVDA 交出 Wachtell 內部調查報告死線 ＋ 日本 Q3 GDP 終值（前值年化 -0.1%）& 歐元區 Q3 GDP 終值 ＋ 美國眾議院快速表決「禁售中國汽車至 2042 年」法案 ＋ 美國 10 月消費信貸（預估 $14.5B）＋ 比利時 Skeyes 空管調停 ＋ USD/JPY 161.17 警戒線測試 ＋ TOL ($4.87–$4.88 / $3.52B)、MOMO ($1.34) & BMNR 財報",
+        "confirmation_invalidation": "確認：1) NVDA 若如期提交 Wachtell 報告且無擴大內控重述，配合週一美股 23/5 首日亞盤流動性穩住，有望減輕週一 SPX Short Gamma（<7,438）拋壓；2) 日本 Q3 GDP 終值與個人消費表現未大幅惡化，令 USD/JPY 回落至 160.50 下方而不觸發財務省干預；3) 中資車企與恒指續獲北水承接守穩 22,000–22,272；Skeyes 調停緩解歐航罷工。推翻：Wachtell 報告缺失或觸發負面重述，或美日升破 161.50 逼出干預。",
         "tickers": [
+          "NVDA",
+          "SPX",
           "XPEV",
           "NIO",
           "BYD",
-          "LI",
           "HSI",
           "USD/JPY",
           "RYAAY",
-          "LHA",
           "TOL",
           "BMNR"
         ]
@@ -457,19 +524,18 @@
         "window_label": "2026-12-08 (週二) 全日及盤後",
         "fire_hint_hkt": "2026-12-09 07:30 HKT",
         "added_date": "2026-12-03",
-        "title": "FOMC 兩日議息展開 · 澳洲央行 (RBA) 決議（100% 定價按兵不動於 4.85%）· 美國 10 月貿易帳 & Q3 生產力終值 · 盤前 AZO ($36.06) · 盤後 Synopsys (SNPS Non-GAAP $4.12 / Nasdaq GAAP $3.09，隱含波幅 ±9.6%)、LULU ($0.98，±11.1%)、CASY ($5.78)、AVAV、GME ($0.20) 放榜",
-        "confirmation_invalidation": "確認：SOXX 週五重挫逾 6% 後，若 SNPS 業績與 FY27 指引確認 AI 晶片設計與 EDA 軟件需求未受 OpenAI $50B ARR 失速與 NVDA 內控雜音拖累，將止血費半及亞洲半導體鏈；同時檢驗網安領漲股（S +19%+、FTNT +8%+、DOCU +15%+）及 RBA 會後澳元（COT 6A 商業淨多 100% 看多）承接力。推翻：SNPS 指引保守令 SOXX 續跌穿週五低點。",
+        "title": "FOMC 兩日議息展開 · 澳洲央行 (RBA) 決議（維持 4.85% 共識）· 中國 11 月貿易帳 · 美國 11 月 NFIB 小企業信心 & 10 月貿易帳（預估 -$119.3B）& Q3 生產力終值 · 盤前 AZO ($35.24–$36.06)、GME ($0.20)、ASO ($1.32)、OLLI ($0.78) · 盤後 Synopsys (SNPS Non-GAAP $4.12，隱含 ±9.6%)、LULU ($1.01 / $2.31B，±11.1%)、CASY ($5.77–$5.78)、AVAV ($0.42)",
+        "confirmation_invalidation": "確認：1) SNPS 業績及 EDA 軟件指引驗證前沿晶片研發與超大集群算力需求未受 NVDA/ORCL 雜音拖累，企穩費半 SOX（9,000 支撐）與台灣供應鏈；2) 中國貿易帳確認出口與大宗商品補庫動能；RBA 會後觀察澳元 6A（COT 商業淨多 93.2% 但趨勢暫背離）有否轉強。推翻：SNPS 指引保守令 SOX 跌穿 9,000 關口。",
         "tickers": [
           "SNPS",
           "SOXX",
-          "S",
-          "FTNT",
-          "DOCU",
           "AZO",
           "LULU",
           "CASY",
+          "AVAV",
           "GME",
-          "6A"
+          "6A",
+          "DXY"
         ]
       },
       {
@@ -478,20 +544,19 @@
         "window_label": "2026-12-09 (週三) 美東 09:45 / 14:00 / 盤後 / SEC 死線",
         "fire_hint_hkt": "2026-12-10 06:30 HKT",
         "added_date": "2026-12-01",
-        "title": "【超級星期三】Nvidia (NVDA) Form 12b-25 五日寬限期 10-Q 補交死線 · 聯儲局 FOMC 決議（100% +25 bps）＋ SEP 點陣圖 ＋ Kevin Warsh 記者會 · 加拿大央行 BoC (~84% +25 bps 至 2.75%) · 中國 11 月 CPI/PPI & RBNZ · Broadcom (AVGO AI 晶片 $21.7B / 隱含 ±10.2%) & Adobe (ADBE EPS $5.11) 放榜 · Micron (MU) CHIPS 回購解禁 · 比利時 Skeyes 罷工窗口開啟",
-        "confirmation_invalidation": "確認：1) NVDA 須如期補交完整 Q3 10-Q 且不再新增重大內控或台灣受控出貨減值；2) Warsh 若因 -6,000 非農軟化 2027 加息次數（由 ~4 次收斂至 <=2 次），疊加 MU 回購解禁（Solidigm 已撤 $45B 紐約 NAND 廠縮減未來競爭）與金銀 COT 高商業看多，金屬與優質半導體主升；3) AVGO 驗證 AI 訂單兼定海神針作用。推翻：NVDA 再申請二次延遲或爆會計重述；或 Warsh 無視 -6,000 非農兼 Hassett/Slok 警告強硬上調點陣圖。",
+        "title": "【超級星期三】Nvidia (NVDA) Form 12b-25 硬性 10-Q 補交死線（Uncle Stock 紅線）· FOMC 決議（96%–100% +25 bps 至 4.00%–4.25%）＋ SEP 點陣圖 ＋ Warsh 記者會 · 加拿大 BoC (+25bps) & RBNZ (+25bps) & 巴西 Selic (13.75%) · 中國 11 月 CPI/PPI · 美國成屋銷售 (3.6M) · Broadcom (AVGO $3.83 / $34.5B–$34.88B / $115B FY27 AI，±10.2%) & ADBE ($6.33) · MU CHIPS 回購解禁 · 比利時 Skeyes 罷工窗",
+        "confirmation_invalidation": "確認：1) NVDA 務必準時遞交無保留意見 Form 10-Q（解除大叔筆記清倉紅線與 S&P AA 降級即時風險）；2) FOMC 2027 點陣圖中位數守住 <=2 次加息（避免 Winograd 警示的鷹派震撼）兼 Warsh 記者會語氣溫和；3) AVGO 驗證 $115B FY27 AI/ASIC 需求及 MU 解禁回購配合高盛 DRAM 短缺論，接棒半導體領漲權。推翻：NVDA 逾期未交 10-Q 或點陣圖暗示 2027 >=3 次加息推升 10Y 債息。",
         "tickers": [
           "NVDA",
-          "US10Y",
-          "DXY",
-          "USD/JPY",
           "AVGO",
-          "MRVL",
-          "ALAB",
           "MU",
           "ADBE",
+          "CHWY",
+          "US10Y",
+          "DXY",
           "GC",
-          "SI"
+          "SI",
+          "HG"
         ]
       },
       {
@@ -500,8 +565,8 @@
         "window_label": "2026-12-10 (週四) 美東 03:30 / 08:30 / 盤後 / 國會閉門聽證",
         "fire_hint_hkt": "2026-12-10 21:45 HKT",
         "added_date": "2026-12-02",
-        "title": "黃仁勳出席美國眾議院情報委員會 (HPSCI) 閉門機密聽證會 · 瑞士央行 (SNB) 決議 · 美國 11 月 CPI「倒置日曆」（共識整體 -0.1% MoM / 3.7% YoY、核心 +0.2% MoM / 2.9% YoY）＋ 初領失業金 · 盤前 Ciena (CIEN EPS $1.77，±15.2%) & 盤後 Costco (COST EPS $4.89–$4.93 / $74.8B，±3.7%) 財報",
-        "confirmation_invalidation": "確認：1) 核心 CPI 若守住 <=2.9%（疊加 -6,000 非農）徹底消除 2027 年連加預期，壓低 10Y 債息重測 4.90%；2) 黃仁勳 HPSCI 閉門聽證未引發額外針對 NVDA 的即時刑事或全面禁運訊號；3) SNB 偏鴿驗證 COT 6S (0%) 空頭；CIEN 驗證光互連需求、COST 檢驗美國高息消費韌性。推翻：整體 CPI 突破 3.8% 令滯脹回歸推債息衝 5.20%，或聽證會後洩露更嚴苛 NDAA 制裁條款。",
+        "title": "黃仁勳眾議院情報委員會 (HPSCI) 機密閉門聽證 ＋ 參院銀行主席 Tim Scott 要 NVDA 檔案保全確認死線 · 瑞士央行 SNB（~20% 加息機率；COT 6S 0.0% 空）& 土耳其 CBRT · 美國 11 月 CPI（整體 -0.1% MoM / 3.7% YoY、核心 +0.2%–0.3% / 2.9% YoY）& 初領失業金 (190K) · 盤前 Ciena (CIEN $2.08 / $1.76B，±15.2%) & BIRK ($0.47) · 盤後 Costco (COST $4.89–$4.93 / $74.8B，±3.7%)、RH、PL",
+        "confirmation_invalidation": "確認：1) 核心 CPI <=2.9% 緩解滯脹憂慮並穩定 10Y 債息於 5% 附近；2) 黃仁勳 HPSCI 聽證與 Scott 保全程序未爆出新增對台灣或超大規模雲商出貨禁令；3) SNB 按兵不動驗證 COT 6S 0.0% 極端空頭；CIEN 驗證高速光互連與超大規模基建支出、COST 測試美消費韌性。推翻：整體 CPI >=3.8% 或國會聽證流出更嚴格立即制裁。",
         "tickers": [
           "CPI",
           "NVDA",
@@ -509,9 +574,9 @@
           "QQQ",
           "6S",
           "CIEN",
-          "COHR",
-          "MRVL",
-          "COST"
+          "COST",
+          "BIRK",
+          "COHR"
         ]
       },
       {
@@ -520,17 +585,18 @@
         "window_label": "2026-12-11 (週五) 全日",
         "fire_hint_hkt": "2026-12-11 20:00 HKT",
         "added_date": "2026-12-04",
-        "title": "美國聯邦臨時撥款案 P.L. 119-103 到期懸崖 · 英國 10 月 GDP / 工業產出 & 貿易帳 · Russell 美國指數重組收盤生效（Anthropic 12/14 快速入納前哨）· CFTC 下週 COT 倉位更新 ＋ 荷姆茲海峽戰事油價底部測試",
-        "confirmation_invalidation": "確認：1) 美國國會如期批出新撥款延續避免停擺兼明確國防預算架構；2) 荷姆茲海峽雖見美軍擊毀佈雷無人艇及 F-16 墜海事件，只要波斯灣裝船維持戰前逾八成，WTI 守穩 $80–$86 區間不改通脹降溫；3) 追蹤 Russell 重組尾盤被動資金流與 CFTC 新週期商業大戶金銀銅淨倉變化。推翻：聯邦停擺風險升溫或荷姆茲封鎖升級推升 WTI 突破 $90。",
+        "title": "美國聯邦臨時撥款案 P.L. 119-103 到期懸崖（兼盯 NDAA 夾帶 AI OVERWATCH / 晶片安全法案）· 芝加哥聯儲 Goolsbee (09:40 ET) & 理事 Cook (14:15 ET) 議息後首發講話 · 英國 10 月 GDP / 工業產出 · Russell 指數重組收盤生效 (ANT) · CFTC 新一期 COT · 荷姆茲 5 油輪爆炸後戰情 & 卡塔爾 2029 LNG 不可抗力追蹤",
+        "confirmation_invalidation": "確認：1) 國會順利通過撥款延續避免停擺，並釐清 NDAA 晶片管制條文落地時間表；2) Goolsbee/Cook 講話對 12/9 決議後就業冷卻表達靈活立場；3) 荷姆茲航道未全面中斷而 LNG 長單繼續流向即將於 12/21 入標的美國出口龍頭（LNG）。推翻：聯邦政府停擺，或荷姆茲封鎖升級導致 WTI 重上 $92+ 並觸發波灣全面斷運。",
         "tickers": [
           "WTI",
           "BRENT",
+          "LNG",
           "XLE",
           "ANT",
           "IWM",
-          "USD/JPY",
-          "NKY",
-          "GC"
+          "GC",
+          "6B",
+          "USD/JPY"
         ]
       },
       {
@@ -539,19 +605,37 @@
         "window_label": "2026-12-12 (週六) 週末風險視窗 → 12/14–12/21 前瞻",
         "fire_hint_hkt": "2026-12-12 10:00 HKT",
         "added_date": "2026-12-05",
-        "title": "週末 24/7 加密抗量子去槓桿壓力測試（BTC <$43K / Strategy 浮虧 $25.9B / Metaplanet 15% 減持權）＋ Tesla/SpaceX 聖誕前合併談判動向 ＋ 前瞻下週 12/14 Oracle (ORCL EPS $1.89 / $21.3B)、12/15 ANT 3.03 億股解禁、12/17 盧特尼克質詢 & ECB (+25bps 97%)/BoE、12/18 BOJ、12/21 ANT 納指 100 (>$12B 買盤) & LNG/ROIV 納標普 500",
-        "confirmation_invalidation": "確認：週一亞盤期貨重開前，BTC 能否在 $40,000–$42,000 停止連環爆倉並消化 PQC 恐慌而不拖累美股週一開盤；同時建立 12/14 ORCL 檢驗 OpenAI $50B 失速對 RPO 的實質影響，以及 12/15 ANT 解禁與 12/21 納指 100 / 標普 500 被動資金對沖窗口的部位準備。推翻：BTC 週末插穿 $38,500 引發 MicroStrategy 優先股流動性危機並外溢拖低納指期貨。",
+        "title": "週末 24/7 加密後量子遷移與槓桿去化壓力測試（關注 BTC $40K–$44.9K 區間、DJT 87% LTV 貸款風險、早期礦工 3,400 BTC 轉 SegWit 有否進交易所、Strategy / Metaplanet）＋ Tesla / SpaceX 聖誕前合併傳聞檢視 ＋ Goolsbee/FOMC 後週末市場消化",
+        "confirmation_invalidation": "確認：BTC 經週末 12/5–6 急洗後在 $41,500–$45,000 構築雙底且早期礦工 P2PK 遷移僅屬冷錢包升級（無交易所大額充幣），免除 DJT 強制補倉及跨資產流動性擠兌。推翻：BTC 週末再度跌破 $41,000 觸發連環強平或外溢至週日晚 23/5 美股夜盤。",
         "tickers": [
           "BTC",
+          "DJT",
           "MSTR",
-          "ORCL",
-          "ANT",
+          "ETH",
+          "SOL",
           "TSLA",
           "SPCX",
+          "QQQ"
+        ]
+      },
+      {
+        "id": "wl_2026-12-13_orcl_djt_ant_preview",
+        "event_date": "2026-12-13",
+        "window_label": "2026-12-13 (週日) 21:00 ET 夜盤開市 → 12/14–12/21 超級週前瞻",
+        "fire_hint_hkt": "2026-12-14 07:30 HKT",
+        "added_date": "2026-12-06",
+        "title": "第二週 23/5 美股週日晚開盤前哨，直擊【超級週一 12/14】：Oracle (ORCL Q2 FY27 共識 EPS $1.88–$1.89 / $21.33B 兼驗 $664B RPO 與 OpenAI $300B 履約) · DJT 股東大會表決 TAE Technologies 核聚變併購 · Anthropic (ANT) Russell 快速納入生效 & Claude 企業合作發布 · 並部署 12/15 ANT 3.03 億股解禁、12/17 盧特尼克作證 / ECB / BoE / NKE、12/18 BOJ (86% 料 +25bps 至 1.50%) 及 12/21 ANT 入納指100 / LNG 入標普500",
+        "confirmation_invalidation": "確認：ORCL（已先跌穿 $100 至 $97.19）於 12/14 財報證實未發生大規模雲端違約或現金流惡化、ANT Russell 被動買盤順利消化並備戰 12/15 解禁，加上 DJT 併購通過提供非幣圈估值錨。推翻：ORCL 下調 RPO 兼擴大資本開支拖累整個 AI 電力與基建債信鏈。",
+        "tickers": [
+          "ORCL",
+          "DJT",
+          "ANT",
+          "NKE",
           "LNG",
           "ROIV",
-          "GC",
-          "QQQ"
+          "QQQ",
+          "USD/JPY",
+          "GEV"
         ]
       }
     ]
@@ -559,265 +643,273 @@
   "neon_research": [
     {
       "priority": "P1 最高優先",
-      "title": "輝達 (NVDA) 10-Q 延期與內控重大缺陷 × 12/09 補交與 12/10 HPSCI 閉門聽證壓力測試",
-      "why": "於 12/09 寬限期死線與 12/10 國會機密聽證前，定量評估台灣受控出貨重估、DOE Q 級許可撤銷及 NDAA 18 個月禁華條款對估值倍數的實際折讓。",
-      "tickers": "NVDA, SOXX, AVGO, TSM, ORCL",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：結合 2026-12-04 輝達 (NVDA) Form 12b-25 遲交 Q3 10-Q（披露內控重大缺陷、撤回 PwC 依賴、覆查台灣受控出貨及 Ajay Puri 調查）、黃仁勳 DOE Q 級許可被撤及 NDAA 18 個月 Blackwell 禁華法案，1) 模擬 12/09 順利補交 vs. 出現會計撥備／二次延期兩種情境下 NVDA 合理 PE 區間；2) 壓力測試 ORCL ($664B RPO)、CRWV 及 AVGO 於 12/09–12/14 財報受連坐風險幾何。"
+      "title": "美股 23/5 首日啟動 × SPX Short Gamma (<7,438) × 12/07 日本 Q3 GDP 與 Wachtell 死線跳空壓力測試",
+      "why": "美東今晚 21:00（明早 10:00 HKT）23/5 正式開閘撞正大行路由未通與造市商 Short Gamma，須模擬亞盤時段日本 GDP（USD/JPY 161.17）及 NVDA Wachtell 報告引發之極端跳空與造市對沖鏈。",
+      "tickers": "SPY, QQQ, NVDA, USD/JPY, NDAQ",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：針對美東 2026-12-06 21:00 ET（週一 10:00 HKT）納斯達克、NYSE Arca 與 Cboe EDGX 正式啟動 23/5 交易（僅限價單、±20% 靜態漲跌幅限制，嘉信/富達/盈透路由未確認直連），撞上 Cannon Trading 警告 SPX (7,297.07) 已失守 7,320 破位線與 7,438 Gamma Flip 陷入 Short Gamma，1) 定量評估週一亞盤面對日本 Q3 GDP 終值（USD/JPY 觸 161.17 干預警戒）及參院民主黨限 NVDA 12/7 交出 Wachtell 報告雙重事件時，負 Gamma 疊加薄流動性下探 SPX 7,200 / 7,000 嘅機率分佈；2) 提出 23/5 首週避開夜盤流動性滑點陷阱嘅具體限價掛單與對沖規則。"
     },
     {
       "priority": "P1 最高優先",
-      "title": "比特幣 <$43K 抗量子恐慌 × 持幣企業負向反射（MSTR / Metaplanet）vs. 實物黃金主升",
-      "why": "追蹤週末 24/7 幣市去槓桿風險邊界，測算 Strategy ($25.9B 浮虧) 優先股流動性壓力及波蘭 1,000 噸買金訊號對金銀礦商溢價。",
-      "tickers": "BTC, MSTR, GLD, SLV, AEM",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：針對 NSA/BoE 催遷 PQC、渣打砍 2026 BTC 目標至 $60K（約 200 萬枚公鑰暴露）、Glassnode 創紀錄 $40 億已實現虧損及 BTC 跌穿 $43K，1) 測算 Strategy (MSTR 852,500 BTC / 均價 $75,424) 與 Metaplanet (允許減持 15%) 喺 BTC 下探 $38.5K–$40K 時嘅資產負債表及優先股再融資風險；2) 評估無私鑰對手風險之實物黃金 ($3,797) 與低負債金銀礦商 (AEM/WPM) 配合 COT 95–100% 多倉嘅中線上望空間。"
+      "title": "NVDA 國會 NDAA《AI OVERWATCH》圍堵 × $390B 承諾 vs. 大集群漲租＆CY27 DRAM/NAND 缺貨 (AVGO / MU)",
+      "why": "拆解輝達 12/7 Wachtell、12/9 10-Q 紅線與 12/10 檔案保全三重死線外，如何定量比較單一 GPU 立法壓估值 vs. ASIC (AVGO)、記憶體 (MU) 與電網 (GEV) 的物理替代空間。",
+      "tickers": "NVDA, AVGO, MU, SNPS, ORCL",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：結合 Alphabet ($3.463T) 反超 NVDA ($3.351T)、黃仁勳 138 次「不記得」證詞、Tim Teter H200 事件引爆國會擬把《AI OVERWATCH》及《晶片安全法案》塞入 12/11 NDAA、NVDA 表外採購承諾增至 $3,900 億惹 S&P AA 負面觀察，對比馬斯克確認大型高質 GPU 集群租金上升、高盛 DRAM 缺至 CY27、三星 2027 NAND 零擴產 (<70% 滿足率) 與 GEV 輪機排滿至 2032 (+50%)：1) 評估 12/9 NVDA 若準時交出無保留 10-Q 後估值倍數仍被國會立法封頂多少；2) 壓力測試 12/8 SNPS、12/9 AVGO ($115B FY27 AI 指引) 及 MU (12/9 CHIPS 回購解禁) 承接半導體輪動資金嘅確定性與估值空間。"
     },
     {
       "priority": "P1 最高優先",
-      "title": "OpenAI $50B 失速＆Nscale 延後 IPO vs. Anthropic $1.7T 納指換血（12/15 解禁 vs. 12/21 >$12B 買盤）",
-      "why": "把握 12/11 Russell 重組、12/15 ANT 3.03 億股禁售屆滿與 12/21 ANT 入納指 100 / LNG & ROIV 入標普 500 嘅被動資金對沖窗口。",
-      "tickers": "ANT, TSLA, LNG, ROIV, CRWV",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：對比 OpenAI 年化營收停滯 $50B 及 Nscale 延後 IPO 威脅 $446 億算力大單，vs. Anthropic (ANT) 市值 $1.7T 反超 Tesla 兼將於 12/21 快速納入納指 100（估逾 $120 億被動買盤，同日 LNG 與 ROIV 納入標普 500），1) 定量拆解 12/15 ANT 3.03 億股解禁拋壓同 12/21 被動強制買盤嘅資金時間差；2) 評估 Tesla ($1.62T) 與 SpaceX ($1.9T) 聖誕前合併談判對被動指數權重嘅衝擊。"
+      "title": "白宮/OpenAI/ANT 後量子 (PQC) 1H 2027 降溫 vs. DJT 87% LTV 裂痕與 CME COT 32.5% 二次測試風險",
+      "why": "驗證 BTC 彈回 $44.6K–$44.97K 屬短線逼空抑或真底，定量測算無對沖企業加密貸款（DJT 87% LTV）及 3,400 枚 P2PK 轉 SegWit 鏈上流向風險。",
+      "tickers": "BTC, DJT, MSTR, IBIT, GLD",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：針對 OpenAI/Anthropic 聯同白宮 Jay Clayton 證實舊互聯網加密弱點並將 PQC 遷移提早至 2027 上半年（同時澄清 NIST 標準安全）、TradingView 澄清 3,400 枚 50 BTC 轉帳乃礦工 P2PK 轉 SegWit 而非中本聰沽貨、Brink 確認 2027/1 Opt-in BIP 不凍結舊幣：1) 測算 BTC 於 $41.5K 爆倉 $36.2–$44.8B 及兩日 ETF 流出 $12.5B 後，DJT ($2 億無 collar 貸款補倉 $2,500 萬仍留 87% LTV) 與 MSTR 在 $40K–$41.5K 區間之強制平倉臨界點；2) 結合 CME BTC 商業 COT 仍處 32.5% (-2,755) 未見極端多倉，評估 BTC 挑戰 $47,000 阻力後二次回測機率與相對黃金 ($3,797) 配置比。"
     },
     {
-      "priority": "P2 產業重估",
-      "title": "Solidigm 撤 $450 億紐約廠 × 12/09 MU 回購解禁 × 三星傳 $150 億購 Modine (MOD) 與網安重定價",
-      "why": "驗證 Solidigm 退場對 Micron (MU) 長線美國產能護城河嘅二階利好，以及 MOD 液冷散熱與 S/FTNT/DOCU 企業級預算轉向。",
-      "tickers": "MU, 000660.KS, MOD, S, FTNT",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：1) 拆解 SK 海力士 Solidigm 取消紐約 Marcy $450 億 NAND 廠（受制大連廠出口許可）對 Micron (MU 紐約 Clay 千億廠 + 12/9 CHIPS 回購解禁) 未來三年 HBM/DRAM 資本開支回報與市佔率嘅淨影響；2) 評估三星傳 $150 億收購 Modine (MOD) 對數據中心液冷散熱板塊 (VRT 等) 估值倍數定錨；3) 比較 SentinelOne (S)、Fortinet (FTNT) 與 DocuSign (DOCU) 喺 2027 企業 PQC 與 AI 防禦預算中嘅 ARR 加速確定性。"
+      "priority": "P2 能源與防務",
+      "title": "荷姆茲 5 油輪傳爆＆卡塔爾 LNG 延至 2029 年 × 美國 LNG (12/21 入標普)、GEV 輪機與 $45B 彈藥缺口",
+      "why": "追蹤中東能源供應由短期航運繞道演變為跨年度物理停產，對北美 LNG 長約定價、電力設備超級週期及國防軍工預算（綁定 12/11 撥款）的長期重估。",
+      "tickers": "LNG, GEV, XLE, ITA, ETN",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：針對伊朗聲稱荷姆茲東部 5 艘油輪爆炸起火（UKMTO 確 3 艘）、卡塔爾能源部長宣布 Ras Laffan 兩座受損 LNG 產線全面復產延至 2029 年中至年底且定期延長不可抗力（年損 ~$200 億）、加上五角大樓警告 $450 億彈藥缺口與「金穹」天基反導演練：1) 定量測算美國 LNG 出口（11 月創 1,206 萬噸紀錄）及即將 12/21 入標普 500 嘅 Cheniere (LNG) 受惠歐洲/亞洲長約轉單之現金流上修空間；2) 結合 GEV 燃氣輪機訂單排滿至 2032 (+50% 加價) 與《BAAJA》FERC 併網瓶頸，篩選兼顧防務預算與電力基建之高自由現金流標的。"
     },
     {
-      "priority": "P2 宏觀博弈",
-      "title": "-6,000 非農 ×「先 FOMC 後 CPI」倒置日曆：會否重演 2011 歐央行誤判與 P.L. 119-103 撥款衝擊",
-      "why": "迎接 12/9–12/11 48–72 小時宏觀極端波動窗，量化 2027 點陣圖縮減路徑、日圓 160.90 干預線及 12/11 政府撥款懸崖。",
-      "tickers": "US10Y, DXY, USD/JPY, GC, XLU",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：針對 11 月非農 -6,000 人（17.8 萬人退場致失業率 4.0%）壓低 10Y 債息至 5.014%，1) 比較 Citi Hollenhorst 鷹派觀點 vs. White House Kevin Hassett 與 Apollo Torsten Slok（警告 2011 年歐央行過早加息錯誤 + NVDA ~2% GDP 承諾煞車風險），推演 12/9 FOMC 點陣圖與 12/10 美國 CPI（共識整體 3.7% / 核心 2.9%）組合下嘅債匯與標普 48% 科技權重輪動路徑；2) 結合 12/11 P.L. 119-103 撥款到期與 BAAJA 法案，篩選受惠非科技防禦與跨州電網基建標的。"
+      "priority": "P2 宏觀與 COT",
+      "title": "12/9 FOMC (2027 點陣圖激辯) × 12/10 CPI × 12/11 撥款懸崖 × COT (12/01) 多金銀銅・空英鎊瑞郎",
+      "why": "整合最新一期 COT 12/01（GC 100%、SI 93.1%、HG 98.3% 及新入榜 6B 18% 空、6S 0% 空）與 10 月全球央行買金 40 噸，部署下週超級宏觀議息與 CPI 組合策略。",
+      "tickers": "US10Y, GC, SI, 6B, 6S",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以繁體廣東話輸出報告：針對 12/9 FOMC (+25 bps 至 4.00%–4.25% 鎖定 96%–100%)、12/10 美國 11 月 CPI (整體 3.7% / 核心 2.9%)、12/11 聯邦撥款 P.L. 119-103 到期及本週 RBA/BoC/RBNZ/SNB 議息分化：1) 比較高盛 Hatzius (2027 加 1–2 次)、美銀 (連加至明年 3 月)、聯博 Winograd (警 >2 次點陣震撼) 與 Apollo Slok (高息長期化) 四派模型，推演 US 10Y (5.014%–5.02%) 突破 5.15% vs 回落 4.85% 的股債匯劇本；2) 結合 WGC 10 月全球央行淨買金 40t（中國 +26t、波蘭 +17t）及 CFTC COT 12/01（商業極端多 GC 100%/SI 93.1%/HG 98.3% 並極端空 6B 18%/6S 0%），設計跨資產對沖組合。"
     }
   ],
   "cot": {
-    "as_of": "2026-11-24",
-    "released": "2026-11-30",
-    "age_days": 8,
+    "as_of": "2026-12-01",
+    "released": "2026-12-04",
+    "age_days": 5,
     "regime": "mixed",
-    "reason": "Commercials at multi-week extremes long in GC, SI, HG, 6E, 6A and short in 6S.",
+    "reason": "Hard markets show commercial net extremes supporting both longs (GC SI HG 6A) and shorts (6B 6S).",
     "allow_longs": [
       "GC",
       "SI",
       "HG",
-      "6E",
       "6A"
     ],
     "allow_shorts": [
+      "6B",
       "6S"
     ],
-    "equity_note": "ES / NQ / YM / RTY commercial nets mid-to-high range; soft regime only, no hard permission.",
+    "equity_note": "ES 25.2% NQ 32.8% YM 92.0% RTY 25.8%; commercial positioning mixed to low, no hard permission. (CME BTC net -2,755, WoW -522, 26w 32.5% mid)",
     "disclaimer": "Educational Williams COT positioning facts. Not timing. Not advice.",
     "items": [
       {
         "symbol": "GC",
         "name": "GC 黃金",
-        "pct": 95,
+        "pct": 100.0,
         "dir": "極端看多",
         "tone": "pos",
-        "comm_net": "-7,121",
-        "wow": "-2,530",
-        "trend": "down",
-        "align": "MISALIGNED",
+        "comm_net": "-545",
+        "wow": "+6,576",
+        "trend": "up",
+        "align": "Align",
         "extreme": true
       },
       {
         "symbol": "SI",
         "name": "SI 白銀",
-        "pct": 100,
+        "pct": 93.1,
         "dir": "極端看多",
         "tone": "pos",
-        "comm_net": "-10,671",
-        "wow": "+2,206",
-        "trend": "down",
-        "align": "MISALIGNED",
+        "comm_net": "-11,214",
+        "wow": "-543",
+        "trend": "up",
+        "align": "Align",
         "extreme": true
       },
       {
         "symbol": "HG",
         "name": "HG 期銅",
-        "pct": 100,
+        "pct": 98.3,
         "dir": "極端看多",
         "tone": "pos",
-        "comm_net": "-27,135",
-        "wow": "+5,879",
-        "trend": "down",
-        "align": "MISALIGNED",
+        "comm_net": "-28,547",
+        "wow": "-1,412",
+        "trend": "up",
+        "align": "Align",
         "extreme": true
       },
       {
         "symbol": "6A",
         "name": "6A 澳元",
-        "pct": 100,
-        "dir": "極端看多",
-        "tone": "pos",
-        "comm_net": "+181,292",
-        "wow": "+6,785",
+        "pct": 93.2,
+        "dir": "極端看多 (背離)",
+        "tone": "info",
+        "comm_net": "+166,413",
+        "wow": "-14,879",
         "trend": "down",
         "align": "MISALIGNED",
         "extreme": true
       },
       {
-        "symbol": "6E",
-        "name": "6E 歐元",
-        "pct": 91,
-        "dir": "極端看多",
-        "tone": "info",
-        "comm_net": "+93,824",
-        "wow": "-15,468",
+        "symbol": "6B",
+        "name": "6B 英鎊",
+        "pct": 18.0,
+        "dir": "極端看空 (新入)",
+        "tone": "neg",
+        "comm_net": "+53,955",
+        "wow": "+1,741",
         "trend": "down",
-        "align": "MISALIGNED",
+        "align": "Align",
         "extreme": true
       },
       {
         "symbol": "6S",
         "name": "6S 瑞郎",
-        "pct": 0,
+        "pct": 0.0,
         "dir": "極端看空",
         "tone": "neg",
-        "comm_net": "+17,334",
-        "wow": "-3,504",
-        "trend": "up",
-        "align": "MISALIGNED",
+        "comm_net": "+17,254",
+        "wow": "-80",
+        "trend": "down",
+        "align": "Align",
         "extreme": true
       }
     ],
     "watch": [
       {
-        "symbol": "ZS",
-        "name": "ZS 大豆",
-        "pct": 66,
-        "comm_net": "-223,059",
-        "wow": "-9,634",
-        "trend": "side",
-        "align": "Align"
+        "symbol": "6E",
+        "name": "6E 歐元",
+        "pct": 66.8,
+        "comm_net": "+62,808",
+        "wow": "-31,016",
+        "trend": "down",
+        "align": "No new risk"
       },
       {
-        "symbol": "6B",
-        "name": "6B 英鎊",
-        "pct": 40,
-        "comm_net": "+52,214",
-        "wow": "+7,360",
+        "symbol": "ZS",
+        "name": "ZS 大豆",
+        "pct": 61.4,
+        "comm_net": "-233,576",
+        "wow": "-10,517",
         "trend": "side",
-        "align": "Align"
+        "align": "No new risk"
       }
     ]
   },
   "matrix": [
     {
       "level": "市場板塊",
-      "target": "貴金屬與實物商品 (GLD / SLV / XME / AEM)",
+      "target": "貴金屬與工業銅 (GC / SI / HG / GLD / SLV)",
       "dir": "pos",
       "badge": "+ 正面受惠",
-      "fp": "BTC 抗量子恐慌驅動避險資金流向零私鑰風險實物（黃金 +1.69% 至 $3,797、白銀 +1.70% 至 $46.34）；COT 商業大戶 GC 95% / SI 100% / HG 100% 滿倉看多＋波蘭央行喊增至 1,000 噸。",
-      "l2": "50bps 加息尾部風險隨 -6K 非農清零，實物貴金屬兼享央行儲備擴張與幣圈去槓桿雙重順風，無負債金銀礦商利潤彈性最大。"
+      "fp": "WGC 證實 10 月全球央行淨購金 40 噸（中國 +26t、波蘭 +17t）；COT (12/01) 商業對沖盤在 GC (100.0%, +6,576 WoW)、SI (93.1%)、HG (98.3%) 全線極端做多且與升勢對齊。",
+      "l2": "滯脹高息與密碼學尾部風險推升主權及商業實物硬資產配置；無私鑰與零對手風險特性令貴金屬遇回撤獲優先收集。"
     },
     {
       "level": "市場板塊",
-      "target": "企業網絡安全與工作流軟件 (HACK / IGV)",
+      "target": "電力基建、發電渦輪與美國 LNG (GEV / LNG / XLE)",
       "dir": "pos",
       "badge": "+ 正面受惠",
-      "fp": "NSA 與英倫銀行催促即時升級 PQC（棄等 2035），配合 -6K 非農拉低 10Y 債息至 5.014%，減輕長久期優質軟件估值折現壓力。",
-      "l2": "機構 IT 資金從重資本硬件撤離，強制流向具企業付費定價權與 PQC 剛需之安全軟件龍頭。"
+      "fp": "GE Vernova 燃氣輪機訂單已排滿至 2032 年且加價 50%；卡塔爾 Ras Laffan 兩座受損 LNG 產線延至 2029 年復產兼定期延長不可抗力，推升美國 LNG 出口至 1,206 萬噸紀錄。",
+      "l2": "AI 耗電剛性瓶頸（a16z 料 2028 年增至 115GW）加上中東跨年度斷氣替代效應，配合 LNG 12/21 入標普 500 及《BAAJA》FERC 改革，構成最強實物超級週期。"
     },
     {
       "level": "市場板塊",
-      "target": "防禦醫療、英國大藍籌與港股高息 (XLV / FTSE 100 / 2800.HK)",
+      "target": "美國國防軍工與天基反導 (Golden Dome 鏈 / ITA)",
+      "dir": "pos",
+      "badge": "+ 正面受惠",
+      "fp": "五角大樓披露美軍彈藥缺口高達 $450 億美元；防長 Hegseth 確認「金穹」天基反導完成實彈演練，美軍 3 個月內發射逾 200 顆衛星應對太空威脅。",
+      "l2": "國防授權法（NDAA）綁定 12/11 聯邦撥款法案在即，即便科技與消費承壓，跨黨派國防及太空開支具高度預算剛性。"
+    },
+    {
+      "level": "市場板塊",
+      "target": "美股細盤輪動與港股北水承接 (IWM / 2800.HK / 1810.HK)",
       "dir": "pos",
       "badge": "+ 輪動吸納",
-      "fp": "標普 48% 科技集中度觸發「升多跌少」去集中化輪動；FTSE 100 盤中歷史性突破 11,000 點、XLV 醫藥領漲；北水兩日豪掃逾 HK$71 億盈富基金。",
-      "l2": "大戶並無撤離股市，而係由擁擠高估值 AI 硬件輪動至低估值、有真實派息或國產模型突破 (MiniMax +17%) 撐腰嘅價值與亞歐板塊。"
+      "fp": "TrendSpider 顯示 IWM ($275.80, +0.73% W/W) 連四日維持綠色動能濾鏡（RTY COT WoW +23,212，YM 92.0% 極端多）；港股恒指 22,272 獲北水單日掃 67 億（小米 13 億）。",
+      "l2": "大戶並無撤離股市，而係由受國安審查之單一重磅科技股撤出，轉入美股細盤工業與亞洲高息超跌標的。"
     },
     {
       "level": "市場板塊",
-      "target": "AI 硬件半導體 (SOXX / SMH)",
+      "target": "美股指數短線波動與歐系弱幣 (SPX Short Gamma / 6B / 6S)",
       "dir": "neg",
       "badge": "- 負面受壓",
-      "fp": "SOXX 單日急瀉逾 6%，受 NVDA 20 年首延 10-Q、內控重大缺陷、台灣出貨覆查及 NDAA 18 個月禁華草案疊加 OpenAI $50B 營收失速衝擊。",
-      "l2": "市場把「合規與地緣政治折讓」納入估值乘數；須待 12/8 SNPS、12/9 NVDA 10-Q 補交及 AVGO 業績驗證訂單，否則波動率仍高。"
+      "fp": "SPX (7,297.07) 跌穿 7,320 及 7,438 Gamma Flip 令造市商週一陷入 Short Gamma，撞上今晚 23/5 首週薄夜盤；COT 商業大戶極端做空 6B (18.0%) 與 6S (0.0%)。",
+      "l2": "未企穩 7,400–7,438 前負 Gamma 易在 12/7 日本 GDP 與 Wachtell 死線放大亞盤跳空；能源依賴進口之英鎊與低息瑞郎持續遭商業機構沽空。"
     },
     {
       "level": "市場板塊",
-      "target": "加密貨幣與高槓桿囤幣板塊 (BTC / ETH / SOL)",
+      "target": "數碼資產與無對沖槓桿幣股 (BTC / DJT / MSTR)",
       "dir": "neg",
-      "badge": "- 劇烈去槓桿",
-      "fp": "BoE/NSA PQC 警報＋渣打腰斬 2026–2030 目標（指約 200 萬枚公鑰暴露），引爆 Glassnode $40 億創紀錄已實現虧損，BTC 穿 $43K。",
-      "l2": "企業囤幣潮現裂縫（Metaplanet 擬可沽 15%、MSTR 浮虧 ~$259 億），短線切忌在未見現貨止跌縮量前於 $40K–$42K 盲目加槓桿撈底。"
+      "badge": "- 去槓桿過渡",
+      "fp": "BTC 週六曾插穿 $41,541（24h 爆倉 $36.2–$44.8B、兩日 ETF 淨流出 $12.5B）；雖白宮/OpenAI 淡化 PQC 即時威脅令 BTC 彈回 $44.6K，DJT 補倉 $2,500 萬後淨 LTV 仍高達 87%。",
+      "l2": "CME BTC 商業 COT 僅 32.5% (-2,755) 未現機構抄底極端多單，且 3,400 枚 P2PK 轉 SegWit 餘震未消，反彈受制 $47K 阻力、謹防再試 $40K。"
     },
     {
       "level": "細分行業",
-      "target": "美國先進邏輯晶圓與數據中心液冷散熱 (TSM / MOD)",
+      "target": "高頻寬記憶體與企業儲存 (MU / 000660.KS / SNDK)",
       "dir": "pos",
-      "badge": "+ 正面受惠",
-      "fp": "台積電再追加 $1,000 億投資亞利桑那（總承諾 $3,650 億）印證先進製程供不應求；三星傳斥 $150 億收購散熱龍頭 Modine (MOD)。",
-      "l2": "資金從純算力故事轉向真實物理瓶頸——美國本土先進製程晶圓廠與高熱密度液冷基礎設施定價權最高。"
+      "badge": "+ 物理缺貨",
+      "fp": "高盛確認 DRAM 結構性短缺延續至 CY27；三星內部紀要證實 2027 年 NAND 淨產能零擴張且數據中心交貨滿足率低於 70%，雲商急繳 LTA 預付款。",
+      "l2": "記憶體價格與訂單能見度與 GPU 政治噪音完全脫鉤，12/9 MU CHIPS 回購條款解禁將放大股東回報彈性。"
     },
     {
       "level": "細分行業",
-      "target": "跨州輸電網改革 (BAAJA) & 12/21 指數被動換血主題",
+      "target": "定製 ASIC、EDA 軟件與高速光互連 (AVGO / SNPS / CIEN)",
       "dir": "pos",
-      "badge": "+ 正面受惠",
-      "fp": "大叔美股筆記拆解《BAAJA》擴大 FERC 輸電審批權；12/21 ANT 納入納指 100 (>$12B 買盤) 與 LNG/ROIV 納入標普 500。",
-      "l2": "電網股選股須嚴守本土營收與真實認證訂單門檻（勿追純概念）；指數被動換血資金為 12 月中下旬確定性最強之交易錨。"
+      "badge": "+ 替代受惠",
+      "fp": "馬斯克確認大型高質 GPU 集群租金飆升而細集群下跌；東南亞 3P 推論買家迫降單價，促使超大規模雲商加速自研定製 ASIC 與先進封裝研發。",
+      "l2": "12/8 SNPS、12/9 AVGO ($115B FY27 AI 指引) 及 12/10 CIEN 將決定算力資金係「集體撤退」定「換馬非單一 GPU 路線」。"
     },
     {
       "level": "細分行業",
-      "target": "高槓桿 Neocloud 算力租賃 & 外資在華 NAND 擴產 & 中資車出口",
+      "target": "受國安立法圍堵之單一 GPU 與小型租賃集群",
       "dir": "neg",
       "badge": "- 負面受壓",
-      "fp": "Nscale IPO 押後至 2027/03 威脅 $446 億合約；美阻大連廠許可迫使 Solidigm 撤 $450 億紐約廠；美眾院 12/7 表決禁中國車至 2042 年。",
-      "l2": "依賴舉債擴張 GPU 機房之商業模式融資成本急飆；美中科技與汽車供應鏈脫鉤升級為雙邊資本凍結。"
+      "fp": "Tim Teter 證詞引發跨黨派擬將《AI OVERWATCH》及《晶片安全法案》塞入 12/11 NDAA 收回商務部放行權；馬斯克指小型 GPU 集群租金正在下跌。",
+      "l2": "出口審批權收歸國會兼強制硬件追蹤將永久壓縮 GPU 估值倍數，而缺乏超大規模算力密度之細型租賃商率先被價格戰淘汰。"
     },
     {
       "level": "個別公司",
-      "target": "Anthropic (ANT)、Cheniere Energy (LNG)、Roivant (ROIV)",
+      "target": "Alphabet (GOOGL) & Anthropic (ANT)",
       "dir": "pos",
       "badge": "+ 正面受惠",
-      "fp": "ANT 逆市升 4.10% 市值破 $1.7T 反超 TSLA（第一生命採用 Claude Mythos）；ANT 12/21 入納指 100，LNG 與 ROIV 同日入標普 500。",
-      "l2": "企業變現勝出＋被動指數強制買盤雙重護航，短線僅須提防 12/15 ANT 3.03 億股解禁窗口造成之波動吸納良機。"
+      "fp": "Alphabet ($3.463T) 正式反超 NVDA 重奪美股市值第二，受惠自研 TPU 與穩健搜尋現金流；Anthropic 聯白宮安全拆彈兼迎 12/11 Russell 重組與 12/21 入納指 100。",
+      "l2": "AI 資金正獎勵擁有自研芯片護城河及真實商業化現金流之平台贏家（僅須留意 12/15 ANT 3.03 億股解禁短線波動）。"
     },
     {
       "level": "個別公司",
-      "target": "SentinelOne (S)、Fortinet (FTNT)、DocuSign (DOCU)",
+      "target": "Broadcom (AVGO)、Micron (MU)、GE Vernova (GEV)、Cheniere (LNG)",
       "dir": "pos",
       "badge": "+ 正面受惠",
-      "fp": "S 上調全年盈測飆逾 19%、DOCU 漲逾 15%、FTNT 升逾 8%（獲豐業升目標至 $240），PQC 與企業 AI 安全合約預算加速落地。",
-      "l2": "相較失去業績能見度之偽 AI 軟件股，存量網安與工作流龍頭正承接由硬件撤出之機構長線倉位。"
+      "fp": "AVGO 12/9 財報迎 $115B FY27 AI 驗證；MU 12/9 CHIPS 回購解禁享 DRAM CY27 缺貨順風；GEV 輪機排滿至 2032 (+50%)；LNG 享卡塔爾斷產轉單並於 12/21 入標普 500。",
+      "l2": "四家龍頭分別卡死「定製 ASIC、記憶體、發電設備、北美氣源」四大實體瓶頸，屬於從軟體炒作轉向硬基建驗證之首選。"
     },
     {
       "level": "個別公司",
-      "target": "TSMC (TSM) & Modine (MOD)",
+      "target": "小米集團 (1810.HK) & 國產算力替代鏈",
       "dir": "pos",
-      "badge": "+ 正面受惠",
-      "fp": "魏哲家加碼亞利桑那 $1,000 億直指產能遠未能滿足需求；三星傳接近以 $150 億收購 MOD 刺激盤後急飆。",
-      "l2": "晶圓代工產能壟斷與數據中心熱管理併購驗證 AI 基建紅利向實體工程與製造端集中。"
+      "badge": "+ 北水掃貨",
+      "fp": "港股通北水單日淨買逾 HK$67 億，小米失守 HK$24 獲北水大舉掃入 HK$13 億居首；字節跳動 Seed 公開肯定國產算力卡為大模型訓練提供關鍵支撐。",
+      "l2": "美國國會收緊對華高階芯片立法反而強化中國本土算力替代確定性與南下長線資金承接意願。"
     },
     {
       "level": "個別公司",
-      "target": "Micron (MU) vs. SK 海力士 (000660.KS) & Broadcom (AVGO)",
+      "target": "Nvidia (NVDA)",
+      "dir": "neg",
+      "badge": "- 紅線測試",
+      "fp": "跌至 $138.81 (AH $133.63，市值 $3.351T 失第二)，黃仁勳 138 次「不記得」證詞惹參院擬傳召全體董事會，表外承諾暴增至 $3,900 億惹 S&P AA 降級負面觀察。",
+      "l2": "面對 12/7 Wachtell 報告、12/9 10-Q 硬死線（Uncle Stock 清倉紅線）、12/10 保全與 12/17 盧特尼克作證，未過關前下方先防週線 200 DMA ~$124。"
+    },
+    {
+      "level": "個別公司",
+      "target": "Oracle (ORCL) & 特朗普媒體 (DJT)",
+      "dir": "neg",
+      "badge": "- 負面受壓",
+      "fp": "ORCL 跌穿百元至 $97.19–$97.52（三年新低、年挫 56.4%），受 OpenAI $50B 停滯及建置延誤訴訟困擾；DJT 向 Blockchain.com 補倉 $2,500 萬後淨 LTV 仍高達 87%。",
+      "l2": "兩者分別代表「表外重資產債務擴張」與「無對沖加密質押融資」之脆弱資產負債表；ORCL 須待 12/14 財報驗 $664B RPO，DJT 緊盯 12/14 核聚變股東表決。"
+    },
+    {
+      "level": "個別公司",
+      "target": "日本央行/日圓 (USD/JPY 161.17) & 澳元 (6A 93.2% 背離)",
       "dir": "mix",
-      "badge": "+MU長線 / -海力士",
-      "fp": "Solidigm 撤 $450 億紐約 NAND 廠拖累 KOSPI 挫 5%（SK 海力士跌 5–8%）；MU 週五跟隨 SOXX/AVGO (-7%+) 回吐逾 3%。",
-      "l2": "第二層視角下 Solidigm 退場替 MU 紐約 Clay 新廠掃清美國本土電力與市佔勁敵，配合 12/9 MU 回購解禁及 AVGO 財報可望率先修復。"
-    },
-    {
-      "level": "個別公司",
-      "target": "Nvidia (NVDA)、ARM、AMD、CoreWeave (CRWV)、Oracle (ORCL)",
-      "dir": "neg",
-      "badge": "- 負面受壓",
-      "fp": "NVDA (-7.81%, $138.81) 遲交 10-Q 與內控重大缺陷引爆 ARM (-10%+)、AMD (-7%+)、CRWV (-12%+) 及 ORCL (-9.44% 至 $97.52) 連鎖下殺。",
-      "l2": "12/9 10-Q 補交與 12/10 HPSCI 閉門聽證及 12/14 ORCL 驗收 $6,640 億 RPO 前，合規與融資折價難以立即消除。"
-    },
-    {
-      "level": "個別公司",
-      "target": "Strategy (MSTR)、Metaplanet、Nike (NKE) & 中資車企",
-      "dir": "neg",
-      "badge": "- 負面受壓",
-      "fp": "MSTR (-9%+, 浮虧 ~$259B) 與 Metaplanet (可沽 15% BTC) 受 PQC 去槓桿重創；Moody's 降 NKE 至 A3 負展望；中資車迎 12/7 眾院 2042 禁令表決。",
-      "l2": "高息 5%+ 與合規/立法收緊環境對高槓桿持幣企、轉型緩慢消費品牌及地緣受壓出海車企實行嚴格折價。"
+      "badge": "± 政策臨界",
+      "fp": "美日財長通話後 USD/JPY 週五觸 161.17 干預敏銳線迎 12/7 日本 Q3 GDP 終值；COT 6A 商業淨多達 93.2% 但週線趨勢向下呈 MISALIGNED 背離，靜待 12/8 RBA (4.85%)。",
+      "l2": "若日本 GDP 終值未阻 12/17–18 日銀加息（86% 料升至 1.50%），慎防東京在 161.50 上方出手干預；澳元須待 RBA 語氣及中國貿易帳確認方向方宜跟進。"
     }
   ]
 }

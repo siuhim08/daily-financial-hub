@@ -1,26 +1,26 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-27",
-  "updated_at_hkt": "2026-12-27 10:03 HKT",
+  "date": "2026-12-28",
+  "updated_at_hkt": "2026-12-28 10:03 HKT",
   "notion_url": "https://app.notion.com/p/42ccc99481ff814c8bddc42fa8fd7dcb?pvs=204",
   "sources": {
     "step1": {
-      "id": "1Hlew65a6Rvrv_87WMUp4H7mZnTaH83DtAEOI7NJ_kyE",
-      "name": "2026-12-27 Daily global news",
-      "url": "https://docs.google.com/document/d/1Hlew65a6Rvrv_87WMUp4H7mZnTaH83DtAEOI7NJ_kyE/edit",
-      "label": "2026-12-27 Daily Global News（09:05 HKT 版 · 週日復市前瞻特刊）"
+      "id": "1oYw0ylXMC8naPgkd_3dWu9xTLMHPhekQeK6nxte7yA0",
+      "name": "2026-12-28 Daily global news",
+      "url": "https://docs.google.com/document/d/1oYw0ylXMC8naPgkd_3dWu9xTLMHPhekQeK6nxte7yA0/edit",
+      "label": "2026-12-28 Daily Global News（09:05 HKT 版 · 聖誕後美歐港全面復市特刊）"
     },
     "step2": {
-      "id": "1jgsc0btd_djbLGjkxpkpG0r8MUw0k-M1Xq35MuxLrM8",
-      "name": "2026-12-27 Daily financial analysis",
-      "url": "https://docs.google.com/document/d/1jgsc0btd_djbLGjkxpkpG0r8MUw0k-M1Xq35MuxLrM8/edit",
-      "label": "2026-12-27 Daily Financial Analysis（09:15 HKT 版）"
+      "id": "11Yqcre2Rsj9Y_Bd99ZB0fpXZ3OqMp2M3U1TPifEzjUI",
+      "name": "2026-12-28 Daily financial analysis",
+      "url": "https://docs.google.com/document/d/11Yqcre2Rsj9Y_Bd99ZB0fpXZ3OqMp2M3U1TPifEzjUI/edit",
+      "label": "2026-12-28 Daily Financial Analysis（09:15 HKT 版）"
     },
     "step3": {
-      "id": "1jF2z8DqJ34rW8pRsDhzDBCrEdpeforOGP4cHv91OeIA",
-      "name": "2026-12-27 每日財經總結拆局 (News Follow-Up Analysis)",
-      "url": "https://docs.google.com/document/d/1jF2z8DqJ34rW8pRsDhzDBCrEdpeforOGP4cHv91OeIA/edit",
-      "label": "2026-12-27 每日財經總結拆局 (News Follow-Up Analysis)"
+      "id": "1PXWFePBcmY3z62_LVXGClZ7WoyGeeeAw8hoV5hqztck",
+      "name": "2026-12-28 每日財經總結拆局 (News Follow-Up Analysis)",
+      "url": "https://docs.google.com/document/d/1PXWFePBcmY3z62_LVXGClZ7WoyGeeeAw8hoV5hqztck/edit",
+      "label": "2026-12-28 每日財經總結拆局 (News Follow-Up Analysis)"
     },
     "cot": {
       "id": "1gkmvVWoxKSuFAi_T2iIZKcknWgVtOYgo",
@@ -35,267 +35,267 @@
   },
   "tape": [
     {
-      "label": "SK 海力士 HBM4E / CW 雷射瓶頸",
-      "value": "000660.KS ₩1,178,000 量產 8 層 32GB HBM4E (>16Gbps/pin·能效+20%) · 劍橋科技 15.2 億鎖 1 億當量 CW 雷射 (COHR $257.4 / LITE $632.3)",
-      "tone": "pos"
-    },
-    {
-      "label": "美股 12/28 驗 7,428 / Kobeissi 背離",
-      "value": "SPX 7,430.93 (200D 7,391) / QQQ $680.84 (<200D $688.6) · 2026 SPY 隔夜 +14.2% vs 日間 -6.1% · FactSet 2027 EPS 半靠 NVDA/MU",
-      "tone": "mix"
-    },
-    {
-      "label": "Coinbase $8,600 萬被盜 / 算力破 1 ZH/s",
-      "value": "COIN $101.72 (週末合約跌 ~5% · 損失超上季 $6,170 萬營業利潤＋Solana 延遲) · BTC $49,190 (算力 -14%+) · McGlone $32K",
+      "label": "S. 6088 元旦自動成法 / 早盤期指",
+      "value": "特朗普拒簽但不否決 S. 6088 (1/1 禁 Blackwell 輸華) · NQ1! 28,126.25 (-0.52%) / ES1! 7,473.25 (-0.28%)",
       "tone": "neg"
     },
     {
-      "label": "厄瓜多爾煉廠停擺 / 荷姆茲觸雷",
-      "value": "Petroecuador 洪災宣不可抗力停 11 萬桶/日 Esmeraldas 煉廠 (VLO $365.5) · IRGC 稱多船觸雷 (12/26 無新 UKMTO) · UKOIL $88.01",
-      "tone": "mix"
-    },
-    {
-      "label": "中國工信 2027 政策 / A 股盯工利",
-      "value": "MIIT 定調 AI+製造、6G 及光伏鋰電控產 · 北京「十五五」金融規劃 · 人行盯債市 · CSI300 3,902.84 (RSI 32.4) 盯 09:30 工利",
-      "tone": "mix"
-    },
-    {
-      "label": "新 12/21 COT：銅金多頭 / 銀退極端",
-      "value": "HG1! $5.5135 (100% Align) / GC1! $3,646.7 (96.1% 准多) · SI1! $42.75 急降至 44.4% 退極端 · ES 暴買 +100,679 手 (77.8% Watch)",
-      "tone": "pos"
-    },
-    {
-      "label": "英鎊 6B 9.1% 准空 / 日圓 161.91",
-      "value": "GBP 1.2798 (COT 6B 9.1% MISALIGNED 准空 · 6A +17,696 手 Watch) · USD/JPY 161.911 (RSI 64.4 干預高危) · CNH 6.6816",
+      "label": "韓股記憶體「利好反跌」 / Megaspeed",
+      "value": "SK 海力士 000660.KS ₩1,157,000 (-1.78%) / 三星 -1.47% · 今夜新加坡起訴 Megaspeed 驗 NVDA ($141.83)",
       "tone": "neg"
     },
     {
-      "label": "YM / RTY 雙觸 100% 極端 & 全球房價",
-      "value": "DJIA 50,539.15 (<200D 50,877 · YM/RTY 同觸 100% 忌追) · NI225 60,244.82 (-0.61% 失 50D) · FT 全球房價 2008 來最長跌浪",
-      "tone": "neg"
+      "label": "大叔評分 -1 / SKEW 152.37 警戒",
+      "value": "SPX 7,430.93 (阻力 7,430–7,465 / 支撐 7,365) · SKEW 飆 152.37 瘋買保險 · HY 利差 3.55% (<4%)",
+      "tone": "mix"
     },
     {
-      "label": "正 FCF 平台 × ASIC × 核電基荷",
-      "value": "MSFT $466.63 (唯一正 FCF 雲巨頭) · AVGO $398.38 (蓄勢破 $400) · NLR $85.40 · NVDA $141.83 迎 12/28 Megaspeed 開庭",
+      "label": "WSJ 美企加價習慣 / Warsh 紀要",
+      "value": "US10Y 4.995% (-2.9 bps 守 5.10% 下) / DXY 106.13 (+8% YTD) · CME 1 月加息 85% · 12/28–29 標 $1,830 億美債",
+      "tone": "mix"
+    },
+    {
+      "label": "12/21 COT 期銅破 20D / 黃金承壓",
+      "value": "HG1! $5.5275 (+0.25% 越上 20D $5.513, COT 100% Align) · GC1! $3,634.70 (-0.33%, 96.1%) · SI1! 44.4% 退極端",
       "tone": "pos"
     },
     {
-      "label": "US10Y 5.028% / 下週美債與 FOMC",
-      "value": "US2Y 4.855% / US10Y 5.028% / TLT $79.67 · 12/28 2Y/5Y、12/29 7Y 拍賣 & 12/31 03:00 FOMC 會議紀要嚴守 5.10% 紅線",
-      "tone": "info"
+      "label": "UKMTO 油輪中彈惟期油反跌 1%",
+      "value": "Khasab 油輪遇襲 (12 月第 16 宗) ＋ 胡塞襲利雅得 · BRN1! $87.26 (-1.09%) / CL1! $80.00 (-1.15%) 守 Watch",
+      "tone": "mix"
+    },
+    {
+      "label": "中國工利 +4.9% / 吳清推匯金托市",
+      "value": "11 月工利驟降 (電子 >+100% vs 車 -28.5%) · A 股 575.9 億解禁 / CSI300 3,902.84 (RSI 32.4) · 港 GDP 調升至 4.8%",
+      "tone": "mix"
+    },
+    {
+      "label": "日本工產 +0.2% 遜預期 / BOJ 放鷹",
+      "value": "NI225 60,152.93 (-0.15%) · BOJ 12 月摘要警弱日圓推通膨 · USD/JPY 161.959 (RSI 64.8) · GBP 1.2790 (6B 9.1% 准空)",
+      "tone": "neg"
+    },
+    {
+      "label": "BTC 難度首現全年負增長 / COIN 首盤",
+      "value": "BTC $49,221 (難度 -5.94% / 全年 -14.6% 首跌 · 熊市 425 日 · 礦企月拋 17,021 BTC) · 今夜首驗 COIN ($101.72) $86M 失血",
+      "tone": "neg"
+    },
+    {
+      "label": "正 FCF 平台 × ASIC × 物理瓶頸",
+      "value": "MSFT $466.63 (唯一正 FCF 雲巨頭) · AVGO $398.38 (衝 $400) · NLR $85.40 · CW 雷射 COHR $257.4 / LITE $632.3",
+      "tone": "pos"
     },
     {
       "label": "1/1 稀土禁令 & 1/3 第 120 屆新國會",
-      "value": "MP $41.56 (守 $37.5 迎 1/1 禁令) · 12/31 中國 PMI (49.5) & IRS 豁免到期 · 1/3 民主黨掌參眾兩院開啟府會分治",
+      "value": "MP $41.56 (守 $37.5 迎 1/1 五角大樓磁鐵禁令) · 12/31 中國 PMI (49.5) & IRS 豁免到期 · 1/3 民主黨接掌參眾兩院",
       "tone": "info"
     }
   ],
   "step1": {
-    "subtitle": "2026-12-27 Daily Global News（09:05 HKT 最新版 · 週日復市前瞻特刊）",
+    "subtitle": "2026-12-28 Daily Global News（09:05 HKT 最新版 · 聖誕後美歐港全面復市特刊）",
     "zh": {
-      "wrap": "雖然 12 月 26 日（週六）環球傳統股債與商品交易所休市，但過去 24 小時在 AI 硬體供應鏈、加密交易所財務衝擊、雙線能源中斷與中國 2027 產業政策四大戰線均出現高含金量實質進展，將直接主導明日（12 月 28 日週一）美歐港全面復市（英國 LSE 補假續休、加澳 12/29 復市）之開盤重定價：（一）AI 算力瓶頸全面轉向記憶體代際升級與光互連：南韓 SK 海力士於今晨（12/27）搶先宣布量產 8 層 32GB HBM4E（逾 16 Gbps/pin、能效升逾 20%），正面回應三星與美光（MU）競爭；同時 MarketWatch 引述 FactSet 數據警示 2027 年標普 500 16.4% 盈利增長中近半數高度依賴 Nvidia 與 Micron（剔除兩者僅剩 9.5%），而 A 股劍橋科技（603083.SS）砸 15.2 億元入股蘇州鼎芯 20% 鎖定 2027 年 1 億標準當量 CW 雷射器，凸顯 AI 光互連供應緊繃將延續至 2028 年後；（二）Coinbase 漏洞財務衝擊曝光疊加比特幣算力危機：The Block 鏈上取證顯示聖誕日 43 個錢包利用 99% 自動化腳本盜走 $8,600 萬（8,140 萬 USDC＋500 萬 cbBTC），損失規模竟高於 Coinbase 上季 $6,170 萬營業利潤，且今晨再報 Solana 網絡發送／接收延遲，Hyperliquid 上 COIN 週末永續合約已先跌約 5%（成交暴增 12 倍至 $3,000 萬），為週一美股 COIN（收報 $101.72）敲響警鐘；比特幣回落至 $49,190（錯失 $50K 日線收盤僅 $93），全網算力跌穿 1 ZH/s（較峰值降逾 14%），彭博 Mike McGlone 再指 BTC 相對黃金已由 40 盎司腰斬至不足 13 盎司，估明年落後黃金、公允價 $32,000；（三）雙線能源衝擊考驗週一油市開盤：拉美突爆厄瓜多爾 Petroecuador 因聖嬰特大洪災宣布不可抗力並停擺日產 11 萬桶的 Esmeraldas 煉油廠（無復工時間表），同時中東伊朗 IRGC 宣稱過去 48 小時有 4 至 5 艘違規油輪在荷姆茲海峽西部觸雷起火（海峽通行量較戰前縮減逾九成，惟 12/26 暫無新 UKMTO 警報），令週一布油（現貨 $88.01）與煉油／油運板塊迎來壓力測試；（四）中國 2027 產業與金融藍圖落地：全國工信工作會議（12/25–26）明確明年重點推進「人工智能＋製造」、零碳算力、6G 建設及整治光伏／鋰電無序競爭；北京「十五五」金融規劃押注 AI、區塊鏈、量子與全棧信創；人行 Q4 例會緊盯債市非理性交易，市場緊接迎戰 12/27 09:30 中國 11 月工業企業利潤（前 10 月累計 +16.0%）及週一新加坡起訴前輝達夥伴 Megaspeed；（五）華爾街結構異常與全球房產／審計警報：Kobeissi Letter 揭露 2026 年 SPY 隔夜回報 +14.2% vs 日間虧損 -6.1% 凸顯日間逢高派發壓力；FT 警示全球實質房價創 2008 年以來最長連跌（中國較 2021 峰值低約 26%）；KPMG 全球則緊急注資救助受審計醜聞重創的澳洲業務。",
+      "wrap": "歐美與香港股市今日（12 月 28 日週一）迎來聖誕長假後首個完整交易日（英國 LSE 補假續休、加拿大 TSX 與澳洲 ASX 明日復市），正式拉開 2026 年最後四日收官戰序幕。隔夜至亞太早盤呈現「政策陰霾壓制科技股、油金同步回吐、債息略退守 5% 關口」之審慎格局：（一）白宮晶片法案驚天轉折：特朗普週日在 Truth Social 公開反對國會全票通過的《2026 年出口管制現代化法案》（S. 6088）並拒絕簽字，卻選擇不予否決令其於 1 月 1 日自動生效（Axios 披露白宮更發短訊警告該法案恐令中國攻台「無可避免」）；受此拖累，美股期指全線低開（ES1! 7,473.25 -0.28%、NQ1! 28,126.25 -0.52%），南韓記憶體巨頭借 SK 海力士提前量產 8 層 HBM4E 利好反呈回吐（000660.KS -1.78%、三星 -1.47%）；（二）通膨黏性與 FOMC 紀要壓陣：WSJ 揭美企「加價成癮」配合 3.4% 核心 PCE，令市場押注 1 月加息機率達 85%，週三 FOMC 紀要將首度揭露新主席 Kevin Warsh 治下鷹派分歧，美 10 年債息今晨略回吐至 4.995%（-2.9 bps）、DXY 企於 106.13（年內 +8.0%），期金 GC1! 跌至 $3,634.70（-0.33%，年內累挫逾 16%）；（三）亞洲數據冷熱分化：中國 11 月工業利潤按年驟降至 +4.9%（1–11 月 +14.8%），惟證監會主席吳清聯同人行與金監總局強化中央匯金「類平准基金」托市；日本 11 月工產（+0.2% MoM）遜預期，但 BOJ 12 月意見摘要直指弱日圓（161.96）為通膨核心風險，日經 225 報 60,152.93（-0.15%）；香港調升全年 GDP 至 4.8% 惟聖誕新盤創 8 年最淡；（四）中東襲擊升級而油價反跌：UKMTO 證實荷姆茲 Khasab 外海再有油輪中彈、胡塞空襲利雅得致 2 死 24 傷，惟 BRN1! 跌 1.09% 至 $87.26、CL1! 跌 1.15% 至 $80.00；（五）比特幣錄史無前例全年難度負增長：BTC 報 $49,221，挖礦難度昨日大降 5.94%（全年 -14.6%）創 2009 年來首見，十大礦企本月拋售 17,021 BTC；今夜現金盤將直面 COIN（$101.72）$8,600 萬失血與新加坡起訴 Megaspeed（關聯 NVDA $141.83）首盤檢驗。",
       "list": [
         {
           "tag": "全球 1",
-          "title": "SK 海力士提前量產 8 層 32GB HBM4E 迎戰三星；FactSet 揭標普 2027 盈利半數靠輝達美光，CW 雷射器爆 2028 年前硬短缺",
-          "sum": "SK 海力士今晨宣布提前量產 8 層 32GB HBM4E（>16 Gbps/pin、能效 +20%+）；MarketWatch / FactSet 警示標普 2027 EPS +16.4% 若剔除 NVDA/MU 即跌至 9.5%，劍橋科技則砸 15.2 億鎖定 1 億當量 CW 雷射器。",
+          "title": "特朗普痛批並拒簽對華 AI 晶片管制大法（S. 6088）惟不予否決任其元旦自動生效；亞太晶片股與納指期貨走低",
+          "sum": "特朗普週日於 Truth Social 炮轟獲國會全票通過之 S. 6088 並拒絕簽字，但決定不予否決令其於 2027/1/1 自動成法；NQ1! 跌 0.52%，SK 海力士 (-1.78%) 與三星 (-1.47%) 走低，中證監吳清推中央匯金托市。",
           "bullets": [
-            "HBM4E 搶先量產抗衡三星：SK 海力士（000660.KS ₩1,178,000）採用 1c DRAM 與 12nm 基礎裸晶量產 8 層 32GB HBM4E（>16 Gbps/pin、能效較 HBM4 升 >20%），優先向全球大客交付量產級樣品，正面回應 TrendForce 預警三星 2027 奪冠風險。",
-            "標普 2027 盈利過度集中警號：FactSet 估 2027 標普整體 EPS +16.4%，但剔除 Nvidia（2027 淨利近 $4,000 億）與 Micron（>$2,000 億）即驟降至 9.5%；市場更預期 MU 盈利於 2028 急煞至 +7%、2029 轉跌 -6%（TD Cowen 指資金已轉盯 2028）。",
-            "光互連 CW 雷射硬缺口延至 2028+：A 股劍橋科技（603083.SS）重構 15.2 億元入股蘇州鼎芯 20% 以鎖定 2027 年 1 億標準當量 CW DFB 雷射器供應，直接牽動西方光晶片龍頭 COHR ($257.40) 與 LITE ($632.33)。"
+            "憲法路徑封殺 Blackwell 輸華：特朗普雖抨擊 S. 6088 荒謬並拒簽，但因未予否決，法案將於 1/1 自動生效，正式鎖死 NVDA ($141.83) Blackwell 輸華、強制晶片定位追蹤並收緊走私與遠端算力刑罰。",
+            "台海警告與北京反制：Axios 爆白宮發短訊警共和黨議員指法案恐令中國攻台「無可避免」；中國商務部重申「必將堅決反制」，Floodlines Anna Wu 稱之為對華晶片圍堵升級與樂觀派聖誕襪裡的煤炭。",
+            "期指與韓股早盤壓抑 vs 國家隊托底：ES1! 跌 0.28% (7,473.25)、NQ1! 跌 0.52% (28,126.25)，SK 海力士 (-1.78%) 與三星 (-1.47%) 回吐；中國證監主席吳清聯同人行與金監總局強化中央匯金類平准基金功能。"
           ],
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104H:0-sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
-          "ul": "Reuters / MarketWatch / X Trends ↗"
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48300U:0-stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow/",
+          "ul": "Reuters / Seeking Alpha / 財聯社 ↗"
         },
         {
           "tag": "全球 2",
-          "title": "Coinbase 聖誕漏洞失血 $8,600 萬超上季營業利潤（週末合約跌 5%、Solana 轉賬延遲）；BTC 跌破 $50K 且算力失守 1 ZH/s",
-          "sum": "The Block 鏈上核實 Coinbase 聖誕漏洞遭 43 個錢包盜走 $8,600 萬（超上季 $6,170 萬營業利潤）兼今晨爆 Solana 延遲（Hyperliquid COIN 合約挫 ~5%）；BTC 滑回 $49,190、算力跌穿 1 ZH/s (-14%+)，McGlone 定公允價 $32,000。",
+          "title": "WSJ 揭美企「加價習慣」鎖死黏性通膨；華爾街聚焦 Warsh 治下 12 月 FOMC 紀要與聖誕行情「破三連失」大考",
+          "sum": "WSJ 指可口可樂、Netflix 等美企養成加價習慣支撐 3.4% 核心 PCE，CME 押 1 月加息機率達 85% 壓抑期金跌至 $3,634.70（年內 -16%）；市場緊盯週三 Warsh 治下 FOMC 紀要與 SPX 能否避開聖誕行情四連失。",
           "bullets": [
-            "Coinbase 漏洞損失大過單季營業利潤：The Block 橫跨四鏈證實黑客利用 99% 自動化腳本盜走 $8,140 萬 USDC＋$500 萬 cbBTC（約 $8,600 萬），超 Coinbase 上季 $6,170 萬營業利潤（9M26 仍淨虧 $3,490 萬）；Salus 聯同 Bybit 凍結 60.4 萬 USDC。",
-            "Solana 延遲與週末合約預警：Coinbase 今晨再通報 Solana 網絡收發延遲，Hyperliquid 上 COIN 週末永續合約已急挫約 5%（成交暴增 12 倍至 $3,000 萬），預示週一 COIN ($101.72) 開盤承壓；Chainalysis 估 2026 全球加密被盜逼近 $90 億。",
-            "BTC 失守 $50K 與算力跌穿 1 ZH/s：BTC 今晨報 $49,190（距 $50K 日線收盤僅差 $93），CryptoQuant Darkfost 揭全網算力自峰值挫逾 14% 失守 1 ZH/s；彭博 Mike McGlone 指 BTC 兌黃金跌穿 13 盎司，估明年落後黃金、公允值 $32,000。"
+            "企業定價權黏性與 1 月加息定價：KO ($94.07, +34.7% YTD)、NFLX ($65.59) 等持續加價而需求未崩，令 CME FedWatch 計價 1 月再加息機率達 85%，DXY 守 106.13 (+8.0% YTD)，期金 GC1! 跌 0.33% 至 $3,634.70。",
+            "Kevin Warsh 紀要成週三焦點：Reuters 指週三 (12/31 03:00 HKT) 12 月 FOMC 紀要將揭示新主席 Warsh 治下委員會分歧；Manulife Matthew Miskin 稱 Warsh 傾向容許更大政策辯論。",
+            "聖誕行情破魔咒 vs 2027 展望：SPX (7,430.93) 12/24–1/5 窗口力避 1950 年來首見「四連失」；BTIG Jonathan Krinsky 警短線風險回報偏弱，Ed Yardeni 估 1 月加一次即停且 AI 短期推通膨，維持 2027 SPX 8,500 目標。"
           ],
-          "url": "https://www.tradingview.com/news/the_block:41a75fb43094b:0-coinbase-loses-86-million-more-than-last-quarter-s-operating-income-to-christmas-day-hack-onchain-data/",
-          "ul": "The Block / Reuters / Bloomingbit ↗"
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y0PD:0-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/",
+          "ul": "Reuters / MarketWatch / WSJ / Stocktwits ↗"
         },
         {
           "tag": "全球 3",
-          "title": "能源供應爆雙重衝擊：厄瓜多爾洪災迫停最大煉油廠並宣不可抗力；伊朗 IRGC 稱荷姆茲多船觸雷，油市週一迎檢驗",
-          "sum": "厄瓜多爾 Petroecuador 因 El Niño 洪災宣布不可抗力並無限期關停 11 萬桶/日 Esmeraldas 煉油廠；伊朗 IRGC 聲稱過去 48 小時荷姆茲西部有 4–5 艘船觸雷起火（惟 12/26 無新 UKMTO 官方警報）。",
+          "title": "亞洲宏觀冰火兩重天：中國 11 月工利驟降至 +4.9%（AI 電子倍增 vs 汽車大跌）；日本工產遜預期但 BOJ 摘要猛警弱日圓通膨；香港調升 GDP 至 4.8%",
+          "sum": "中國 11 月工利按年降至 +4.9%（電腦電子 >+100% vs 汽車 -28.5%），A 股迎 575.9 億解禁；日本工產 +0.2% 遜預期惟 BOJ 摘要警告 161.96 弱日圓通膨風險；香港全年 GDP 上調至 4.8%，但聖誕新盤僅 11 宗創 8 年最淡。",
           "bullets": [
-            "厄瓜多爾最大煉廠無限期停擺：受聖嬰特大暴雨與山泥傾瀉重創（總統 Noboa 頒布 90 天緊急狀態），Petroecuador 宣布不可抗力關停日產 11 萬桶之 Esmeraldas 煉油廠，短期或推高拉美成品油進口並撐美洲煉油毛利 (VLO $365.52)。",
-            "荷姆茲水雷羅生門：IRGC 海軍聲稱 4–5 艘違規油輪在海峽西部觸雷起火，OSINT 追蹤顯示海峽通行量較戰前暴跌 >90% 且中國船 FEI JING 疑受影響；惟英國 UKMTO 12/26 全日無發新官方警報，西方情報界抱持懷疑。",
-            "週一期貨開盤定價試金石：歐美期貨節前定格於布油現貨 $88.01（低於 20D $89.77）/ WTI $80.63，週一復市將檢驗 XOM ($160.16) / VLO / FRO ($51.32) 風險溢價。"
+            "中國工利急煞與結構極度分裂：11 月工利按年 +4.9%（10 月 +20.1%），首 11 月累計 ¥7.45 兆 (+14.8%)；電腦通訊電子飆逾 100%、高技術製造 +51.3%，但汽車業暴跌 -28.5%；A 股今日消化 575.88 億元限售股解禁。",
+            "日本工產失準對撞 BOJ 鷹派摘要：今晨 11 月工產僅 +0.2% MoM（遠遜預期 +1.2%–+1.6%；12 月/1 月預測轉強）、零售 +2.2% YoY (-0.9% MoM)；BOJ 12 月意見摘要猛警弱日圓 (161.96) 推升輸入通膨、延遲加息風險高。",
+            "香港金融強、地產冷：陳茂波上調香港 2026 GDP 預測至 4.8%（首 11 月 IPO 集資 4,100 億港元排全球第二），惟高息下聖誕長周末一手新盤僅錄約 11 宗成交創 2018 年來最淡。"
           ],
-          "url": "https://x.com/business/status/2136840976563871923",
-          "ul": "Bloomberg / TASS / X News Driver ↗"
+          "url": "https://www.tradingview.com/news/macenews:c66c7b4ec094b:0-japan-nov-industrial-output-0-2-m-m-oct-revised-to-1-4-from-1-6-1st-rise-in-2-months-median-forecast-1-6-range-0-9-to-1-8/",
+          "ul": "NBS / Mace News / HKET ↗"
         },
         {
           "tag": "全球 4",
-          "title": "中國工信會議定調 2027「AI＋製造」與光伏鋰電控產；北京發「十五五」金融規劃、人行盯債市，靜待 11 月工利",
-          "sum": "中國工信工作會議定調 2027 重推「AI＋製造」、零碳算力、6G 及整治光伏／鋰電無序競爭；北京發布「十五五」金融規劃挺全棧信創與量子 AI；人行 Q4 例會警債市非理性交易，靜待 09:30 11 月工利。",
+          "title": "UKMTO 證實荷姆茲油輪遭投射物擊中（12 月第 16 宗）兼胡塞空襲利雅得；期油復市反跌逾 1%",
+          "sum": "UKMTO 與 JMIC 證實荷姆茲 Khasab 東北 18 海里再有油輪中彈（12 月累計 16 艘遇襲）且胡塞空襲利雅得致 2 死 24 傷，但週一復市期油逆勢下跌逾 1%（BRN1! $87.26、CL1! $80.00）。",
           "bullets": [
-            "工信會議三大硬核主線：全國工信會議（12/25–26）部署 2027 年「人工智能＋製造」、零碳算力與 6G 研發，並明確重手調控光伏與鋰電池產能、整治非理性無序競爭（反內捲）修復毛利。",
-            "北京「十五五」金融藍圖＋人行盯債市：北京印發金融業發展規劃，推 AI／區塊鏈／量子金融應用及全棧式信創；人行 Q4 例會明確警示「高度關注債市非理性交易」，防範長債收益率踩踏。",
-            "貿易反制陰霾與工利檢驗：中國商務部續斥 S. 6088 必將堅決反制；在 CSI 300 (3,902.84) RSI 跌至 32.4 超賣後，今晨 09:30 中國 11 月工業利潤（前 1–10 月 +16.0%）及 12/31 PMI (49.5) 驗證盈利底。"
+            "官方實錘荷姆茲第 16 襲：UKMTO 與 JMIC 週日通報油輪於阿曼 Khasab 東北 18 海里遭投射物擊中（船員安全、無漏油並續航），JMIC 維持「嚴重」級別且自 12/1 累計 16 艘遇襲、通行量暴跌 >90%。",
+            "利雅得遇襲與紅海交火：Dow Jones / WSJ 指胡塞週末空襲利雅得致至少 2 死 24 傷，沙特軍方亦襲擊 4 艘圖停靠胡塞港口之油輪。",
+            "壞消息不漲反跌：BRN1! 反跌 1.09% 至 $87.26、CL1! 跌 1.15% 至 $80.00，反映薄市獲利回吐、替代航線暢通及美財長 Scott Bessent 力推美國 LNG「能源主導」緩衝供應。"
           ],
-          "url": "https://www.cls.cn/",
-          "ul": "財聯社 / Seeking Alpha / 國家統計局 ↗"
+          "url": "https://x.com/Reuters/status/2137310090759713122",
+          "ul": "Reuters / Dow Jones / Benzinga ↗"
         },
         {
           "tag": "全球 5",
-          "title": "Kobeissi 揭美股全年「隔夜大漲 14.2% vs 日間倒跌 6.1%」；FT 警全球房價創 2008 來最長跌浪；KPMG 緊急救澳洲分部",
-          "sum": "Kobeissi Letter 揭 2026 SPY 隔夜 +14.2% vs 日間 -6.1% 凸顯機構逢高派發；FT 指全球實質房價陷入 2008 來最長跌浪（中國 -26%）；KPMG 全球緊急注資救澳洲分部，SpaceX 頻譜併購持續發酵。",
+          "title": "比特幣迎創世以來首次「全年難度負增長」兼 425 日最長熊市；Coinbase（$8,600 萬失血）與 Megaspeed 今日直面開盤大考",
+          "sum": "BTC 挖礦難度昨日下調 5.94% 至 126.67T（年內 -14.6%），錄 2009 年誕生來首次全年負增長且熊市達 425–447 日創紀錄；今夜美股首盤檢驗 COIN ($101.72) 與新加坡起訴 Megaspeed（NVDA）。",
           "bullets": [
-            "SPY 隔夜與日間極端背離：Kobeissi Letter 顯示 2026 年收盤買 SPY 隔夜沽賺 +14.2%，但開盤買收盤沽反蝕 -6.1%（全程持有 +7.3%），10 月後日間拋壓急擴，呼應對沖基金將 AI 晶片敞口自峰值腰斬。",
-            "全球實質房價長周期調整：FT 指出全球經通膨調整房價陷 2008 年以來最長跌浪（中國較 2021 峰值低 ~26%），富裕投資者湧入 ~4.60% APY 貨幣基金避險（「Cash Maxxing」），週二迎美國 Case-Shiller 房價驗樓市。",
-            "KPMG 救助與太空頻譜外溢：KPMG 全球批緊急融資穩住深陷審計洩密醜聞之澳洲分部；SpaceX 約 $80 億收購 800 MHz 頻譜（FCC 26-313）持續帶動 ATEX ($105.66) / RKLB ($56.44) / ASTS ($27.83) 熱度。"
+            "創世 17 年首見難度倒退與礦工拋售：The Block 引述 Mempool 指 2026 難度年內 -14.6%（7 日算力降至 859 EH/s）；BTC ($49,221) 遠低於摩通估算 $86,000 成本，十大礦企 12/1–22 狂拋 17,021 BTC 並轉型 AI 數據中心。",
+            "425–447 日最長熊市與大咖交鋒：CryptoQuant Darkfost 指本輪熊市打破 2013–15 406 日紀錄；Eric Balchunas 稱 ETF (+$2.817 億週流入) 修復 BTC，Arthur Hayes 則指若 Oracle 或軟銀爆雷將宣告 AI 泡沫見頂。",
+            "美股復市雙重合規考驗：COIN ($101.72) 首日正面消化 $8,600 萬聖誕失血（超上季 $6,170 萬營業利潤，Bybit 凍結 60.4 萬 USDC）；新加坡國家法院今日正式起訴前輝達夥伴 Megaspeed，直接考驗 NVDA ($141.83)。"
           ],
-          "url": "https://www.tradingview.com/news/binance_news:9ca8c1425094b:0-kobeissi-letter-s-p-500-overnight-returns-reach-14-2-while-daytime-trading-loses-6-1/",
-          "ul": "Binance News / FT / Reuters ↗"
+          "url": "https://www.tradingview.com/news/the_block:d5eed9736094b:0-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever/",
+          "ul": "The Block / Bloomingbit / Stocktwits ↗"
         }
       ]
     },
     "en": {
-      "wrap": "While traditional Western and Asian exchanges remained closed on Saturday, Dec 26 (US/EU/HK reopen Monday, Dec 28; London LSE remains shut for Boxing Day substitution; TSX/ASX reopen Dec 29), the past 24 hours delivered five material catalysts poised to drive Monday's reopen pricing: (1) AI Bottlenecks Shift to HBM4E & CW Lasers: South Korea's SK Hynix announced on Sunday morning (Dec 27) the early mass production of 8-layer 32GB HBM4E (>16 Gbps/pin, >20% better power efficiency than HBM4) to fend off Samsung, even as MarketWatch / FactSet underscored that Nvidia and Micron account for nearly half of projected 2027 S&P 500 EPS growth (16.4% overall vs. 9.5% ex-NVDA/MU), while Cambridge Industries (603083.SS) restructured its RMB 1.52B stake in Suzhou Dingxin to lock 100M eq CW DFB lasers for 2027; (2) Coinbase Exploit Outstrips Quarterly Operating Income as BTC Hashrate Cracks: On-chain forensics by The Block quantified Coinbase's Christmas Day deposit-bug theft at ~$86M ($81.4M USDC + $5M cbBTC across 43 wallets using an automated 99%-drain script)—exceeding Q3 operating income of $61.7M—while Coinbase also flagged Solana send/receive delays early Sunday; Hyperliquid's COIN weekend perp fell ~5% on 12x volume ($30M), as BTC slipped to $49,190 (missing a $50K daily close by $93), network hashrate dropped >14% below 1 ZH/s, and Bloomberg Intelligence's Mike McGlone pegged BTC fair value at $32,000 (<9 oz gold); (3) Dual Energy Supply Shocks: Ecuador's Petroecuador declared force majeure and halted its largest Esmeraldas refinery (~110,000 bpd) due to catastrophic El Niño flooding under a 90-day state of emergency, alongside IRGC claims of multiple tankers striking mines in the western Strait of Hormuz (traffic down >90% vs. pre-war, though no fresh UKMTO alert on Dec 26); (4) China's 2027 Industrial & Financial Roadmap: China's MIIT National Work Conference (Dec 25–26) prioritized 'AI + Manufacturing,' zero-carbon compute, 6G, and solar/lithium capacity discipline; Beijing unveiled its 15th Five-Year Plan financial tech blueprint; PBOC's Q4 meeting cautioned against irrational bond trading ahead of Dec 27 China Nov Industrial Profits; (5) Market Microstructure & Global Macro Warnings: Kobeissi Letter revealed SPY overnight gains of +14.2% vs. daytime losses of -6.1% in 2026; FT flagged the longest global real house-price slump since 2008; and KPMG Global approved an emergency funding bailout for its scandal-hit Australian arm.",
+      "wrap": "Global equity markets in the U.S., Europe, and Hong Kong resumed full post-Christmas trading on Monday, Dec 28 (London LSE shut for substitution holiday; TSX/ASX reopen Dec 29), opening the final four sessions of 2026 on a cautious footing: (1) Trump's Chip-Bill Twist Hits Tech Futures & Korea Semis: President Trump blasted the bipartisan Export Controls Modernization Act of 2026 (S. 6088) on Truth Social and refused to sign it, yet declined to veto it—allowing the Blackwell China ban and chip-tracking mandate to take effect Jan 1 (White House text via Axios warned GOP lawmakers it could make a Taiwan attack 'inevitable'). U.S. futures dipped (ES1! 7,473.25 -0.28%, NQ1! 28,126.25 -0.52%) while Korean semis sold the news (SK Hynix -1.78% to ₩1,157,000, Samsung -1.47%); (2) Sticky Inflation & FOMC Minutes Loom Over Santa Rally: A WSJ report on entrenched corporate pricing power alongside 3.4% core PCE keeps CME FedWatch odds of a Jan hike at 85% ahead of Wednesday's Dec FOMC minutes under Chair Kevin Warsh, anchoring DXY at 106.13 (+8.0% YTD) and pressuring COMEX Gold (-0.33% to $3,634.70, >-16% YTD) even as US10Y eased to 4.995%; (3) Mixed APAC Macro & Hawkish BOJ Minutes: China's Nov industrial profits slowed sharply to +4.9% YoY (Jan–Nov +14.8%) while CSRC Chair Wu Qing pledged expanded Huijin stabilization support; Japan's Nov factory output missed at +0.2% MoM, yet the BOJ Dec Summary of Opinions sounded the alarm on weak-yen inflation (USD/JPY 161.96, NI225 60,153 -0.15%); Hong Kong raised 2026 GDP guidance to 4.8% despite an 8-year low in Christmas primary home sales; (4) Oil Slips Despite Mideast Strikes: Even after UKMTO confirmed a tanker projectile strike off Khasab, Oman (16th Hormuz hit since Dec 1) and Houthi strikes hit Riyadh, Brent fell 1.09% to $87.26 and WTI slid 1.15% to $80.00; (5) Historic Bitcoin Difficulty Drop & Cash-Market Tests: BTC ($49,221) saw mining difficulty drop 5.94% to 126.67T (-14.6% YTD)—its first-ever annual decline since 2009—amid a record 425–447 day bear market, as cash markets brace for COIN ($101.72) post-$86M hack and Singapore's criminal charges against Nvidia-linked Megaspeed.",
       "list": [
         {
           "tag": "Global 1",
-          "title": "SK Hynix Launches Early HBM4E Mass Production as Samsung Rivalry Heats Up; FactSet Shows S&P 500 2027 EPS Hinges on Nvidia & Micron Amid CW Laser Shortage",
-          "sum": "SK Hynix began early 8-layer 32GB HBM4E mass production (>16 Gbps/pin, >20% efficiency gain); MarketWatch/FactSet warned 2027 S&P 500 EPS growth drops from 16.4% to 9.5% ex-NVDA/MU, while Cambridge Tech locked 100M eq CW lasers for RMB 1.52B.",
+          "title": "Trump Blasts China AI Chip Bill (S. 6088) and Refuses to Sign—Yet Lets It Become Law Jan 1; Tech Futures & Asian Chipmakers Slip",
+          "sum": "Trump blasted S. 6088 on Truth Social and refused to sign it, yet declined to veto it so it becomes law Jan 1; NQ1! fell 0.52% and SK Hynix (-1.78%) / Samsung (-1.47%) retreated as CSRC's Wu Qing boosted Huijin support.",
           "bullets": [
-            "Early HBM4E ramp vs. Samsung: SK Hynix (000660.KS) initiated mass production of 8-layer 32GB HBM4E (>16 Gbps/pin, >20% more power-efficient than HBM4) to ship qualification samples early as TrendForce warns Samsung could lead HBM revenue in 2027.",
-            "2027 S&P 500 concentration risk: FactSet's John Butters noted projected 2027 SPX EPS growth of 16.4% falls to 9.5% excluding Nvidia (~$400B net income est) and Micron (>$200B), with MU modeled to slow to +7% in 2028 and -6% in 2029.",
-            "Optical interconnect bottleneck to 2028+: Cambridge Industries (603083.SS) tied RMB 1.52B in Suzhou Dingxin to a 100M-eq 2027 CW DFB laser supply guarantee, underscoring multi-year scarcity benefiting COHR ($257.40) and LITE ($632.33)."
+            "Constitutional path locks Blackwell ban: Without a veto, the unanimous Senate / 331-0 House bill automatically becomes federal law Jan 1, codifying Nvidia Blackwell curbs, mandatory location-tracking, and harsher smuggling penalties.",
+            "Taiwan warning & Beijing retaliation threat: Axios revealed a White House text warning GOP lawmakers the bill makes a Chinese attack on Taiwan 'inevitable,' while Beijing vowed 'resolute countermeasures'; Floodlines' Anna Wu called it a 'lump of coal' for AI bulls.",
+            "Tech futures slip vs. China stabilization: ES1! (-0.28%) and NQ1! (-0.52%) eased while SK Hynix (-1.78%) and Samsung (-1.47%) fell despite HBM4E news; CSRC Chair Wu Qing aligned PBOC, SASAC, and NFRA to bolster Central Huijin's market-stabilization role."
           ],
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48104H:0-sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/",
-          "ul": "Reuters / MarketWatch / X Trends ↗"
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48300U:0-stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow/",
+          "ul": "Reuters / Seeking Alpha / Cailian Press ↗"
         },
         {
           "tag": "Global 2",
-          "title": "Coinbase's $86M Christmas Exploit Exceeds Q3 Operating Income as COIN Perps Drop 5%; Bitcoin Slips to $49.2K With Hashrate Cracking Below 1 ZH/s",
-          "sum": "On-chain forensics by The Block confirmed $86M stolen across 43 wallets in Coinbase's Christmas exploit (above Q3 operating income of $61.7M) alongside Sunday Solana delays; BTC slipped to $49,190, hashrate fell <1 ZH/s (-14%+), and McGlone pegged fair value at $32K.",
+          "title": "WSJ Flags Corporate 'Price-Hike Habit' Fueling Sticky Inflation; Wall Street Eyes Warsh-Era FOMC Minutes & Santa Rally's Bid to End 3-Year Drought",
+          "sum": "Corporate pricing power (KO, NFLX) reinforces 3.4% core PCE and 85% Jan Fed hike odds, weighing on gold ($3,634.70, -16% YTD) as markets await Wednesday's Warsh-era FOMC minutes and SPX's bid to avoid a 4th straight Santa Rally miss.",
           "bullets": [
-            "Earnings-sized exploit: The Block verified $81.4M USDC and $5M cbBTC (~$86M) drained via an automated 99% withdrawal script across four chains—exceeding Q3 operating income ($61.7M; 9M26 net loss -$34.9M); Salus and Bybit froze 604,095 USDC.",
-            "Solana delays & perp selloff: Coinbase flagged Solana send/receive delays early Sunday as Hyperliquid's COIN weekend perp fell ~5% on 12x volume ($30M) ahead of Monday's equity reopen ($101.72); Chainalysis put 2026 global crypto thefts near $9B.",
-            "BTC misses $50K & miner capitulation: BTC traded at $49,190 (missing a $50K daily close by $93), CryptoQuant's Darkfost logged network hashrate falling >14% below 1 ZH/s, and Mike McGlone pegged BTC fair value at $32,000 (<9 oz gold)."
+            "Entrenched pricing power & rate odds: WSJ highlighted persistent price hikes by KO ($94.07, +34.7% YTD) and NFLX ($65.59), keeping Jan hike probability at 85% on CME FedWatch, lifting DXY to 106.13 (+8.0% YTD), and dragging COMEX gold down 0.33% to $3,634.70.",
+            "Warsh-era FOMC minutes Wednesday: Investors await Dec 8–9 minutes (12/31 03:00 HKT) for divisions under Chair Kevin Warsh; Manulife's Matthew Miskin noted Warsh encourages broader FOMC debate.",
+            "Santa Rally test & 2027 outlook: SPX (7,430.93) seeks to avert an unprecedented 4th straight Santa Rally miss; BTIG's Jonathan Krinsky sees weak near-term risk/reward, while Ed Yardeni expects a 'one and done' Jan hike and a 2027 SPX target of 8,500."
           ],
-          "url": "https://www.tradingview.com/news/the_block:41a75fb43094b:0-coinbase-loses-86-million-more-than-last-quarter-s-operating-income-to-christmas-day-hack-onchain-data/",
-          "ul": "The Block / Reuters / Bloomingbit ↗"
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y0PD:0-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/",
+          "ul": "Reuters / MarketWatch / WSJ / Stocktwits ↗"
         },
         {
           "tag": "Global 3",
-          "title": "Dual Energy Shocks: Ecuador Declares Force Majeure Halting 110K bpd Esmeraldas Refinery Amid El Niño Floods; IRGC Claims Multiple Hormuz Mine Strikes",
-          "sum": "Petroecuador declared force majeure and halted its 110,000 bpd Esmeraldas refinery due to El Niño floods; Iran's IRGC claimed 4–5 tankers struck mines in the western Strait of Hormuz (though UKMTO issued no fresh Dec 26 alert).",
+          "title": "APAC Macro Divergence: China Nov Industrial Profits Slow to +4.9% (Tech Boom vs. Auto Slump); Japan Output Misses as BOJ Flags Weak-Yen Inflation; HK Lifts 2026 GDP to 4.8%",
+          "sum": "China Nov profits slowed to +4.9% YoY (electronics >+100% vs. autos -28.5%) amid RMB 57.6B unlocks; Japan output missed (+0.2% MoM) yet BOJ minutes flagged weak-yen inflation (161.96); HK raised 2026 GDP to 4.8% despite an 8-year property lull.",
           "bullets": [
-            "Ecuador refinery halt: Torrential El Niño rains and landslides under a 90-day state of emergency forced Petroecuador to suspend its largest Esmeraldas refinery (~110K bpd) indefinitely, tightening regional refined-product supply (watch VLO $365.52).",
-            "Hormuz mine claims vs. UKMTO silence: IRGC claimed 4–5 tankers hit mines over Dec 25–26 with OSINT showing Hormuz transits down >90% (flagging bulk carrier FEI JING), yet UKMTO issued no new Dec 26 alert and Western officials remain skeptical.",
-            "Monday crude test: Brent spot stands at $88.01 (20DMA $89.77) and WTI at $80.63 heading into Sunday night/Monday futures reopen to test XOM ($160.16), VLO, and FRO ($51.32)."
+            "Bifurcated China profits & unlock supply: Nov profits dropped to +4.9% YoY (Oct +20.1%; Jan–Nov +14.8% to RMB 7.45T), with computer/electronics surging >100% and high-tech +51.3% while autos sank -28.5%; A-shares absorb RMB 57.59B in lock-up unlocks today.",
+            "Japan output miss vs. hawkish BOJ: Nov industrial output rose just +0.2% MoM (vs. +1.2%–+1.6% est; retail +2.2% YoY, -0.9% MoM), yet BOJ's Dec Summary of Opinions warned weak yen (161.96) is a top price driver and delaying hikes carries considerable risk (NI225 -0.15%).",
+            "HK finance vs. housing split: Financial Secretary Paul Chan lifted 2026 GDP guidance to 4.8% (11M IPO proceeds HK$410B, #2 globally), even as Christmas weekend primary home sales fell to an 8-year low of ~11 units."
           ],
-          "url": "https://x.com/business/status/2136840976563871923",
-          "ul": "Bloomberg / TASS / X News Driver ↗"
+          "url": "https://www.tradingview.com/news/macenews:c66c7b4ec094b:0-japan-nov-industrial-output-0-2-m-m-oct-revised-to-1-4-from-1-6-1st-rise-in-2-months-median-forecast-1-6-range-0-9-to-1-8/",
+          "ul": "NBS / Mace News / HKET ↗"
         },
         {
           "tag": "Global 4",
-          "title": "China MIIT Maps 2027 'AI + Manufacturing' & Solar/EV Battery Supply Curbs; Beijing Unveils 15th Five-Year Finance Plan as PBOC Warns Bond Speculators",
-          "sum": "China's MIIT conference prioritized 'AI + Manufacturing,' zero-carbon compute, 6G, and solar/lithium capacity discipline; Beijing launched its 15th Five-Year financial blueprint as PBOC warned on irrational bond trading ahead of Nov industrial profits.",
+          "title": "UKMTO Confirms Strait of Hormuz Tanker Strike (16th Since Dec 1) & Houthi Attack Hits Riyadh—Yet Crude Reopens Down >1%",
+          "sum": "UKMTO and JMIC confirmed a tanker projectile hit 18nm NE of Khasab (16th Hormuz strike in Dec) alongside a Houthi attack on Riyadh killing 2, yet Brent (-1.09% to $87.26) and WTI (-1.15% to $80.00) slid at Monday's open.",
           "bullets": [
-            "MIIT 2027 industrial policy: The Dec 25–26 National Work Conference targeted deep AI + Manufacturing integration, zero-carbon compute, 6G R&D, and stricter capacity curbs in solar PV and lithium batteries to arrest price wars.",
-            "Financial Xinchuang & bond warning: Beijing's 15th Five-Year Plan financial blueprint backed AI, blockchain, quantum pilots, and full-stack domestic IT; PBOC's Q4 meeting cautioned against 'irrational bond-market trading.'",
-            "Retaliation risk vs. earnings floor: China's Commerce Ministry repeated threats of 'resolute countermeasures' on S. 6088 as oversold A-shares (CSI 300 RSI 32.4) await Nov industrial profits (Jan–Oct +16.0% YoY) and Dec 31 PMI (49.5)."
+            "Official Hormuz strike #16: UKMTO and JMIC logged an inbound tanker struck 18nm NE of Khasab, Oman (crew safe, no spill, proceeding), maintaining JMIC's 'Severe' alert as Hormuz transits sit >90% below pre-war levels.",
+            "Riyadh & Red Sea escalation: Dow Jones/WSJ reported Houthi strikes on Riyadh killed at least 2 and injured 24, while Saudi forces struck four tankers headed for a Houthi port.",
+            "Crude fades geopolitical headlines: Brent (BRN1! -1.09% to $87.26) and WTI (CL1! -1.15% to $80.00) fell on holiday-thinned de-risking, intact bypass flows, and U.S. 'Energy Dominance' supply cited by Treasury Sec Scott Bessent."
           ],
-          "url": "https://www.cls.cn/",
-          "ul": "Cailian Press / Seeking Alpha / NBS ↗"
+          "url": "https://x.com/Reuters/status/2137310090759713122",
+          "ul": "Reuters / Dow Jones / Benzinga ↗"
         },
         {
           "tag": "Global 5",
-          "title": "Kobeissi Flags Extreme 2026 SPY Overnight (+14.2%) vs. Daytime (-6.1%) Split; FT Warns of Longest Global Real House-Price Slump Since 2008; KPMG Bails Out Australia Arm",
-          "sum": "Kobeissi Letter revealed 2026 SPY overnight returns of +14.2% vs. daytime losses of -6.1%; FT flagged the longest global real house-price slump since 2008 (China -26%); KPMG Global bailed out its Australian arm as SpaceX spectrum M&A buzz spread.",
+          "title": "Bitcoin Mining Difficulty Posts First-Ever Annual Decline Amid Record 425-Day Bear Market; Coinbase ($86M Exploit) & Nvidia-Linked Megaspeed Face Monday Cash-Market Test",
+          "sum": "BTC difficulty fell 5.94% to 126.67T (-14.6% YTD), sealing its first annual drop since 2009 during a record 425–447 day bear market; Monday cash markets test COIN ($101.72) and Singapore's Megaspeed prosecution (NVDA).",
           "bullets": [
-            "Extreme intraday selling skew: Buying SPY at the close and selling at the open returned +14.2% YTD, while buying the open and selling the close lost -6.1% (+7.3% buy-and-hold), echoing hedge funds halving AI chip exposure from 2026 peaks.",
-            "Global housing & cash maxxing: FT warned global real house prices face their longest losing streak since 2008 (China ~26% below 2021 peaks) while affluent investors park cash at ~4.60% APY ahead of Tuesday's Case-Shiller report.",
-            "KPMG bailout & spectrum M&A: KPMG Global approved emergency funding for KPMG Australia following an audit/whistleblower scandal; SpaceX's ~$8B 800 MHz spectrum deal (FCC 26-313) keeps spotlight on ATEX ($105.66), RKLB ($56.44), and ASTS ($27.83)."
+            "Historic difficulty contraction & miner selling: The Block confirmed 2026 difficulty (-14.6% YTD; 7d hashrate 859 EH/s) locks in BTC's first down year ever; with BTC ($49,221) well below JPM's ~$86K cost, top 10 miners sold 17,021 BTC Dec 1–22 (1.7x output) while pivoting to AI.",
+            "Longest bear market & macro debate: CryptoQuant's Darkfost logged 425–447 bear-market days (passing 2013–15's 406); Eric Balchunas praised ETF buffers (+$281.7M flows) while Arthur Hayes said an Oracle/SoftBank failure would mark the AI bubble pop.",
+            "Monday compliance & legal reopen tests: COIN ($101.72) faces its debut cash pricing after its $86M Christmas exploit (604,095 USDC frozen on Bybit), while Singapore's State Courts charge Nvidia-linked Megaspeed under AML statutes."
           ],
-          "url": "https://www.tradingview.com/news/binance_news:9ca8c1425094b:0-kobeissi-letter-s-p-500-overnight-returns-reach-14-2-while-daytime-trading-loses-6-1/",
-          "ul": "Binance News / FT / Reuters ↗"
+          "url": "https://www.tradingview.com/news/the_block:d5eed9736094b:0-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever/",
+          "ul": "The Block / Bloomingbit / Stocktwits ↗"
         }
       ]
     }
   },
   "step2": {
-    "subtitle": "2026-12-27 Daily Financial Analysis（09:15 HKT 最新版 · HBM4E／CW 光互連、Coinbase 失血與 12/21 COT 洗牌）",
+    "subtitle": "2026-12-28 Daily Financial Analysis（09:15 HKT 最新版 · S. 6088 自動成法、SKEW 152.37、油價反跌與期銅破 20D）",
     "zh": {
-      "wrap": "核心研判——AI 供應鏈邁入「HBM4E＋CW 雷射器」物理瓶頸新階段，Coinbase 財報級失血與 Kobeissi 日間派發魔咒考驗 12/28 復市，最新 12/21 COT 重新洗牌金屬與股指籌碼：距離 2026 年最後四個交易日（12/28–31）僅餘不足 24 小時，五大跨機構數據流浮現四個決定開局勝負的結構性轉折：（一）AI 交易從單押 GPU 轉向「記憶體代際戰＋光互連硬缺口＋2028 週期考驗」：SK 海力士今晨搶先量產 8 層 32GB HBM4E（>16 Gbps/pin、能效 +20%+），正面挑戰三星並直接牽動 MU（$760.19，仍低於 50DMA $776.2）——MarketWatch / FactSet（John Butters）警告 2027 年標普 EPS 增速 16.4% 若剔除 NVDA 與 MU 即腰斬至 9.5%，且市場預估 MU 盈利於 2028 年急煞至 +7%、2029 年轉跌 -6%（TD Cowen Joshua Buchalter 直指市場焦點已轉向 2028）；同時 2026-12-27 X Trends 揭露劍橋科技（603083.SS）砸 15.2 億鎖定 1 億當量 CW DFB 雷射器，凸顯 800G/1.6T 光模組雷射晶片將短缺至 2028 年後，為 COHR（$257.40）與 LITE（$632.33）提供與 FOMOSoc「物理瓶頸」完全契合的二階主題；（二）最新 CFTC COT（2026-12-21）出現重大籌碼切換：標普 ES 商業淨倉單週狂掃 +100,679 手跳升至 77.8%（Watch），而道指 YM 與羅素 RTY 雙雙觸及 100.0% 極端（軟指標警示忌高追）；硬金屬方面，白銀 SI 26 週分位由 100% 急降至 44.4% 退出極端（no new risk），令商業極端多頭許可收斂至期銅 HG（100.0% Align）與期金 GC（96.1% MISALIGNED），外匯維持英鎊 6B（9.1% MISALIGNED）唯一空頭許可，澳元 6A（+17,696 手，56.2%）納入觀察；（三）加密板塊遭遇「盈利級失血＋算力跌穿 1 ZH/s」雙殺：The Block 證實 Coinbase 聖誕漏洞損失達 $8,600 萬（超上季 $6,170 萬營業利潤）且今晨爆 Solana 轉賬延遲，Hyperliquid COIN 週末合約已跌 ~5%，疊加 BTC 滑回 $49,190、全網算力自峰值挫逾 14% 失守 1 ZH/s、Mike McGlone 再釘 $32,000 公允值與 12/31 IRS 加密稅務豁免到期，週一 COIN（$101.72）與中系礦機股 CAN（$1.77）雙雙承壓；（四）Kobeissi 日間派發魔咒 × 雙線能源中斷考驗週一放量確認：Kobeissi Letter 揭露 2026 年 SPY 隔夜 +14.2% vs 日間 -6.1%，意味明日美股開盤必須守住日間拋壓並放量企穩 SPX 7,428（200D 7,391）；能源方面，2026-12-27 X News Driver 雙箭齊發——厄瓜多爾 Esmeraldas 煉油廠（11 萬桶/日）洪災不可抗力＋IRGC 荷姆茲觸雷聲稱——因實物原油大局未斷且 12/26 無新 UKMTO 警報，對 XOM / VLO / FRO 維持嚴格 Watch 閘門。",
+      "wrap": "核心研判——「反彈為真、反轉未定」撞上 S. 6088 自動生效與 Warsh FOMC 紀要大考，油價「利空反跌」與期銅越上 20DMA 成為最清晰跨市場路標：聖誕後首個完整交易日（12/28）開盤前，五大跨機構研究枱呈現高度一致的防禦性紀律與四條結構性分水嶺：（一）大叔美股筆記 × TrendSpider 共識：標普站回 200D 仍屬高阻力反彈，忌於 7,430–7,465 盲目追高——大叔將趨勢評分由 -3 調升至 -1，但明確警告「反彈是真的，反轉還沒被確認」，且 SKEW 逆勢由 147.39 飆升至 152.37 揭露大資金正大買尾端崩跌保護；TrendSpider 標註 SPX 緊貼 10 月下降趨勢線（阻力 7,430–7,465 / 7,499，支撐 7,365），QQQ（$680.84）與 SOXX（$141.76）仍受壓於 200DMA 下方；（二）今日 12/28 X Trends 頭號催化（S. 6088）正透過亞太盤率先定價：特朗普拒簽但不否決 S. 6088 令其元旦自動生效，大叔精準區分「AI 晶片商（NVDA）衝擊立即生效、設備商（ASML）細則延後數月」；今晨韓股即使有 SK 海力士 8 層 HBM4E 量產利好，000660.KS（-1.78%）與三星（-1.47%）仍雙雙下跌，印證市場將 8 層優先視為晶圓良率與產能瓶頸的務實妥協，並疊加今夜新加坡起訴 Megaspeed 風險；（三）中東襲擊實錘惟期油反跌 1% × 期銅（COT 100% Align）率先突破 20DMA：今日 12/28 X News Driver 確認 UKMTO 荷姆茲 Khasab 油輪遇襲及胡塞空襲利雅得，但 BRN1! 跌 1.09% 至 $87.26、CL1! 跌 1.15% 至 $80.00，完美驗證對 XOM/VLO/FRO 維持 Watch 的二階紀律；相反，12/21 COT 全場唯一「100% 極端＋趨勢 Align」硬資產多頭期銅（HG1!）今晨逆勢升 0.25% 至 $5.5275，正式站上 20DMA（$5.5126）；（四）通膨黏性 × BOJ 轉鷹 × 比特幣歷史級難度負增長：WSJ 美企加價習慣與 Ed Yardeni「AI 短期推通膨」下，12/28–29 $1,830 億美債標售與 12/31 03:00 FOMC 紀要嚴守 US10Y 5.10% 紅線（現 4.995%）；BTC 難度首現全年負增長（-14.6% YTD）配礦企月拋 17,021 BTC，今夜嚴避 COIN（$101.72）與 CAN（$1.77）。",
       "list": [
         {
           "tag": "分析 1",
-          "title": "AI 物理瓶頸切換：SK 海力士 HBM4E 量產 × CW 雷射器短缺 (COHR/LITE) × FactSet 2027 盈利過度集中與 2028 MU 懸念",
-          "sum": "12/27 X Trends 鎖定劍橋科技 15.2 億綁 CW 雷射器牽動 COHR ($257.4) / LITE ($632.3)；SK 海力士量產 HBM4E 加劇記憶體份額戰，對撞 FactSet 警 2027 SPX EPS 半數靠 NVDA/MU 及 MU 2028/29 急煞 (+7%/-6%)。",
+          "title": "S. 6088 自動生效 × Megaspeed 開庭 × HBM4E「買預期賣事實」：正 FCF 與物理瓶頸突圍",
+          "sum": "12/28 X Trends 與大叔美股筆記拆解 S. 6088 衝擊時間差（NVDA 立即 vs ASML 滯後）；SK 海力士量產 8 層 HBM4E 韓股反跌 1.78%，SB Energy 延後上市推資金聚焦 MSFT / AVGO / NLR / COHR / LITE。",
           "bullets": [
-            "正 FCF 平台與電力基荷續居主桌：延續大叔美股筆記「2027 嚴驗現金流」與 FOMOSoc 物理瓶頸邏輯，MSFT ($466.63，唯一正 FCF 雲巨頭)、AVGO ($398.38，RSI 66.3 蓄勢破 $400) 及核電 NLR ($85.40) 維持優先。",
-            "光互連 CW 雷射器成新二階贏家：12/27 X Trends 揭劍橋科技 (603083.SS) 鎖定 2027 年 1 億當量 CW DFB 雷射器，證明 800G/1.6T 雷射晶片缺貨至 2028+，利好站穩 20DMA 之 COHR ($257.40) 與 LITE ($632.33)。",
-            "記憶體與 GPU 2028 估值考驗：SK 海力士提前量產 8 層 32GB HBM4E 迎戰三星，而 FactSet 估 MU 2028/29 盈利降至 +7%/-6%，MU ($760.19) 須收回 $765–$776 帶；NVDA ($141.83) 迎 12/28 新加坡起訴 Megaspeed 開庭宜區間應對。"
+            "S. 6088 分階段衝擊與訴訟考驗：特朗普放行 S. 6088 元旦成法對 NVDA ($141.83) 屬即時許可壓力，今晚更撞新加坡國家法院起訴前夥伴 Megaspeed；ASML ($1,344.54) 設備細則滯後數月惟受制北京反制預期。",
+            "HBM4E 良率妥協與新雲融資收緊：12/28 X Trends / X News 指優先量產 8 層（非 12 層）反映良率與產能瓶頸，000660.KS 早盤反跌 1.78%；SB Energy 延後上市與 Arthur Hayes 警軟銀／Oracle 信用風險進一步淘汰高槓桿新雲。",
+            "主桌配置紀律：延續 FOMOSoc 物理瓶頸與正 FCF 核心——MSFT ($466.63)、AVGO ($398.38 衝 $400)、核電 NLR ($85.40) 與 CW 雷射雙雄 COHR ($257.40) / LITE ($632.33)；NVDA / MU ($760.2) / ASML 維持 Watch。"
           ],
-          "url": "https://www.tradingview.com/news/DJN_SN20261226000844:0-the-s-p-500-s-earnings-growth-runs-through-nvidia-and-micron-for-now/",
-          "ul": "X Trends 12/27 / MarketWatch / FOMOSoc ↗"
+          "url": "https://unclestocknotes.substack.com/",
+          "ul": "X Trends 12/28 / 大叔美股筆記 / FOMOSoc ↗"
         },
         {
           "tag": "分析 2",
-          "title": "Coinbase $8,600 萬財報級失血 (Solana 延遲) × BTC 算力失守 1 ZH/s / McGlone $32K × 12/31 IRS 稅務與 NDRC 衝擊",
-          "sum": "The Block 核實 Coinbase 損失 $8,600 萬超越上季 $6,170 萬營業利潤（Hyperliquid COIN 合約挫 ~5%）；BTC 跌回 $49,190 兼全網算力跌穿 1 ZH/s，週一復市嚴避 COIN ($101.7) 與 CAN ($1.77)。",
+          "title": "SPX 7,430–7,465 趨勢線重壓 × SKEW 152.37 尾端警戒 × Warsh FOMC 紀要與 $1,830 億美債標售",
+          "sum": "大叔趨勢評分升至 -1 但 SKEW 逆飆至 152.37 買崩跌保護，TrendSpider 標註 SPX 7,430–7,465 重壓；未來 72 小時 $1,830 億美債標售與 Warsh FOMC 紀要驗 US10Y 5.10% 紅線。",
           "bullets": [
-            "COIN 與 CAN 週一雙重地雷：Coinbase 聖誕漏洞損失大於單季營業利潤且今晨爆 Solana 轉賬延遲，COIN ($101.72) 週末永續合約先跌 ~5%（成交 12 倍）；CAN ($1.77) 首日消化 NDRC 礦機全供應鏈淘汰草案，兩者嚴防跳空風險。",
-            "BTC 礦工關機潮與大行壓頂：BTC ($49,190.19) 雖守 20DMA ($47,102)，但 CryptoQuant 指算力自峰值挫 >14% 跌穿 1 ZH/s（礦工關機或賣幣轉型 AI），Mike McGlone 再定 $32,000 公允值。",
-            "跨年稅改流動性紀律：12/31 美國 IRS 加密成本基準豁免正式到期，在放量站穩 $51,000 前嚴禁對 BTC/ETH ($1,577) 加槓桿。"
+            "「反彈為真、反轉未定」技術紅線：SPX (7,430.93) 雖收復 200D (7,391)，但 TrendSpider 鎖定 7,430–7,465 (下降趨勢線 7,499) 重壓且 QQQ ($680.84) 壓於 200D ($688.55) 下，搭配 Kobeissi 日間派發 (-6.1%) 與 SKEW 152.37 忌追高開。",
+            "信貸安全閥與 1 月加息陰霾：高收益債利差守 3.55% (<4.0% 紅線) 及 US10Y 微退至 4.995%，惟 WSJ 企業加價習慣與 Ed Yardeni AI 通膨警告令 1 月加息機率達 85%。",
+            "72 小時利率壓測：緊盯 12/28 2Y/5Y、12/29 7Y 美債拍賣 (合計 $1,830 億) 與 12/31 03:00 Warsh 治下 FOMC 紀要，守住 US10Y 5.10% 下方並等 SPX 有效收破 7,465。"
           ],
-          "url": "https://www.tradingview.com/news/the_block:41a75fb43094b:0-coinbase-loses-86-million-more-than-last-quarter-s-operating-income-to-christmas-day-hack-onchain-data/",
-          "ul": "The Block / Bloomingbit / TrendSpider ↗"
+          "url": "https://trendspider.com/",
+          "ul": "TrendSpider / 大叔美股筆記 / Reuters ↗"
         },
         {
           "tag": "分析 3",
-          "title": "Kobeissi SPY「隔夜 +14.2% vs 日間 -6.1%」結構警號 × 12/28 復市放量驗 SPX 7,428 × FT 全球房價 2008 來最長跌浪",
-          "sum": "2026 年 SPY 隔夜大漲但常規時段倒跌 -6.1%（QQQ 仍壓 200D $688.6 下），考驗 12/28 美股復市能否在 2Y/5Y 拍賣與 Megaspeed 案下日間守穩 7,391–7,428；FT 全球房價跌浪續壓房建 XHB。",
+          "title": "12/21 COT 期銅 HG1! 搶先突破 20DMA × 黃金低吸窗口 × 淡英鎊 6B × 忌追 YM/RTY 100% 極端",
+          "sum": "最新 12/21 COT 實盤發酵：唯一「100% 極端＋Align」期銅 HG1! 今晨逆勢升 0.25% 站上 20DMA ($5.513)；期金 ($3,634.7) 逢 FOMC 波動低吸、白銀 (44.4%) 停追、淡英鎊 6B (9.1%)、忌追 YM/RTY 100%。",
           "bullets": [
-            "勿追週一早盤跳空：Kobeissi 數據顯示 10 月以來日間機構派發加劇（對沖基金已將 AI 晶片敞口腰斬），SPX (7,430.93) 必須在常規交易時段放量守穩 7,391–7,428 方確認真突破，忌見高開即追。",
-            "科技與利率雙閘門：QQQ ($680.84) 仍壓於 200DMA ($688.55) 下方，12/28 2Y/5Y 與 12/29 7Y 美債標售及 12/31 03:00 FOMC 紀要直接考驗 US10Y (5.028%) 會否觸及 5.10% 紅線（TLT $79.67）。",
-            "全球地產長尾調整：FT 揭全球實質房價陷 2008 來最長跌浪（中國 -26%），搭配美國 7.30% 按揭息與富裕階層「Cash Maxxing (~4.6% APY)」，週二 Case-Shiller 房價前續避 XHB ($95.82)。"
-          ],
-          "url": "https://www.tradingview.com/news/binance_news:9ca8c1425094b:0-kobeissi-letter-s-p-500-overnight-returns-reach-14-2-while-daytime-trading-loses-6-1/",
-          "ul": "Kobeissi / TrendSpider / FT ↗"
-        },
-        {
-          "tag": "分析 4",
-          "title": "雙線能源 Watch（厄瓜多爾 11 萬桶煉廠不可抗力＋荷姆茲觸雷）× 中國工信 2027「反內捲」與 1/1 稀土禁令",
-          "sum": "12/27 X News Driver 鎖定厄瓜多爾煉廠停擺與荷姆茲觸雷聲稱，但 12/26 無新 UKMTO 警報前對 VLO/XOM/FRO 嚴守 Watch；中國工信 2027 反內捲與 11 月工利托底超賣 A 股 (RSI 32.4)，MP 倒數 1/1 禁令。",
-          "bullets": [
-            "雙線能源嚴守 Watch 閘門：Petroecuador 停擺 11 萬桶/日 Esmeraldas 煉廠撐美洲煉油毛利 (VLO $365.52)，IRGC 聲稱荷姆茲多船觸雷（通行量 -90%+），但無新 UKMTO 確認前對 VLO/XOM/FRO 守 Watch，盯週一布油 ($88.01) 能否破 20D $89.77–$92。",
-            "中國工信政策托底超賣 A 股：MIIT 2027「AI＋製造」、零碳算力及光伏／鋰電控產，配北京「十五五」信創金融與人行 Q4 穩債市，待 12/27 09:30 11 月工利（前 +16.0%）及 12/31 PMI (49.5) 確認修復，港股 (22,697) 避晶圓製造 (0981.HK)。",
-            "稀土與太空頻譜支線：MP Materials ($41.56 守 $37.5) 倒數 5 日迎 1/1 五角大樓磁鐵禁令；SpaceX 800 MHz 頻譜案外溢之 ATEX ($105.66) / RKLB ($56.44) 列高波動 Watch。"
-          ],
-          "url": "https://x.com/business/status/2136840976563871923",
-          "ul": "X News Driver 12/27 / 財聯社 / Bloomberg ↗"
-        },
-        {
-          "tag": "分析 5",
-          "title": "最新 12/21 CFTC COT 跨資產洗牌：銅 100% / 金 96.1% 准多 · 白銀 44.4% 退極端 · 英鎊 6B 9.1% 准空 · ES +10 萬手 & YM/RTY 100% 極端",
-          "sum": "最新 12/21 COT（12/23 發佈）現重大切換：白銀 SI 跌至 44.4% 退出極端 (No New Risk)，硬金屬多頭收斂至銅 (100% Align) 與金 (96.1%)；ES 暴買 +100,679 手 (Watch)，YM/RTY 雙雙 100% 忌追，6B (9.1%) 准空。",
-          "bullets": [
-            "硬金屬集中銅與金、停追白銀：期銅 HG (-17,485, +133 WoW, 100.0% Align) 與期金 GC (-851, -699 WoW, 96.1% MISALIGNED) 保留商業極端多頭許可；白銀 SI 急降至 44.4% (No New Risk) 紀律上不再加碼。",
-            "股指籌碼極端分化：ES 商業淨倉單週狂掃 +100,679 手至 +1,838（77.8% Watch）托底大盤，但道指 YM (100.0% Extreme Y) 與羅素 RTY (100.0% Extreme Y) 同創極端高分位，切忌在 200D (DJIA 50,877) 前盲追。",
-            "外匯與加密中性化：英鎊 6B (+35,763, +8,603 WoW, 9.1% MISALIGNED) 續為唯一外匯商業空頭許可（阻力 1.285–1.291）；澳元 6A (+17,696 手, 56.2%) 列觀察；CME BTC 降至 55.8% 退出極端；USD/JPY 161.9 禁追空日圓。"
+            "期銅 HG1! 全場最強硬資產訊號：HG (-17,485, +133 WoW, 100.0% Align) 今晨在亞太偏軟中逆升至 $5.5275 (+0.25%) 正式越上 20DMA ($5.5126)，成 12/31 及 1/4 中國 PMI 前領跑指標。",
+            "期金低吸與白銀紀律：GC (-851, -699 WoW, 96.1% MISALIGNED) 短線受 85% 一月加息定價壓至 $3,634.70 (-16.3% YTD)，適合於 FOMC 紀要前後逢低分批佈局；白銀 SI (44.4%) 嚴守 No New Risk。",
+            "股指極端警示與外匯：ES 單週大補 +100,679 手 (77.8% Watch)，但 YM 與 RTY 雙觸 100.0% 軟極端忌追高；英鎊 6B (1.2790, 9.1% MISALIGNED) 維持空頭對沖，BOJ 摘要警弱日圓令 USD/JPY 161.96 嚴禁追空日圓。"
           ],
           "url": "https://drive.google.com/file/d/1gkmvVWoxKSuFAi_T2iIZKcknWgVtOYgo/view",
           "ul": "CFTC COT 12/21 / TradingView ↗"
         },
         {
-          "tag": "分析 6",
-          "title": "未來 7 日 (2026-12-27 至 2027-01-03) 實戰路線圖：中國工利、復市審案、2Y/5Y/7Y 美債、FOMC 紀要、元旦新制與第 120 屆新國會就職",
-          "sum": "Watchlist 嚴格剔除 12/26 並新增 Day 7 (2027/1/3 美國第 120 屆新國會憲法宣誓就職) 合共 8 項活躍：12/27 盯工利與期貨復市；12/28–31 過 Megaspeed、美債標售、FOMC 紀要與中國 PMI；1/1–3 迎元旦新制與府會分治。",
+          "tag": "分析 4",
+          "title": "荷姆茲油輪中彈期油反跌 1% 驗證 Watch 閘門 × 元旦稀土禁令倒數 4 日 (MP $41.56)",
+          "sum": "12/28 X News Driver 記錄 UKMTO Khasab 油輪中彈 (12 月第 16 宗) 與利雅得遇襲，但布油跌 1.09% 至 $87.26、WTI 跌至 $80.00，驗證 XOM/VLO/FRO 續守 Watch；MP ($41.56) 倒數 1/1 磁鐵禁令。",
           "bullets": [
-            "Day 0–1 (12/27–28) 工利與復市大考：今日 09:30 中國 11 月工業利潤＋晚間 23/5 期貨驗油金；12/28 歐美港復市（LSE 休）迎日 METI (+2.4%/+1.2%)、韓股定價 HBM4E、新加坡起訴 Megaspeed、COIN/CAN 首盤、美貿易逆差 (-$148B) 與 2Y/5Y 拍賣驗 SPX 7,428。",
-            "Day 2–4 (12/29–31) 房價、7Y 債、FOMC 紀要與除夕 PMI：12/29 加澳復市＋Case-Shiller (+2.4%)／諮商會／7Y 美債收官；12/30 芝加哥 PMI (55.9)／EIA／12/31 03:00 FOMC 紀要驗 10Y 5.10%；12/31 09:30 中國官方 PMI (49.5)、港股半日與 IRS 豁免到期。",
-            "Day 5–7 (2027/01/01–03) 元旦三大新制與第 120 屆新國會就職：1/1 五角大樓磁鐵禁令、S. 6088 期限滿與加密稅制生效；1/2 盯 OPEC+ 與油流；新增 Day 7 (1/3 美東 12:00 / 香港 1/4 01:00) 美國第 120 屆新國會就職（民主黨掌參眾兩院），緊接 1/4 中國 RatingDog PMI (51.3) 與 1/5 IOR 新規。"
+            "油市「利空反跌」驗證二階紀律：船員安全無漏油、替代航線與美國 LNG「能源主導」抑制油價失控；在布油放量收復 20DMA ($89.59–$92) 前，對 XOM ($160.16) / VLO ($365.52) / FRO ($51.32) 嚴守 Watch 不追高。",
+            "本土稀土禁令最後倒數：MP Materials ($41.56, 企穩 20/50D $37.2–$37.5) 倒數 4 日迎 2027/1/1 五角大樓中國稀土磁鐵禁令生效與十年 $110/kg 底價，維持偏多觀察（同步盯豁免條款規模）。",
+            "太空頻譜高波動觀察：SpaceX $80 億收購 800 MHz 頻譜餘波下，ATEX / RKLB 列高波動 Watch，嚴守倉位止損。"
+          ],
+          "url": "https://x.com/Reuters/status/2137310090759713122",
+          "ul": "X News Driver 12/28 / Dow Jones / Reuters ↗"
+        },
+        {
+          "tag": "分析 5",
+          "title": "BTC 難度首現全年負增長＋礦企月拋 17,021 枚 × 今夜嚴避 COIN ($101.7) / CAN ($1.77) × 中港「匯金托底」博弈",
+          "sum": "BTC 難度降 5.94% (-14.6% YTD) 創 2009 首跌且迎 12/31 IRS 豁免到期，今夜美股首盤嚴避 COIN ($8,600 萬失血) 與 CAN (NDRC 草案)；中港消化工利 +4.9% 與 575.9 億解禁，聚焦吳清匯金托底。",
+          "bullets": [
+            "加密個股雙雷與 BTC 控槓桿：BTC ($49,221) 遠低摩通 $86K 挖礦成本迫礦企月沽 17,021 BTC 並轉型 AI；今夜 COIN ($101.72) 首盤定價 $8,600 萬失血、CAN ($1.77) 消化 NDRC 草案，兩者堅決迴避，BTC 企穩 $51K 前禁加槓桿。",
+            "中國超賣與國家隊對沖：11 月工利降至 +4.9%（AI 電子 >+100% vs 汽車 -28.5%）疊加 575.9 億解禁，但 CSI 300 (RSI 32.4) 極度超賣兼獲吳清強化中央匯金托底與工信部反內捲支撐。",
+            "港股結構性部署：香港調升 2026 GDP 至 4.8%（IPO 4,100 億全球第二）但聖誕新盤僅 11 宗創 8 年最淡，續守 AI 應用與高息金融（02800.HK / FXI $31.8），避開晶圓代工 (0981.HK) 與美房建 (XHB $95.8)。"
+          ],
+          "url": "https://www.tradingview.com/news/the_block:d5eed9736094b:0-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever/",
+          "ul": "The Block / 財聯社 / Seeking Alpha ↗"
+        },
+        {
+          "tag": "分析 6",
+          "title": "未來 7 日 (2026-12-28 至 2027-01-04) 實戰路線圖：復市審案、$1,830 億美債、Warsh 紀要、元旦三大新制、第 120 屆新國會與 2027 首盤",
+          "sum": "Watchlist 嚴格剔除 12/27 並新增 Day 7 (2027/1/4 環球開年首個完整交易日 × 中日 PMI) 合共 8 項活躍：12/28–31 過 Megaspeed、2Y/5Y/7Y 債標、FOMC 紀要與中國 PMI；1/1–4 迎三大新制、新國會與開年首盤。",
+          "bullets": [
+            "Day 0–1 (12/28–29) 復市審案 × $1,830 億美債與房價：今日全面定價 S. 6088、BOJ 摘要、Megaspeed 開庭、COIN/CAN 首盤、21:30 美貿易逆差 (-$148B) 與 02:00 2Y/5Y 拍賣；12/29 加澳復市＋Case-Shiller (+2.4%)／諮商會／7Y 最後債標。",
+            "Day 2–3 (12/30–31) Warsh FOMC 紀要 × 除夕中國 PMI：12/30 芝加哥 PMI (55.9)／EIA／12/31 03:00 FOMC 會議紀要驗 10Y 5.10%；12/31 09:30 中國官方 PMI (49.5)、港股半日與 IRS 加密成本基準豁免到期。",
+            "Day 4–7 (2027/01/01–04) 元旦三大新制 × 第 120 屆新國會 × [新增] 2027 首盤：1/1 五角大樓稀土禁令、S. 6088 自動成法與加密稅制上路；1/3 第 120 屆新國會就職（民主黨掌參眾兩院）；1/4 新增 Day 7 環球開年首盤迎日本 PMI、中國 RatingDog PMI (51.3) 及歐 Sentix (1.0)。"
           ],
           "url": "https://drive.google.com/file/d/1CMHVW4pD4EgGiliXfkmKenbz836-cssZ/view",
           "ul": "Step 2 Playbook / Watchlist ↗"
@@ -303,76 +303,76 @@
       ]
     },
     "en": {
-      "wrap": "Core Thesis — AI Bottlenecks Rotate to HBM4E & CW Lasers, Coinbase's Earnings-Sized Loss & Kobeissi's Daytime Drag Test Dec 28 Reopen, While Fresh 12/21 COT Reshapes Positioning: Heading into the final four trading days of 2026 (Dec 28–31), four cross-desk shifts define Monday's reopen: (1) AI's Next Physical Chokepoints vs. 2028 Peak Fears: SK Hynix's early 8-layer 32GB HBM4E mass production (>16 Gbps/pin, >20% efficiency gain) intensifies memory competition just as MarketWatch / FactSet's John Butters highlights extreme earnings concentration (2027 SPX EPS +16.4% overall vs. +9.5% ex-NVDA/MU, with MU projected to slow to +7% in 2028 and -6% in 2029). Concurrently, X Trends (12/27) spotlights CW DFB laser shortages through 2028+ (Cambridge Tech's RMB 1.52B Dingxin deal), extending FOMOSoc's physical-bottleneck playbook to COHR ($257.40) and LITE ($632.33); (2) Major 12/21 CFTC COT Rotation: Commercials added +100,679 ES contracts WoW (77.8%ile, Watch) while YM and RTY both hit 100.0% soft extremes; in hard markets, Silver (SI) fell out of extremes to 44.4% (no new risk), concentrating commercial long permission strictly in Copper (HG 100% Align) and Gold (GC 96.1% MISALIGNED), with GBP (6B, 9.1% MISALIGNED) the sole FX short permission; (3) Crypto Double Blow: The Block confirmed Coinbase's $86M exploit exceeds its $61.7M Q3 operating income (Hyperliquid COIN perp -5%, plus Sunday Solana delays), while BTC ($49,190) missed a $50K close, hashrate cracked <1 ZH/s (-14%+), and Mike McGlone set a $32K fair value ahead of Dec 31 IRS rule changes; (4) Daytime Distribution & Dual Oil Shocks: Kobeissi Letter's +14.2% overnight vs. -6.1% daytime SPY split demands volume confirmation above SPX 7,428 on Monday, while Ecuador's 110K bpd Esmeraldas refinery force majeure and IRGC Hormuz mine claims keep XOM / VLO / FRO strictly on Watch pending Monday futures pricing.",
+      "wrap": "Core Thesis — 'Real Bounce, Unconfirmed Reversal' Collides With S. 6088 Auto-Enactment & Warsh FOMC Minutes; Oil's -1% Drop on Strikes & Copper's 20DMA Breakout Lead Cross-Asset Signals: Opening the final four sessions of 2026 (Dec 28–31), cross-desk signals converge on four tactical fault lines: (1) Equity Rebound Faces Heavy Technical & Tail-Risk Friction: Uncle Stock Notes upgraded its Market Trend Score from -3 to -1 after SPX reclaimed its 200DMA (7,391), yet warned 'the bounce is real, the reversal is unconfirmed' as SKEW climbed from 147.39 to 152.37 (heavy crash hedging). TrendSpider flags overhead descending-trendline resistance at SPX 7,430–7,465 (trendline 7,499; support 7,365) with QQQ ($680.84) still trapped below its 200DMA ($688.55); (2) S. 6088 Auto-Enactment & HBM4E Reality Check Hit Asian Semis: X Trends (12/28) flags Trump letting S. 6088 become law Jan 1 (immediate license drag for AI chipmakers like NVDA; delayed rulemaking for equipment makers like ASML). Early Monday, SK Hynix (-1.78%) and Samsung (-1.47%) fell despite HBM4E mass production, validating second-level skepticism ahead of Singapore's Megaspeed prosecution today; (3) Crude Falls -1% on Confirmed Hormuz Strike While COT-Backed Copper Breaks 20DMA: Despite X News Driver (12/28) confirming UKMTO's Dec 27 Khasab tanker strike (16th since Dec 1) and Houthi strikes on Riyadh, Brent slid 1.09% to $87.26 and WTI fell 1.15% to $80.00, vindicating the strict Watch gate on energy. Meanwhile, COMEX Copper (HG1!, COT 100% Align) broke above its 20DMA ($5.513) to $5.5275 (+0.25%); (4) Sticky Inflation, Hawkish BOJ & Historic BTC Miner Capitulation: WSJ's corporate pricing-power theme and Ed Yardeni's short-term AI-inflation warning keep $183B of Treasury auctions (Dec 28–29) and Wednesday's Warsh-era FOMC minutes pivotal around the US10Y 5.10% red line (now 4.995%), while BTC ($49,221) faces its first-ever annual difficulty drop (-14.6% YTD) and COIN ($101.72) faces its debut cash session post-$86M hack.",
       "list": [
         {
           "tag": "Desk 1",
-          "title": "AI Physical Chokepoints Shift: SK Hynix HBM4E Ramp × CW Laser Shortage (COHR/LITE) × FactSet 2027 Earnings Concentration & 2028 MU Scrutiny",
-          "sum": "X Trends (12/27) flagged CW laser scarcity (COHR $257.4 / LITE $632.3) via Cambridge Tech's RMB 1.52B deal; SK Hynix's HBM4E ramp sharpens rivalry just as FactSet warns 2027 SPX EPS leans half on NVDA/MU with MU slowing in 2028/29.",
+          "title": "S. 6088 Auto-Enactment × Megaspeed Prosecution × HBM4E 'Sell the News': Positive-FCF & Physical Bottlenecks Lead",
+          "sum": "X Trends (12/28) and Uncle Stock Notes split S. 6088's staggered hit (immediate NVDA vs. lagged ASML); SK Hynix (-1.78%) sold off on 8-High HBM4E news and SB Energy's delayed IPO pushes capital toward MSFT / AVGO / NLR / COHR / LITE.",
           "bullets": [
-            "Positive-FCF & baseload power core: Aligning with Uncle Stock Notes' cash-flow screen and FOMOSoc's physical-bottleneck thesis, MSFT ($466.63, sole positive-FCF hyperscaler), AVGO ($398.38 eyeing $400), and nuclear NLR ($85.40) remain core longs.",
-            "Optical CW lasers join the bottleneck sleeve: Cambridge Tech's 100M-eq CW DFB laser supply lock confirms 800G/1.6T laser shortages through 2028+, placing COHR ($257.40) and LITE ($632.33) on active watch above their 20DMAs.",
-            "2028 memory & legal tests: SK Hynix's early 8-layer 32GB HBM4E ramp vs. Samsung meets FactSet estimates showing MU EPS decelerating to +7% (2028) and -6% (2029); MU ($760.19) must reclaim $765–$776 while NVDA ($141.83) faces Dec 28 Megaspeed charges."
+            "Staggered S. 6088 & courtroom tests: Trump letting S. 6088 become law Jan 1 delivers immediate licensing friction for NVDA ($141.83) alongside Singapore's Megaspeed criminal charges today, while ASML ($1,344.54) faces lagged rulemaking plus Beijing retaliation risk.",
+            "HBM4E yield compromise & Neocloud tightening: X Trends / X News note prioritizing 8-High HBM4E reflects wafer-yield constraints rather than easy upside, echoed by SK Hynix's -1.78% drop and SB Energy's delayed IPO tightening Neocloud credit.",
+            "Core allocation sleeve: Stick with FOMOSoc physical bottlenecks and positive-FCF leaders—MSFT ($466.63), AVGO ($398.38 eyeing $400), nuclear NLR ($85.40), and CW lasers COHR ($257.40) / LITE ($632.33); keep NVDA, MU ($760.2), and ASML on Watch."
           ],
-          "url": "https://www.tradingview.com/news/DJN_SN20261226000844:0-the-s-p-500-s-earnings-growth-runs-through-nvidia-and-micron-for-now/",
-          "ul": "X Trends 12/27 / MarketWatch / FOMOSoc ↗"
+          "url": "https://unclestocknotes.substack.com/",
+          "ul": "X Trends 12/28 / Uncle Stock Notes / FOMOSoc ↗"
         },
         {
           "tag": "Desk 2",
-          "title": "Coinbase $86M Earnings-Sized Loss (Solana Delays) × BTC Hashrate <1 ZH/s / McGlone $32K × Dec 31 IRS & NDRC Overhang",
-          "sum": "The Block's $86M exploit audit surpasses Coinbase's $61.7M Q3 operating income (COIN weekend perps -5%); BTC fell to $49,190 as hashrate cracked <1 ZH/s (-14%+), making COIN ($101.7) and CAN ($1.77) high-risk Monday avoids.",
+          "title": "SPX 7,430–7,465 Trendline Ceiling × SKEW 152.37 Tail Hedging × Warsh FOMC Minutes & $183B Treasury Auctions",
+          "sum": "Uncle Stock Notes lifted its trend score to -1 yet warned of SKEW surging to 152.37, with TrendSpider capping SPX at 7,430–7,465; $183B in 2Y/5Y/7Y auctions and Wednesday's Warsh FOMC minutes guard the US10Y 5.10% red line.",
           "bullets": [
-            "High-risk Monday crypto equities: Coinbase's $86M loss (>Q3 operating income) and Sunday Solana delays pushed Hyperliquid COIN perps down ~5% on 12x volume; Canaan (CAN $1.77) prices China's NDRC full-chain mining-hardware draft for the first time Monday.",
-            "Miner capitulation & bearish fair value: BTC ($49,190) holds its 20DMA ($47,102) but network hashrate sank >14% below 1 ZH/s as miners shut down or pivot to AI, while Mike McGlone pegged BTC fair value at $32,000 (<9 oz gold).",
-            "Zero-leverage discipline through Dec 31: With US IRS cost-basis relief expiring Dec 31, stay unleveraged on BTC/ETH ($1,577) until BTC reclaims and holds $51,000 on volume."
+            "Real bounce, unconfirmed reversal: SPX (7,430.93) reclaimed its 200DMA (7,391), but TrendSpider highlights 7,430–7,465 descending resistance (7,499 trendline), QQQ ($680.84) remains below its 200DMA ($688.55), and SKEW hit 152.37 alongside Kobeissi's -6.1% daytime drag.",
+            "Credit valve vs. 85% Jan hike pricing: HY spreads hold at 3.55% (<4.0% veto line) and US10Y eased to 4.995%, but WSJ's corporate price-hike habit and Ed Yardeni's AI-inflation warning keep Jan Fed hike odds at 85%.",
+            "72-hour rates gauntlet: Watch Dec 28 2Y/5Y and Dec 29 7Y auctions ($183B total) plus Dec 31 03:00 HKT Warsh FOMC minutes; hold US10Y below 5.10% and wait for a decisive SPX close above 7,465."
           ],
-          "url": "https://www.tradingview.com/news/the_block:41a75fb43094b:0-coinbase-loses-86-million-more-than-last-quarter-s-operating-income-to-christmas-day-hack-onchain-data/",
-          "ul": "The Block / Bloomingbit / TrendSpider ↗"
+          "url": "https://trendspider.com/",
+          "ul": "TrendSpider / Uncle Stock Notes / Reuters ↗"
         },
         {
           "tag": "Desk 3",
-          "title": "Kobeissi's SPY Overnight (+14.2%) vs. Daytime (-6.1%) Anomaly × Dec 28 SPX 7,428 Volume Test × FT Longest Global Housing Slump Since 2008",
-          "sum": "Kobeissi Letter's +14.2% overnight vs. -6.1% daytime SPY split warns against chasing Monday's open gap; SPX (7,430.93) must hold 7,391–7,428 intraday alongside 2Y/5Y auctions and QQQ (<200D $688.6) as global housing extends its slump.",
+          "title": "12/21 COT Copper (HG1!) Breaks 20DMA × Gold Dip-Buy Window × GBP 6B Short × Avoid 100% YM/RTY Extremes",
+          "sum": "Fresh 12/21 COT positioning plays out live: Copper (HG1!, 100% Align) broke above its 20DMA ($5.513) to $5.5275 (+0.25%); accumulate Gold ($3,634.7, 96.1%) into FOMC volatility, hold GBP 6B (9.1%) short, no new Silver, and avoid chasing YM/RTY.",
           "bullets": [
-            "Wait for intraday confirmation: Regular-hours selling accelerated after October (with hedge funds halving AI chip exposure), meaning Monday's SPX (7,430.93) must hold 7,391–7,428 through cash hours on volume.",
-            "Tech & Treasury red lines: QQQ ($680.84) stays below its 200DMA ($688.55) while Dec 28 2Y/5Y, Dec 29 7Y auctions, and Dec 31 FOMC Minutes test US10Y (5.028%) against its 5.10% red line (TLT $79.67).",
-            "Global housing drag: FT's longest real house-price slump since 2008 (China -26%) and affluent 'cash maxxing' (~4.60% APY) keep homebuilders (XHB $95.82) under pressure into Tuesday's Case-Shiller print."
-          ],
-          "url": "https://www.tradingview.com/news/binance_news:9ca8c1425094b:0-kobeissi-letter-s-p-500-overnight-returns-reach-14-2-while-daytime-trading-loses-6-1/",
-          "ul": "Kobeissi / TrendSpider / FT ↗"
-        },
-        {
-          "tag": "Desk 4",
-          "title": "Dual Oil Watch Gate (Ecuador 110K bpd Force Majeure + Hormuz Mine Claims) × China MIIT 2027 Anti-Involution & Jan 1 Magnet Ban",
-          "sum": "X News Driver (12/27) logged Ecuador's Esmeraldas refinery halt and IRGC Hormuz mine claims, keeping VLO/XOM/FRO on Watch pending Brent ($88.01) futures; China MIIT curbs and Nov profits anchor oversold A-shares (RSI 32.4) ahead of Jan 1 rare-earth rules.",
-          "bullets": [
-            "Oil & refiners stay on Watch: Petroecuador's 110K bpd Esmeraldas force majeure supports Americas refining cracks (VLO $365.52), while IRGC Hormuz mine claims lack Dec 26 UKMTO confirmation; watch Brent ($88.01) vs. 20DMA $89.77–$92 on Monday.",
-            "China policy floor test: MIIT's 2027 solar/lithium capacity curbs, 'AI + Manufacturing' push, and Beijing's 15th Five-Year financial blueprint support oversold CSI 300 (RSI 32.4) into Nov industrial profits and Dec 31 PMI (49.5); avoid 0981.HK.",
-            "Rare earths & space spectrum: MP Materials ($41.56 above $37.5) enters its 5-day countdown to the Jan 1 Pentagon magnet ban; SpaceX's 800 MHz spectrum deal keeps ATEX ($105.66) and RKLB ($56.44) on high-volatility Watch."
-          ],
-          "url": "https://x.com/business/status/2136840976563871923",
-          "ul": "X News Driver 12/27 / Cailian Press / Bloomberg ↗"
-        },
-        {
-          "tag": "Desk 5",
-          "title": "Fresh 12/21 CFTC COT Rotation: Copper 100% / Gold 96.1% Longs · Silver Exits Extremes (44.4%) · GBP 6B 9.1% Short · ES +100.7K & YM/RTY 100%",
-          "sum": "The 12/21 COT report (released Dec 23) removes Silver (44.4%, no new risk) from extremes, concentrating hard-metal longs in Copper (100% Align) and Gold (96.1%), GBP 6B (9.1%) short hedge, ES (+100,679 WoW, 77.8% Watch), and YM/RTY 100% extremes.",
-          "bullets": [
-            "Concentrate hard-metal longs in Copper & Gold: HG Copper (-17,485, +133 WoW, 100.0% Align) and GC Gold (-851, -699 WoW, 96.1% MISALIGNED) retain commercial long permissions; Silver (SI) dropped to 44.4% (no new risk).",
-            "Equity index extreme split: Commercials aggressively bought +100,679 ES contracts (77.8% Watch) to cushion SPX, yet YM and RTY both hit 100.0% soft extremes—do not chase the Dow near its 200DMA (50,877).",
-            "FX & crypto reset: GBP 6B (+35,763, +8,603 WoW, 9.1% MISALIGNED) stays the sole FX short hedge; AUD 6A (+17,696, 56.2%) enters Watch; CME BTC dropped to 55.8%; never chase USD/JPY shorts at 161.9."
+            "Copper leads hard assets: HG (-17,485, +133 WoW, 100.0% Align) climbed +0.25% to $5.5275 above its 20DMA ($5.5126) despite soft APAC risk tone, standing out ahead of China PMI prints on Dec 31 & Jan 4.",
+            "Gold accumulation & Silver discipline: GC (-851, -699 WoW, 96.1% MISALIGNED) faces short-term 85% hike headwinds at $3,634.70 (-16.3% YTD), offering staged FOMC-week accumulation; Silver (44.4%) stays no new risk.",
+            "Index extremes & FX intervention risk: Commercials added +100,679 ES contracts (77.8% Watch), yet YM and RTY both hit 100.0% soft extremes; GBP 6B (1.2790, 9.1% MISALIGNED) remains the sole FX short hedge, while hawkish BOJ minutes make shorting JPY at 161.96 dangerous."
           ],
           "url": "https://drive.google.com/file/d/1gkmvVWoxKSuFAi_T2iIZKcknWgVtOYgo/view",
           "ul": "CFTC COT 12/21 / TradingView ↗"
         },
         {
-          "tag": "Desk 6",
-          "title": "Rolling 7-Day Playbook (Dec 27–Jan 3): China Profits, Reopen Court, Treasury Auctions, FOMC Minutes, Jan 1 Rules & 120th Congress Seating",
-          "sum": "Watchlist prunes Dec 26 and adds Day 7 (Jan 3 120th US Congress seating) for 8 active gates: Dec 27 China profits & futures open; Dec 28–31 Megaspeed charges, 2Y/5Y/7Y auctions, FOMC Minutes & China PMI; Jan 1–3 statutory bans & divided government.",
+          "tag": "Desk 4",
+          "title": "Crude Drops -1% Despite Confirmed Hormuz Tanker Strike (Watch Gate Validated) × 4-Day Countdown to Jan 1 Magnet Ban (MP $41.56)",
+          "sum": "X News Driver (12/28) logged UKMTO's Khasab tanker strike and Riyadh attack, yet Brent fell 1.09% to $87.26 and WTI slid to $80.00, keeping XOM/VLO/FRO on Watch; MP ($41.56) counts down to Jan 1 Pentagon magnet curbs.",
           "bullets": [
-            "Days 0–1 (Dec 27–28): China Nov industrial profits & Sunday night futures open test crude/gold; Dec 28 US/EU/HK reopen (LSE shut) brings Japan METI (+2.4%/+1.2%), SK Hynix HBM4E pricing, Megaspeed charges, COIN/CAN repricing, US trade (-$148B) & 2Y/5Y auctions.",
-            "Days 2–4 (Dec 29–31): Dec 29 TSX/ASX reopen + Case-Shiller (+2.4%) / Conf Board / 7Y auction; Dec 30 Chicago PMI (55.9) / EIA / Dec 31 03:00 HKT FOMC Minutes testing 10Y 5.10%; Dec 31 China NBS PMI (49.5) & IRS crypto relief expiry.",
-            "Days 5–7 (Jan 1–3): Jan 1 activates Pentagon magnet ban, S. 6088 deadline & IRS crypto rules; Jan 2 monitors OPEC+ & Gulf flows; new Day 7 (Jan 3, 12:00 ET / Jan 4 01:00 HKT) marks the 120th US Congress seating (Democratic House & Senate) ahead of Jan 4 China RatingDog PMI (51.3) & Jan 5 IOR rules."
+            "Price action validates energy discipline: Crew safety, zero spills, bypass routes, and U.S. 'Energy Dominance' LNG output kept Brent ($87.26) below its 20DMA ($89.59); keep XOM ($160.16), VLO ($365.52), and FRO ($51.32) strictly on Watch until Brent reclaims $89.6–$92.",
+            "Pentagon rare-earth deadline: MP Materials ($41.56 above $37.2–$37.5 MAs) enters its 4-day countdown to the Jan 1 NDAA ban on Chinese/Russian/Iranian/NK magnets ($110/kg DoD floor), balancing structural support against waiver scope.",
+            "Space spectrum volatility: SpaceX's ~$8B 800 MHz deal keeps ATEX and RKLB on high-volatility Watch with strict stops."
+          ],
+          "url": "https://x.com/Reuters/status/2137310090759713122",
+          "ul": "X News Driver 12/28 / Dow Jones / Reuters ↗"
+        },
+        {
+          "tag": "Desk 5",
+          "title": "First Annual BTC Difficulty Drop + 17,021 BTC Miner Sales × Avoid COIN ($101.7) / CAN ($1.77) × China Huijin Support vs. Unlocks",
+          "sum": "BTC difficulty fell 5.94% (-14.6% YTD) for its first down year since 2009 ahead of Dec 31 IRS expiry, making COIN ($86M exploit) and CAN (NDRC draft) Monday avoids; China offsets +4.9% profits and RMB 57.6B unlocks with Huijin support.",
+          "bullets": [
+            "Crypto equity avoids & BTC discipline: BTC ($49,221) trades well below JPM's ~$86K production cost, driving 17,021 BTC in miner sales and AI pivots; avoid COIN ($101.72) and CAN ($1.77) at Monday's open, and keep BTC unleveraged until it clears $51K past Dec 31 IRS rules.",
+            "Oversold China vs. state support: Nov industrial profits slowed to +4.9% (electronics >+100% vs. autos -28.5%) alongside RMB 57.59B unlocks, yet oversold CSI 300 (RSI 32.4) draws CSRC Chair Wu Qing's expanded Central Huijin backstop and MIIT anti-involution support.",
+            "HK bifurcation: Hong Kong lifted 2026 GDP to 4.8% (HK$410B IPOs) despite an 8-year low in holiday home sales; stick to AI apps/high-yield financials (02800.HK / FXI $31.8) while avoiding foundries (0981.HK) and US homebuilders (XHB $95.8)."
+          ],
+          "url": "https://www.tradingview.com/news/the_block:d5eed9736094b:0-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever/",
+          "ul": "The Block / Cailian Press / Seeking Alpha ↗"
+        },
+        {
+          "tag": "Desk 6",
+          "title": "Rolling 7-Day Playbook (Dec 28–Jan 4): Reopen Charges, $183B Auctions, Warsh Minutes, Jan 1 Laws, 120th Congress & 2027 Opener",
+          "sum": "Watchlist prunes Dec 27 and adds Day 7 (Jan 4 2027 first full global trading day & China/Japan PMIs) for 8 active gates across Treasury supply, Warsh FOMC minutes, Jan 1 statutory rules, and 120th Congress seating.",
+          "bullets": [
+            "Days 0–1 (Dec 28–29) Reopen trials & $183B auctions: Monday prices S. 6088, BOJ minutes, Megaspeed charges (NVDA), COIN/CAN debuts, US trade (-$148B), and 2Y/5Y auctions; Dec 29 TSX/ASX reopen + Case-Shiller (+2.4%), Conf Board & 7Y auction.",
+            "Days 2–3 (Dec 30–31) Warsh FOMC Minutes & NYE China PMI: Dec 30 Chicago PMI (55.9), EIA & Dec 31 03:00 HKT FOMC Minutes testing US10Y 5.10%; Dec 31 China NBS PMI (49.5), HK half-day, jobless claims (190K) & IRS crypto relief expiry.",
+            "Days 4–7 (Jan 1–4) Jan 1 Laws, 120th Congress & [New] 2027 Opener: Jan 1 activates Pentagon magnet ban, S. 6088 & IRS crypto rules; Jan 3 seats the Democratic-led 120th US Congress; new Day 7 (Jan 4) opens 2027 cash trading with Japan PMI, China RatingDog PMI (51.3) & EU Sentix (1.0)."
           ],
           "url": "https://drive.google.com/file/d/1CMHVW4pD4EgGiliXfkmKenbz836-cssZ/view",
           "ul": "Step 2 Playbook / Watchlist ↗"
@@ -381,95 +381,95 @@
     }
   },
   "step3": {
-    "title": "2026-12-27 每日財經總結拆局 (News Follow-Up Analysis)",
+    "title": "2026-12-28 每日財經總結拆局 (News Follow-Up Analysis)",
     "subtitle": "第一性原理 (First Principles) × 第二層思維 (Second-Level Thinking)｜09:20 HKT 地道繁體廣東話跨資產拆局",
-    "executive_summary": "今朝整合五大雲端信源與滾動觀察名單（Step 1 Daily Global News 09:05 HKT [COMPLETE]、Step 2 Daily Financial Analysis 09:15 HKT [COMPLETE]、X Trends 12/27 07:30 HKT [COMPLETE 今日最新 PARTIAL]、X News Driver 12/27 08:05 HKT [COMPLETE 今日最新]、最新 CFTC COT 統計日 2026-12-21 [LATEST WEEKLY 滯後 5 日，較昨日 12/16 全面刷新]，並原地更新 7-Day Watchlist 至 2027-01-03 共 8 項活躍）。再過唔夠 24 個鐘，歐美港股市就會全面復市（英國 LSE 補假續休）迎戰 2026 最後四個交易日！用第一性原理剝走假期雜音，決定聽日開市點走嘅三大物理真相：（一）AI 硬體戰線由 GPU 轉向「HBM4E 肉搏＋CW 雷射器硬缺口」：SK 海力士今晨提前量產 8 層 32GB HBM4E（>16 Gbps/pin、能效 +20%+），劍橋科技砸 15.2 億鎖定 1 億當量 CW 雷射器推升光互連能見度，但 MarketWatch / FactSet 警 2027 標普盈利增長 16.4% 抽走 NVDA 與 MU 即腰斬至 9.5%，且 MU 2028/29 盈利急煞至 +7% / -6%；（二）Coinbase 聖誕漏洞失血 $8,600 萬大過上季 $6,170 萬營業利潤，兼爆 Solana 延遲令週末合約跌 ~5%，同時 BTC 滑回 $49,190、全網算力跌穿 1 ZH/s (-14%+)、McGlone 再定公允值 $32,000；（三）厄瓜多爾 Petroecuador 洪災宣不可抗力停 11 萬桶/日煉廠疊加伊朗 IRGC 荷姆茲觸雷聲稱（12/26 無新 UKMTO 警報），中國工信會議定調 2027「AI＋製造」及光伏鋰電反內捲；最新 12/21 COT 更全面洗牌籌碼——白銀跌至 44.4% 退出極端、ES 單週暴買 +100,679 手（77.8% Watch）、YM/RTY 雙觸 100% 極端！「二階思維聽日復市絕唔好追早盤跳空：Kobeissi 揭 2026 SPY 隔夜 +14.2% vs 日間 -6.1%，SPX 7,431 須等常規時段放量守穩 7,391–7,428 先算真突破；AI 續守正 FCF MSFT / AVGO / 核電 NLR，新增 CW 光互連 COHR / LITE 觀察；嚴避 COIN 與 CAN、BTC 站穩 $51K 前嚴控槓桿；實物對沖停追白銀、聚焦 COT 100% 期銅與 96.1% 期金配淡英鎊 6B，油股煉油 VLO/XOM/FRO 續守 Watch！」",
+    "executive_summary": "今日係 2026 年 12 月 28 日星期一，聖誕長假正式結束，美歐港股市全面復市（英國 LSE 補假續休一日，加澳聽日復市），殺入全年最後四個交易日！整合五大最新信源（Step 1 09:05 HKT、Step 2 09:15 HKT、今日 12/28 X Trends 與 X News Driver、最新 12/21 CFTC COT 及滾動更新至 2027-01-04 之 8 項 Watchlist），用第一性原理剝走雜音，三大物理真相擺喺眼前：（一）特朗普「口鬧心放行」S. 6088 晶片法案——拒簽字但唔否決，令禁售輝達 Blackwell 輸華及強制晶片追蹤鐵定於 1 月 1 日自動生效，今朝早盤 NQ1! 跌 0.52%、SK 海力士就算提前量產 8 層 HBM4E 都反跌 1.78%、三星跌 1.47%；（二）UKMTO 證實荷姆茲 Khasab 外海再有油輪中彈（12 月第 16 宗）兼胡塞空襲利雅得，但期油反跌逾 1%（BRN1! $87.26、CL1! $80.00），揭穿實物流未斷兼美 LNG 緩衝；真正威脅係 WSJ 揭美企「加價習慣」鎖死 3.4% 核心 PCE 同 85% 一月加息定價，壓低金價 GC1! 至 $3,634.70（年內 -16.3%）；（三）比特幣（$49,221）挖礦難度降 5.94% 創 2009 年來首見全年負增長（-14.6% YTD）兼 425–447 日最長熊市，礦企本月狂沽 17,021 BTC 轉型 AI。「二階思維今夜復市記實四條紅線：大叔評分升至 -1 但 SKEW 逆飆至 152.37，SPX 7,431 頂住 7,430–7,465 趨勢線重壓，未放量收破 7,465 前寧做旁觀者唔追高、紅線死守 US10Y 5.10%（現 4.995%）同 HY 利差 4.0%（現 3.55%）；AI 核心守實正 FCF MSFT / ASIC AVGO / 核電 NLR / CW 雷射器 COHR·LITE，對 NVDA (今夜 Megaspeed 開庭) / MU / ASML 守 Watch；期銅 HG1!（COT 100% Align）今朝逆勢突破 20DMA ($5.5275) 領跑硬資產，黃金等 FOMC 紀要低吸、白銀唔加碼、淡英鎊 6B、嚴禁追空日圓 (BOJ 鷹派摘要 @ 161.96)；油股續守 Watch；今夜堅決迴避 COIN（$8,600 萬失血首盤）與 CAN（NDRC 草案），中港捉吳清匯金托市＋反內捲、避晶圓代工 (0981.HK)！」",
     "stories": [
       {
-        "badge": "HBM4E × CW 雷射器",
-        "cls": "p-pos",
-        "title": "拆局一：SK 海力士提前量產 HBM4E × CW 雷射器短缺 (COHR/LITE) × FactSet 2027 盈利過度集中警號",
-        "sum": "SK 海力士今晨搶先量產 8 層 32GB HBM4E（>16Gbps/pin），劍橋科技 15.2 億鎖 1 億當量 CW 雷射器；FactSet 警 2027 標普盈利半數靠 NVDA/MU 且 MU 2028/29 急煞 (+7%/-6%)。",
-        "fp": "今朝路透證實 <strong>SK 海力士（000660.KS ₩1,178,000）</strong> 提前啟動第七代 <strong>8 層 32GB HBM4E</strong> 量產（<code>&gt;16 Gbps/pin</code>、能效比 HBM4 提升逾 20%），總裁兼 CMO Justin Kim 表明搶先向全球大客交付認證樣品抗衡三星。與此同時，<strong>2026-12-27 X Trends</strong> 頭號焦點揭露 A 股 <strong>劍橋科技（603083.SS，收 ¥78.97 -7.08%）</strong> 重構 <strong>15.2 億元</strong>入股蘇州鼎芯 20% 綁定 2027 年 <strong>1 億標準當量 CW DFB 雷射器</strong>供應，證明 800G/1.6T 光模組雷射晶片將短缺至 2028 年後。但 <strong>MarketWatch / FactSet（John Butters）</strong> 同時警告：標普 2027 年 <strong>16.4%</strong> 盈利增速若抽走 <strong>NVDA（淨利估近 $4,000 億）</strong> 與 <strong>MU（估逾 $2,000 億）</strong> 即跌至 <strong>9.5%</strong>！",
-        "l2": "用<strong>二階思維</strong>睇穿 <strong>TD Cowen Joshua Buchalter</strong> 點明嘅關鍵——2027 年晶片訂單一早鎖死晒，機構依家定價緊嘅係 <strong>2028 年</strong>！SK 海力士搶先量產 HBM4E 加劇三星／海力士／美光份額肉搏，反而令市場更憂慮 MU 2028/29 盈利急凍（FactSet 估 <strong>+7% / -6%</strong>，高盛估 2028 記憶體報價跌 15%），所以 <strong>MU ($760.19)</strong> 必須收回 $765–$776 帶；聽日復市 <strong>NVDA ($141.83)</strong> 亦要迎 12/28 新加坡起訴 Megaspeed 開庭。反過嚟，具備物理產能瓶頸、毛利高達 62% 嘅 <strong>CW 雷射器（COHR $257.40 / LITE $632.33）</strong> 配搭 <strong>正 FCF 平台 MSFT ($466.63) × ASIC AVGO ($398.38) × 核電 NLR ($85.40)</strong>，先係 2027 最乾淨嘅 AI 倉位！"
-      },
-      {
-        "badge": "COIN $86M × 算力破 1 ZH/s",
+        "badge": "S. 6088 × HBM4E",
         "cls": "p-neg",
-        "title": "拆局二：Coinbase $8,600 萬失血大過上季營業利潤 × BTC 算力失守 1 ZH/s × 12/31 IRS 稅務倒數",
-        "sum": "The Block 核實 Coinbase 聖誕漏洞被盜 $8,600 萬（超上季 $6,170 萬營業利潤）兼爆 Solana 延遲，Hyperliquid 合約挫 ~5%；BTC 跌回 $49,190、算力破 1 ZH/s (-14%+)，McGlone 定 $32K。",
-        "fp": "<strong>The Block</strong> 橫跨 Ethereum、Base、Arbitrum 與 Optimism 四條鏈完成調查，將 Coinbase 聖誕日漏洞定性為財務級重擊：黑客用 43 個錢包同「重複提走餘額 99%」自動化腳本盜走 <strong>$8,140 萬 USDC＋$500 萬 cbBTC（約 $8,600 萬）</strong>，<strong>直接大過 Coinbase 上季 $6,170 萬營業利潤</strong>（9M26 仍淨虧 $3,490 萬）；雖有 Salus 聯同 Bybit 凍結 60.4 萬 USDC，但今朝再爆 Solana 轉賬延遲，<strong>Hyperliquid 上 COIN 週末永續合約已急挫約 5%</strong>（成交暴增 12 倍）。Chainalysis 統計 2026 全球加密被盜額已近 <strong>$90 億</strong>（超去年三倍）。連帶 <strong>BTC</strong> 回吐至 <strong>$49,190</strong>（差 $93 失守 $50K 日線收盤），<strong>CryptoQuant（Darkfost）</strong> 指全網算力自峰值跌逾 14% 失守 <strong>1 ZH/s</strong>。",
-        "l2": "二階思維切忌手痕撈底：<strong>COIN ($101.72)</strong> 呢單唔係公關小事而係實金虧損蓋過單季營業利潤，且黑客早喺 8 月已佈局測試，聽日機構開市極易重估其合規成本；同樣道理，<strong>Canaan (CAN $1.77)</strong> 聽日首日消化中國 NDRC 礦機全供應鏈淘汰草案，兩隻都係高危地雷！至於 <strong>BTC ($49,190)</strong>，全網算力跌穿 1 ZH/s 反映弱勢礦工關機出清（短期增賣幣套現壓力），撞正彭博 <strong>Mike McGlone</strong> 再釘 <strong>$32,000</strong>（少過 9 盎司黃金）同 <strong>12/31 美國 IRS 加密成本基準豁免到期</strong>，未放量企穩 <strong>$51,000</strong> 前絕對嚴控槓桿、切勿加倉。"
+        "title": "拆局一：S. 6088 自動成法 × Megaspeed 新加坡開庭 × 韓股 HBM4E「利好反跌」",
+        "sum": "特朗普拒簽但不否決 S. 6088（元旦自動成法封殺 Blackwell 輸華），早盤 NQ1! 跌 0.52%、SK 海力士量產 8 層 HBM4E 反跌 1.78%；今晚現金盤 NVDA 迎戰 Megaspeed 開庭，資金聚焦正 FCF 與光互連。",
+        "fp": "<strong>今日 12/28 X Trends（分數 5）</strong> 與 <strong>Reuters</strong> 證實，特朗普週日雖於 Truth Social 痛批獲參院全票、眾院 331–0 通過之 <strong>S. 6088《2026 出口管制現代化法案》</strong>並拒絕簽字，但由於不予否決，法案將於 <strong>2027/1/1 自動正式成為聯邦法律</strong>——鎖死輝達 Blackwell 輸華並強制植入晶片位置追蹤，<em>Axios</em> 更爆白宮發短訊警告共和黨議員指法案令中國攻台「無可避免」。<strong>Floodlines Research 創辦人 Anna Wu</strong> 直言此法案乃送給 AI 樂觀派「聖誕襪裡的一塊煤炭」。今朝早盤即現壓力：<strong>NQ1! 跌 0.52%（28,126.25）</strong>，連尋日剛宣布提前量產 8 層 32GB HBM4E 嘅 <strong>SK 海力士（000660.KS）都反跌 1.78%（₩1,157,000）</strong>、<strong>三星跌 1.47%</strong>。今晚美股現金盤 <strong>NVDA（$141.83）</strong> 仲要迎戰新加坡國家法院起訴前夥伴 <strong>Megaspeed International</strong> 兩項刑事控罪！",
+        "l2": "用<strong>二階思維</strong>同<strong>大叔美股筆記</strong>時間差框架拆穿市場反應：S. 6088 對 <strong>AI 晶片商（NVDA）係即時許可衝擊</strong>，對 <strong>晶片設備商（ASML $1,344.54）係幾個月後先出細則</strong>，但兩者短期都要過 1/1 成法後「北京商務部反制清單」呢關；而 <strong>12/28 X Trends／X News</strong> 同時指出 SK 海力士優先量產 <strong>8 層（而非 12 層）HBM4E</strong>，反映其實係晶圓良率與產能瓶頸嘅務實妥協，難怪韓股開盤「買預期賣事實」。加上軟銀 <strong>SB Energy</strong> 延後上市曝出高槓桿新雲（Neocloud）融資收緊，操作上核心倉死守 <strong>正 FCF 平台 MSFT（$466.63）× 客製化 ASIC AVGO（$398.38 衝 $400）× 核電 NLR（$85.40）× CW 雷射器 COHR（$257.40）/ LITE（$632.33）</strong>，對 <strong>NVDA / MU / ASML</strong> 守 <code>Watch</code>！"
       },
       {
-        "badge": "厄瓜多爾煉廠 × 工信反內捲",
+        "badge": "SKEW 152.37 × FOMC",
         "cls": "p-mix",
-        "title": "拆局三：厄瓜多爾 11 萬桶煉廠洪災不可抗力 × 荷姆茲觸雷羅生門 × 中國工信 2027「反內捲」政策底",
-        "sum": "12/27 X News Driver 鎖定 Petroecuador 不可抗力停擺 11 萬桶/日煉廠（撐 VLO）與 IRGC 荷姆茲觸雷（12/26 無新 UKMTO），油股續守 Watch；中國工信會議推光伏鋰電控產托底超賣 A 股。",
-        "fp": "<strong>2026-12-27 X News Driver</strong> 並列兩宗高分能源事件：（1）拉美 <strong>厄瓜多爾 Petroecuador</strong> 因 El Niño 暴雨洪災宣布不可抗力，無限期關停全國最大、日產 <strong>11 萬桶</strong> 嘅 <strong>Esmeraldas 煉油廠</strong>（總統 Noboa 頒布 90 天全國緊急狀態）；（2）中東 <strong>IRGC 海軍</strong> 宣稱荷姆茲海峽西部過去 48 小時有 4–5 艘船隻觸雷起火（通行量跌逾九成、中國籍散貨船 <em>FEI JING</em> 疑涉異常），但 <strong>英國 UKMTO 12/26 全日無發新官方警報</strong>，布油定格 <strong>$88.01（低於 20D $89.77）</strong>。中國政策面則釋出托底訊號：<strong>全國工信會議（12/25–26）</strong> 明確 2027 年推進「AI＋製造」、零碳算力、6G 及<strong>重手調控光伏／鋰電產能（反內捲）</strong>；<strong>北京「十五五」金融規劃</strong>押注全棧信創與量子／AI 金融；<strong>人行 Q4 例會</strong>警示債市非理性交易。",
-        "l2": "能源繼續用「實物斷流閘門」過濾雜音：厄瓜多爾 11 萬桶煉廠停擺主要推高拉美成品油進口同支撐美洲煉油裂解價差（<strong>VLO $365.52</strong> 逼近 50D $367.6），荷姆茲水雷一日無新 UKMTO 官方核實就未算實物流癱瘓，所以對 <strong>VLO / XOM ($160.16) / FRO ($51.32)</strong> 嚴守 <code>Watch</code>，等週一布油收復 <strong>$89.77–$92</strong> 再定奪；中港股市方面，<strong>CSI 300 (3,902.84) RSI 跌至 32.4 超賣</strong>後迎工信部反內捲，配合今朝 <strong>09:30 中國 11 月工業利潤</strong>（前 +16.0%）及 12/31 PMI (49.5) 驗證修復底，港股 (22,697) 續守 AI 應用＋高息金融、避晶圓製造 (0981.HK)，<strong>MP ($41.56 守 $37.5)</strong> 倒數 5 日迎 1/1 磁鐵禁令。"
+        "title": "拆局二：美企「加價成癮」× Warsh 治下 FOMC 紀要 × SKEW 152.37 考驗聖誕行情",
+        "sum": "WSJ 揭可口可樂、Netflix 養成加價習慣配 CME 85% 一月加息定價壓金價至 $3,634.70；大叔評分升至 -1 但 SKEW 逆飆 152.37、SPX 頂住 7,430–7,465 趨勢線，72 小時驗 $1,830 億美債標售與 FOMC 紀要。",
+        "fp": "週末 <em>WSJ</em> 揭露可口可樂（<strong>KO $94.07</strong> 年內 +34.7%）、Netflix（<strong>NFLX $65.59</strong>）等美企已經打破忌憚養成結構性「<strong>加價習慣</strong>」，配合 <strong>Ed Yardeni</strong> 警告 AI 硬體及電子零件漲價令「<strong>AI 短期具通膨效應</strong>」，鎖死 <strong>3.4% 核心 PCE</strong> 並推高 <strong>CME FedWatch 1 月再加息機率至 85%</strong>（2027 至少兩次）。結果 <strong>DXY 企穩 106.13（+8.0% YTD）</strong>、無息資產 <strong>期金 GC1! 跌至 $3,634.70（年內 -16.3% 創 2013 來最差）</strong>。市場正聚焦週三（<strong>12/31 03:00 HKT</strong>）新主席 <strong>Kevin Warsh</strong> 治下 12 月 FOMC 會議紀要（<strong>Manulife Matthew Miskin</strong> 指 Warsh 傾向讓委員充分辯論），以及 <strong>SPX（7,430.93）</strong> 能否逃脫自 1950 年來首見「連續四年聖誕行情落空」。",
+        "l2": "<strong>大叔美股筆記</strong>講得最到位：「<strong>反彈係真嘅，但反轉仲未確認</strong>！」SPX 收復 200D（7,391）令大叔評分由 -3 升至 <strong>-1</strong>，但聰明錢卻令衡量崩盤保護成本嘅 <strong>SKEW 指數由 147.39 逆勢飆到 152.37</strong>！再對照 <strong>TrendSpider</strong> 標出 <strong>SPX 7,430–7,465（10 月下降趨勢線 7,499）</strong>重壓、<strong>QQQ（$680.84）</strong> 仍壓於 <strong>200D（$688.55）</strong> 下方，以及 <strong>Kobeissi</strong>「隔夜 +14.2% vs 日間 -6.1%」派發慣性，<strong>今夜復市未放量收破 7,465 前寧做旁觀者絕不追高開，且堅決唔追處於 12/21 COT 100% 軟極端嘅 YM / RTY</strong>！未來 72 小時緊盯 <strong>$1,830 億美債標售（今晚 2Y/5Y、明晚 7Y）</strong> 與 FOMC 紀要，死守 <strong>US10Y 5.10%（現 4.995%）</strong> 同 <strong>HY 利差 4.0%（現 3.55%）</strong> 兩條否決線。"
       },
       {
-        "badge": "12/21 COT × 日間派發",
-        "cls": "p-info",
-        "title": "拆局四：最新 12/21 COT 籌碼大切換 × Kobeissi 日間派發異象 × FT 全球房價 2008 來最長跌浪",
-        "sum": "12/21 COT 顯示 ES 暴買 +100,679 手（77.8% Watch）、YM/RTY 同觸 100% 極端、白銀退極端 (44.4%) 令多頭聚焦銅 (100%) 與金 (96.1%) 配淡 6B；Kobeissi SPY 隔夜 +14.2% vs 日間 -6.1% 警防早盤高開低走。",
-        "fp": "今日拿到最新 <strong>2026-12-21 CFTC COT 週報</strong>（12/23 發佈，較昨日 12/16 全面刷新），透露四大明確籌碼切換：（1）<strong>ES 商業大戶單週暴買 +100,679 手（跳升至 77.8% Watch）</strong>；（2）<strong>道指 YM 與羅素 RTY 雙雙衝上 100.0% 軟極端</strong>；（3）<strong>白銀 SI 由 100% 急降至 44.4% 退出極端（No New Risk）</strong>，商業極端多頭許可收斂至 <strong>期銅（HG1! $5.5135，100% Align）</strong> 與 <strong>期金（GC1! $3,646.70，96.1% MISALIGNED）</strong>；（4）<strong>英鎊 6B（1.2798，9.1% MISALIGNED）</strong> 續為唯一外匯空頭許可，<strong>澳元 6A（+17,696 手，56.2%）</strong> 列入觀察。微觀結構上，<strong>Kobeissi Letter</strong> 揭 2026 年 <strong>SPY 隔夜 +14.2% vs 日間 -6.1%</strong>（10 月起日間拋壓加劇），<strong>FT</strong> 則指全球實質房價陷入 <strong>2008 來最長跌浪</strong>（中國較 2021 低 26%）、KPMG 全球急救澳洲分部。",
-        "l2": "將 12/21 COT 同 Kobeissi 異象擺埋一齊，結論極度清晰：雖然商業大戶趁回調大買 ES 托住大盤底氣，但 10 月以嚟常規交易時段機構逢高派發（對沖基金 AI 晶片敞口亦已腰斬）兼 QQQ ($680.84) 仲壓於 200D ($688.55) 下，<strong>聽日復市絕唔好追早盤跳空，必須等日間常規時段放量守穩 SPX 7,391–7,428</strong>！道指 (50,539) 與羅素雙觸 100% 極端更加切忌追高，<strong>USD/JPY 161.91 嚴禁追空日圓</strong>；實物配置立即停追白銀，集中火力守實 <strong>銅 HG (100%) ＋ 金 GC (96.1%) ＋ 淡英鎊 6B (9.1%)</strong>，避開高息壓抑之美房建 (XHB $95.82) 及長債 (TLT $79.67)。"
+        "badge": "工利 +4.9% × BOJ 鷹",
+        "cls": "p-mix",
+        "title": "拆局三：中港日宏觀三面鏡——中國工利 +4.9% 遇 576 億解禁、BOJ 摘要警弱日圓、香港 GDP 上調至 4.8%",
+        "sum": "中國 11 月工利驟降至 +4.9%（AI 電子倍增 vs 汽車 -28.5%）兼 A 股迎 575.9 億解禁，吳清推匯金托市；日本工產 +0.2% 失準但 BOJ 摘要猛警 161.96 弱日圓通膨；香港調升 GDP 至 4.8% 惟聖誕樓市 8 年最淡。",
+        "fp": "過去 24 小時亞太三地交出極度分裂嘅經濟體檢表：（1）<strong>中國 11 月工業企業利潤</strong>增速由 10 月 +20.1% 急煞至 <strong>+4.9% YoY</strong>（首 11 月累計 ¥7.45 兆 +14.8%），結構冰火兩重天——AI 帶動電腦電子製造飆逾 100%、高技術製造 +51.3%，但汽車製造業暴跌 <strong>-28.5%</strong>；A 股今日亦面臨 <strong>575.88 億元限售股解禁</strong>（國際復材佔 359 億）；（2）<strong>日本 11 月工業產出初值僅升 +0.2% MoM</strong> 遠遜預期（+1.2%–+1.6%）、零售按月跌 -0.9%，但 <strong>BOJ 12 月會議意見摘要</strong>措辭極鷹，明言弱日圓（<strong>USD/JPY 161.96</strong>）係國內通膨主因、「延遲加息風險相當高」（<strong>NI225 60,153 -0.15%</strong>）；（3）<strong>香港財政司司長陳茂波</strong>將 2026 年 GDP 預測上調至 <strong>4.8%</strong>（首 11 月 IPO 集資 4,100 億港元全球第二），但聖誕長周末一手新盤僅錄約 <strong>11 宗</strong>成交創 8 年最淡。",
+        "l2": "中港日三地必須分開定價：（1）A 股雖然面對工利放緩同 575.9 億解禁，但 <strong>CSI 300（3,902.84）RSI 已落至 32.4 超賣區</strong>，加上中證監主席 <strong>吳清</strong> 聯同人行與金監總局強化 <strong>中央匯金「類平准基金」托市</strong>，配合工信部 2027 光伏／鋰電反內捲，短期具備政策托底；港股（22,697）繼續<strong>守 AI 應用、高息金融（02800.HK / FXI）</strong>，堅決避開受 S. 6088 壓制之<strong>晶圓代工（0981.HK）與本地地產鏈</strong>；（2）日本在疲弱工產同鷹派 BOJ 之間拉扯，<strong>USD/JPY 161.96（RSI 64.8）</strong> 隨時觸發干預或加息預期升溫，<strong>嚴禁追空日圓</strong>，外匯空頭對沖交返俾 <strong>12/21 COT 唯一許可嘅英鎊 6B（1.2790，9.1%）</strong>！"
       },
       {
-        "badge": "7 日路線圖 × 新國會就職",
+        "badge": "期銅破 20D × BTC 首跌",
+        "cls": "p-pos",
+        "title": "拆局四：UKMTO 證實油輪中彈惟期油反跌 1% × 比特幣創 2009 來首年難度倒退 × 12/21 COT 期銅破 20DMA",
+        "sum": "UKMTO 證實 Khasab 油輪中彈 (12 月第 16 宗) 惟 BRN1! 反跌 1.09% 至 $87.26；12/21 COT 唯一「100% Align」期銅 HG1! 逆勢突破 20DMA ($5.5275)；BTC 難度首現全年負增長，今夜嚴避 COIN / CAN。",
+        "fp": "<strong>今日 12/28 X News Driver（分數 7）</strong> 與 <em>Dow Jones</em> 確認中東雙線火情——UKMTO 通報 Khasab 東北 18 海里油輪遭投射物擊中（12 月累計 16 艘、JMIC「嚴重」級別）及胡塞空襲利雅得致 2 死 24 傷，但今晨 <strong>BRN1! 反跌 1.09% 至 $87.26、CL1! 跌 1.15% 至 $80.00</strong>。商品方面，<strong>12/21 COT 週報</strong>最亮眼嘅<strong>期銅 HG1!（100.0% Align）今晨逆勢升 0.25% 至 $5.5275 正式企上 20DMA（$5.5126）</strong>。加密界則錄歷史性收縮：<em>The Block</em> 證實 <strong>BTC（$49,221）</strong> 挖礦難度降 5.94% 至 126.67T（<strong>-14.6% YTD</strong>），鐵定成為 <strong>2009 年誕生以來首次全年難度負增長</strong>，熊市達 <strong>425–447 日創紀錄</strong>；因幣價遠低摩通估算約 <strong>$86,000</strong> 成本，十大礦企 12/1–22 狂沽 <strong>17,021 BTC</strong>（產量 1.7 倍）轉型 AI。",
+        "l2": "實盤價格再一次證明「紀律比標題值錢」：荷姆茲油輪中彈油價照跌，因為船員安全無漏油、替代航線同美國 LNG「能源主導」頂住咗實流——唔見布油收復 <strong>$89.6–$92</strong>，對 <strong>XOM / VLO / FRO</strong> 嚴守 <code>Watch</code>；反觀<strong>期銅 HG1!（COT 100% Align）</strong>率先站上 20DMA 成為全場最靚實物多頭，靜待 12/31 及 1/4 中國 PMI 助攻；<strong>期金（GC1! $3,634.7，COT 96.1%）</strong> 趁 FOMC 紀要波動逢低分批吸、<strong>白銀（44.4%）</strong>繼續唔加碼！加密板塊方面，今晚美股復市係 <strong>COIN（$101.72）</strong> 首度正面承受 $8,600 萬失血（大過上季營業利潤）、<strong>CAN（$1.77）</strong> 首日消化 NDRC 礦機草案，再撞 <strong>12/31 IRS 加密成本基準豁免到期</strong>，兩者堅決迴避、BTC 企穩 <strong>$51,000</strong> 前禁加槓桿！"
+      },
+      {
+        "badge": "7 日路線圖 × 2027 首盤",
         "cls": "p-info",
-        "title": "拆局五：未來 7 日（2026-12-27 至 2027-01-03）跨年路線圖：工利、復市審案、FOMC 紀要、元旦新制與第 120 屆新國會就職",
-        "sum": "Watchlist 嚴格剔除 12/26 並新增 Day 7 (2027/1/3 美國第 120 屆新國會憲法就職日) 合共 8 項活躍：12/27 盯工利與期貨復市；12/28–31 過 Megaspeed、美債拍賣、FOMC 紀要與中國 PMI；1/1–3 迎元旦新制與府會分治。",
-        "fp": "由今日（12/27）滾動覆蓋至 <strong>2027-01-03</strong>，帳本嚴格只剔除已過期之 12/26 條目、100% 保留全部 7 項未到期紀錄並新增 Day 7（2027/01/03）合共 <strong>8 項活躍催化</strong>：<strong>Day 0–1（12/27–28 工利與復市大考）</strong>今日 09:30 <strong>中國 11 月工業利潤</strong>（前 +16.0%）＋晚間 23/5 期貨復市首驗油金；明日 <strong>12/28 歐美港全面復市（英國 LSE 補假續休）</strong>，07:50 日本 METI 零售 (+2.4%)／工產 (+1.2%)、韓股定價 <strong>SK 海力士 HBM4E</strong>、<strong>新加坡起訴 Megaspeed</strong>、COIN/CAN 首日重估、21:30 美商品貿易逆差 (-$148.0B) 及 12/29 02:00 <strong>2Y/5Y 美債拍賣</strong>驗收 SPX 7,428。<strong>Day 2–3（12/29–30 房價、7Y 債與 FOMC 紀要）</strong>12/29 加澳復市，22:00 Case-Shiller (+2.4%)、23:00 諮商會信心及 <strong>7Y 最後美債標售</strong>；12/30 芝加哥 PMI (55.9)、EIA 庫存及 <strong>12/31 03:00 FOMC 會議紀要</strong>驗 US10Y <strong>5.10%</strong> 紅線。",
-        "l2": "跨年制度交接重心直指除夕至 1 月 3 日：<strong>Day 4–5（12/31–1/1 除夕中國 PMI × 元旦三大新制）</strong>12/31 09:30 <strong>中國官方製造業 PMI (49.5)</strong>、12:00 港股半日、21:30 美初領 (190K) 與 <strong>IRS 加密成本基準豁免到期</strong>；1/1 全球休市但 <strong>五角大樓稀土磁鐵禁令生效 (MP $41.56)</strong>、<strong>S. 6088 簽署期限滿</strong> 與 <strong>美加密稅務新制</strong> 同步上路；<strong>Day 6–7（1/2–1/3 [新增] 第 120 屆新國會憲法就職）</strong>1/2 盯 OPEC+ Q1 減產與油流，壓軸 <strong>Day 7（2027-01-03 美東 12:00 / 香港 1/4 01:00）美國第 120 屆新國會正式宣誓就職</strong>，民主黨憑 2026 中期選舉同時掌控眾院（約 260 席）與參院多數開啟「府會分治」新局（緊盯眾院議長選舉、財政赤字表態及關稅／AI 晶片聽證），緊接 <strong>1/4 09:45 中國 RatingDog PMI (51.3)</strong> 與 <strong>1/5 聖誕行情收尾／美國 IOR 實控人審查新規／CES 2027</strong>！"
+        "title": "拆局五：未來 7 日（2026-12-28 至 2027-01-04）跨年作戰路線圖：封關債標、Warsh 紀要、元旦新制、第 120 屆新國會與 2027 首盤",
+        "sum": "Watchlist 嚴格剔除 12/27 並新增 Day 7 (2027-01-04 環球開年首個完整交易日 × 中日製造業 PMI) 合共 8 項活躍：12/28–31 過 Megaspeed、$1,830 億債標、Warsh 紀要與中國 PMI；1/1–4 迎三大新制、新國會與開年首盤。",
+        "fp": "由今日（12/28）滾動覆蓋至 <strong>今日新增 Day 7（2027-01-04）</strong>，帳本嚴格只剔除 12/27 過期條目、100% 保留全部 7 項未到期催化並原地刷新合共 <strong>8 項活躍</strong>：<strong>Day 0–1（12/28–29 復市審案 × $1,830 億美債標售 × 房價）</strong>今日全面定價 S. 6088、日本工產 (+0.2%) 與 BOJ 摘要、中國工利 (+4.9%)、<strong>新加坡起訴 Megaspeed（NVDA）</strong>、COIN/CAN 首盤，晚間 <strong>21:30 美商品貿易逆差 (-$148.0B)</strong>、23:30 達拉斯製造業 (6.8) 及 <strong>12/29 02:00 2Y/5Y 美債拍賣</strong>；明日加澳復市，22:00 <strong>Case-Shiller 房價 (+2.4%)</strong>、23:00 諮商會信心及 <strong>12/30 02:00 2026 壓軸 7Y 美債標售</strong>。<strong>Day 2–3（12/30–31 Warsh FOMC 紀要 × 除夕中國 PMI）</strong>12/30 芝加哥 PMI (55.9)、EIA 庫存與 <strong>12/31 03:00 HKT FOMC 會議紀要</strong>驗 <strong>US10Y 5.10%</strong> 紅線；12/31 09:30 <strong>中國官方製造業 PMI（高重共識 49.5）</strong>、12:00 港股半日收、21:30 美初領 (190K) 與 <strong>IRS 加密成本基準豁免到期</strong>。",
+        "l2": "跨年制度交接由元旦直指 2027 開年首個完整交易日：<strong>Day 4–5（2027/01/01–02 元旦三大硬性新制 × OPEC+）</strong>1/1 全球休市但 <strong>五角大樓稀土磁鐵禁令（MP $41.56）</strong>、<strong>S. 6088 自動成法（盯北京反制清單）</strong> 與 <strong>IRS 加密新稅制</strong> 同步生效；1/2 監察 OPEC+ 2027 Q1 減產紀律與海灣油流；<strong>Day 6–7（2027/01/03–04 [新增] 第 120 屆民主黨掌權新國會 × 2027 首盤）</strong>1/3 美東 12:00（香港 1/4 01:00）<strong>美國第 120 屆新國會正式宣誓就職</strong>（民主黨同時掌參眾兩院開啟府會分治，緊盯議長選舉與財政／關稅表態）；壓軸 <strong>新增 Day 7（2027-01-04 週一）2027 環球開年首個完整交易日</strong>——08:30 <strong>日本 S&P Global PMI</strong>（東京大發會開市）、09:45 <strong>中國 RatingDog 製造業 PMI（高重共識 51.3）</strong>、17:30 <strong>歐元區 Sentix 信心（1.0 vs 0.7）</strong>、22:30 美股開年首盤首度定價 S. 6088／稀土禁令／新國會開局，並倒數 <strong>1/5 順延美國 ISM 製造業 PMI、聖誕行情收官、IOR 新規及 CES 2027</strong>！"
       }
     ]
   },
   "neon_research": [
     {
       "priority": "P1 最高優先",
-      "title": "SK 海力士 HBM4E 量產 × CW 雷射器硬短缺 (COHR/LITE) vs FactSet 2027 盈利半數靠 NVDA/MU 及 2028 週期考驗",
-      "why": "HBM4E 量產推升記憶體競爭，同時 CW 雷射器缺貨至 2028+ 成新瓶頸；深度定量對比正 FCF 平台、光互連與記憶體在 2028 盈利拐點下的風險回報。",
-      "tickers": "MSFT, AVGO, COHR, LITE, NVDA, MU, 000660.KS",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：12 月 27 日今晨路透證實 SK 海力士 (000660.KS) 提前量產第七代 8 層 32GB HBM4E (>16 Gbps/pin、能效較 HBM4 提升 >20%) 抗衡三星；同時 12/27 X Trends 揭露劍橋科技 (603083.SS) 砸 15.2 億元鎖定 2027 年 1 億當量 CW DFB 雷射器，凸顯 800G/1.6T 光模組雷射晶片將短缺至 2028 年後 (COHR $257.40 / LITE $632.33)。但 MarketWatch / FactSet (John Butters) 警告 2027 年標普 500 EPS +16.4% 若剔除 NVDA 與 MU 即跌至 +9.5%，且市場預估 MU 2028/2029 盈利急煞至 +7% / -6%（TD Cowen 指市場焦點已轉向 2028）。\n\n請幫我深度剖析：\n1. 拆解 SK 海力士 HBM4E 量產對 MU ($760.19) 與三星 2027–2028 定價權的二階擠壓，並列出 MU 收復 $765–$776 還是續受壓的定量指標。\n2. 對比 800G/1.6T CW 雷射器供應鏈 (COHR / LITE) 與正 FCF 平台 (MSFT $466.63 / AVGO $398.38 / 核電 NLR $85.40) 在 2027–2028 資本開支增速放緩情境下的防禦力與配置權重。"
+      "title": "S. 6088 元旦自動生效 × 新加坡起訴 Megaspeed × 韓股 HBM4E「利好反跌」：2027 半導體與 AI 物理瓶頸重排",
+      "why": "特朗普拒簽但不否決 S. 6088 令對華 Blackwell 禁令 1/1 成法，配合今日 Megaspeed 開庭與韓股對 8 層 HBM4E 負面定價，深度定量重估正 FCF 平台、CW 雷射器與晶片股風險回報。",
+      "tickers": "MSFT, AVGO, COHR, LITE, NLR, NVDA, MU, ASML, 000660.KS",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：特朗普週日炮轟國會全票通過之 S. 6088《2026 出口管制現代化法案》並拒簽，卻不予否決任其於 2027/1/1 自動成法（封殺輝達 Blackwell 輸華及強制晶片追蹤；Axios 爆白宮發短訊指法案恐令中國攻台無可避免；北京誓言堅決反制）。大叔美股筆記拆解法案對 AI 晶片商（NVDA $141.83，今晚更迎新加坡起訴前夥伴 Megaspeed）係即時許可衝擊、對設備商（ASML $1,344.54）滯後數月。與此同時，今晨韓股對 SK 海力士提前量產 8 層 32GB HBM4E 竟然「利好反跌」（000660.KS -1.78%、三星 -1.47%），X Trends 指優先 8 層反映晶圓良率瓶頸，且 SB Energy 延後上市曝出新雲融資收緊。\n\n請幫我深度剖析：\n1. 量化評估 S. 6088 自動成法與 Megaspeed 刑事訴訟對 NVDA 與 ASML 2027–2028 營收／估值折讓，以及北京元旦假期最可能採取嘅反制工具（稀土／光電原料／審查）。\n2. 對比正 FCF 平台（MSFT $466.63）、ASIC（AVGO $398.38）、核電（NLR $85.40）及 CW 雷射器（COHR $257.40 / LITE $632.33）相對記憶體（MU $760.19 / 000660.KS）喺 2027 Q1 嘅超額收益與配置比例。"
     },
     {
       "priority": "P1 最高優先",
-      "title": "Coinbase $8,600 萬被盜超單季營業利潤（Solana 延遲）× BTC 算力失守 1 ZH/s、McGlone $32K 與 12/31 IRS 稅改",
-      "why": "The Block 核實 Coinbase 聖誕漏洞損失超越上季營業利潤，Hyperliquid 合約已先挫 ~5%；同步拆解 BTC 算力驟降 >14% 與 12/31 IRS 到期後的跨年流動性防線。",
-      "tickers": "COIN, CAN, BTC-USD, ETH-USD, MSTR",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：The Block 跨四條公鏈調查證實 Coinbase (COIN $101.72) 聖誕日漏洞遭 43 個錢包以 99% 自動化腳本盜走 $8,600 萬（$8,140 萬 USDC＋$500 萬 cbBTC），一舉超越 Coinbase 上季 $6,170 萬營業利潤（9M26 仍淨虧 $3,490 萬），今晨再爆 Solana 轉賬延遲，Hyperliquid 上 COIN 週末永續合約已先跌約 5%（成交暴增 12 倍至 $3,000 萬）。同日 BTC 跌回 $49,190，CryptoQuant (Darkfost) 指全網算力自峰值挫 >14% 失守 1 ZH/s，彭博 Mike McGlone 再釘公允價 $32,000（少於 9 盎司黃金），而 12/31 美國 IRS 加密成本基準豁免到期及 NDRC 礦機全供應鏈草案（CAN $1.77）亦迫在眉睫。\n\n請幫我深度量化拆解：\n1. 評估 COIN 週一復市面對財報級失血、Solana 運維瑕疵與合規成本重估的下跌空間，以及 CAN 在 NDRC 草案下的替代／出海彈性。\n2. 結合 BTC 算力出清 (<1 ZH/s)、12/31 IRS 稅務調倉與 20DMA ($47.1K) / $51K 技術位，推演元旦前後是「算力出清築底」還是再探 $42.5K 首底的機率分布。"
+      "title": "WSJ 美企「加價習慣」× Warsh 治下 FOMC 紀要 × SKEW 152.37 與 $1,830 億美債標售：SPX 7,465 趨勢線破位戰",
+      "why": "美企加價習慣鞏固 3.4% 核心 PCE 與 85% 一月加息定價，同時 SPX 緊貼 7,430–7,465 趨勢線、SKEW 飆至 152.37；推演未來 72 小時美債標售與 FOMC 紀要下的跨資產防禦線。",
+      "tickers": "SPY, QQQ, DJIA, IWM, TLT, DXY, KO, NFLX",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：WSJ 揭露可口可樂 (KO)、Netflix (NFLX) 等美企養成「加價習慣」，配合 Ed Yardeni 指 AI 零件漲價短期推高通膨，令 11 月核心 PCE 卡於 3.4% 且 CME FedWatch 押注 1 月加息機率高達 85%（週三 12/31 03:00 HKT 將公佈新主席 Kevin Warsh 治下首份加息後 FOMC 紀要）。技術與籌碼上，大叔美股筆記將趨勢評分由 -3 升至 -1，但 SKEW 指數逆勢飆升至 152.37 揭露大資金瘋買尾端保險，TrendSpider 標出 SPX (7,430.93) 受壓於 7,430–7,465 下降趨勢線且 QQQ ($680.84) 仍低於 200D ($688.55)，12/21 COT 更見 YM 與 RTY 雙雙觸 100% 軟極端。\n\n請幫我深度推演：\n1. 拆解 12/28 2Y/5Y 與 12/29 7Y 合計 $1,830 億美債標售（US10Y 現報 4.995%）及 Warsh FOMC 紀要的三種鷹鴿劇本，以及觸發 US10Y 5.10% / HY 利差 4.0% 否決線的條件。\n2. 設計一套針對「SPX 破 7,465 確認聖誕行情」vs「假突破跌穿 7,391–7,365」嘅期權對沖與 YM/RTY 100% 極端避險規則。"
     },
     {
       "priority": "P1 最高優先",
-      "title": "Kobeissi SPY「隔夜 +14.2% vs 日間 -6.1%」× 12/21 COT ES +10 萬手 vs YM/RTY 100% 極端：12/28 復市與美債標售戰術",
-      "why": "商業大戶大買 ES 卻撞上 2026 極端日間派發結構與 YM/RTY 100% 軟極端；制定 12/28 復市放量驗 SPX 7,428、Megaspeed 開庭與 2Y/5Y/7Y 拍賣＋FOMC 紀要實戰護欄。",
-      "tickers": "SPY, QQQ, DJIA, IWM, TLT, NVDA",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：Kobeissi Letter 揭露 2026 年 SPY 隔夜累計回報 +14.2%，但常規日間交易反虧 -6.1%（10 月起日間派發急擴，且對沖基金已將 AI 晶片敞口腰斬）。不過最新 12/21 CFTC COT 卻顯示 ES 商業淨倉單週狂掃 +100,679 手跳升至 77.8% (Watch)，同時道指 YM 與羅素 RTY 雙雙觸及 100.0% 軟極端。明日 (12/28) 歐美港全面復市即迎新加坡起訴 Megaspeed（驗 NVDA $141.83）、2Y/5Y 美債拍賣，緊接 12/29 7Y 標售與 12/31 03:00 FOMC 會議紀要。\n\n請幫我深度推演：\n1. 為何出現「COT ES 商業大買 vs SPY 日間派發」的微觀背離？設計明日 12/28 美股常規時段驗證 SPX 7,391–7,428 與 QQQ 200D ($688.6) 突破成色的量價與廣度規則。\n2. 針對 YM/RTY 100% 極端與 US10Y (5.028% vs 5.10% 紅線)，制定 12/28–31 美債拍賣及 FOMC 紀要前後的股債跨資產對沖方案。"
+      "title": "BTC 創 2009 來首次全年難度負增長 (425 日熊市) × 礦企月拋 17,021 枚 × 今夜 COIN $8,600 萬失血與 CAN 首盤",
+      "why": "比特幣難度年內 -14.6% 創創世以來首跌且礦企加速拋幣轉型 AI，撞正 12/31 IRS 豁免到期與今夜 COIN / CAN 首日現金盤壓力測試，需量化評估築底或二次下探路徑。",
+      "tickers": "COIN, CAN, BTC-USD, ETH-USD, MARA, RIOT, MSTR",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：The Block 確認比特幣挖礦難度昨日再降 5.94% 至 126.67T（全年 -14.6%，近 7 日算力 859 EH/s），鐵定成為 2009 年誕生以來首次全年難度負增長，CryptoQuant Darkfost 亦指出本輪熊市達 425–447 日創歷史最長。由於 BTC ($49,221) 遠低於摩通估算 ~$86,000 挖礦成本，十大礦企 12/1–22 狂沽 17,021 BTC（產量 1.7 倍）並把電力轉型 AI 數據中心（CoinShares 料年底 70% 營收來自 AI）。今晚美股現金盤更首度定價 COIN ($101.72) $8,600 萬聖誕失血（超上季營業利潤 $6,170 萬）及 CAN ($1.77) 消化中國 NDRC 礦機草案，緊接 12/31 IRS 成本基準豁免到期。\n\n請幫我深度量化分析：\n1. 評估礦企 AI 轉型對 2027 BTC 算力出清與拋壓緩解的時間差，並對比 Arthur Hayes（Oracle/軟銀危機論）與 Eric Balchunas（ETF 緩衝論）對 2027 Q1 走勢之含義。\n2. 量化估算 COIN 今晚面對合規與安全重估之下行風險區間，以及 BTC 20DMA ($47.2K) / $51K 技術關口在 12/31 稅制切換前後的攻防策略。"
     },
     {
       "priority": "P1 最高優先",
-      "title": "最新 12/21 COT 洗牌（停追白銀、聚焦銅金多頭＋淡英鎊 6B）× 雙線能源 Watch（厄瓜多爾煉廠停擺＋荷姆茲觸雷）",
-      "why": "12/21 COT 白銀降至 44.4% 退出極端，硬金屬多頭收斂至銅 (100% Align) 與金 (96.1%)；同步評估厄瓜多爾 Esmeraldas 煉廠停產與荷姆茲觸雷對週一油市溢價的真實影響。",
-      "tickers": "HG1!, GC1!, SI1!, 6B, VLO, XOM, FRO",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：最新 2026-12-21 CFTC COT 週報（12/23 發佈）出現重大籌碼切換：白銀 SI 由 100% 急降至 44.4% 退出極端 (No New Risk)，硬金屬商業極端多頭許可集中至期銅 HG (100.0% Align) 與期金 GC (96.1% MISALIGNED)；外匯維持英鎊 6B (9.1% MISALIGNED) 唯一空頭許可，澳元 6A (+17,696 手, 56.2%) 列觀察。能源方面，12/27 X News Driver 核實厄瓜多爾 Petroecuador 因 El Niño 洪災宣不可抗力無限期停擺 11 萬桶/日 Esmeraldas 煉油廠，及 IRGC 稱荷姆茲西部有 4–5 艘油輪觸雷起火（惟 12/26 無新 UKMTO 官方警報；布油現貨 $88.01）。\n\n請幫我深度剖析：\n1. 解讀白銀 COT 商業多頭撤出極端背後的實體／投機換手訊號，並設計期銅 ($5.5135) 與期金 ($3,646.7) 配合淡英鎊 6B (1.2798) 的風險平價比例。\n2. 區分厄瓜多爾煉油廠停產對美洲煉油裂解價差 (VLO $365.52) 與全球原油 (XOM/FRO) 的傳導差異，列出週一布油突破 20D ($89.77) 與 $92 的升級或失效閘門。"
+      "title": "12/21 COT 期銅破 20DMA ($5.528) × 期金受壓 85% 加息定價 × 荷姆茲中彈油反跌 1% × BOJ 摘要警 161.96 弱日圓",
+      "why": "Khasab 油輪中彈與胡塞襲利雅得令期油反跌 1%，證明實物大脈猶在；相反 12/21 COT 唯一 100% Align 期銅 HG1! 逆勢站上 20DMA，BOJ 摘要則令 USD/JPY 161.96 進入高危干預區。",
+      "tickers": "HG1!, GC1!, SI1!, 6B, USD/JPY, BRN1!, XOM, VLO, FRO",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：12/28 X News Driver 確認 UKMTO 昨日通報荷姆茲 Khasab 東北 18 海里油輪遭投射物擊中（12 月第 16 宗）兼胡塞空襲利雅得致 2 死 24 傷，但今晨 BRN1! 反跌 1.09% 至 $87.26、CL1! 跌 1.15% 至 $80.00（美財長 Scott Bessent 強調美國 LNG「能源主導」）。同時 12/21 COT 實盤發威：全場唯一「100% 極端＋Align」期銅 HG1! 今晨逆勢升 0.25% 至 $5.5275 突破 20DMA ($5.513)；期金 GC1! (96.1%) 受 85% 一月加息定價壓至 $3,634.70 (-16.3% YTD)；白銀 (44.4%) 退極端；英鎊 6B (9.1%) 唯一外匯空頭許可，而日本工產 +0.2% 失準撞正 BOJ 12 月意見摘要猛警弱日圓 (161.96) 通膨風險。\n\n請幫我深度剖析：\n1. 解讀期銅突破 20DMA 配合 12/31 中國 PMI (49.5) 與 1/4 RatingDog PMI (51.3) 的共振條件，以及黃金在 FOMC 紀要前後的逢低分批建倉區間。\n2. 評估 BOJ 鷹派摘要下 USD/JPY 162–165 干預／2027 加息至 1.75% 的不對稱風險，並重檢期油跌破 $87 後對 XOM/VLO/FRO 維持 Watch 嘅觸發門檻。"
     },
     {
-      "priority": "P2 政策與新國會",
-      "title": "中國工信 2027「AI＋製造」及光伏鋰電反內捲 × 11 月工利／PMI／1/1 稀土禁令 × 1/3 第 120 屆新國會就職",
-      "why": "中國 A 股超賣 (CSI 300 RSI 32.4) 迎工信政策組合拳與 11 月工利窗口，緊接元旦 1/1 五角大樓稀土磁鐵禁令與 Day 7 (1/3) 美國第 120 屆新國會民主黨接掌兩院開啟府會分治。",
-      "tickers": "FXI, 02800.HK, 000300.SS, MP, USAR, SPY, TLT",
-      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：面對美國 S. 6088 晶片管制施壓（中國商務部續斥必將堅決反制）與 A 股創一個月低 (CSI 300 RSI 32.4)，中國全國工信會議 (12/25–26) 定調 2027「AI＋製造」、零碳算力、6G 及重手調控光伏／鋰電產能（反內捲），同日北京印發「十五五」金融規劃挺全棧信創、人行 Q4 例會警債市非理性交易，市場緊盯 12/27 09:30 11 月工業利潤（前 1–10 月 +16.0%）及 12/31 官方 PMI (49.5)。緊接 2027/1/1 五角大樓中國稀土磁鐵禁令生效 (MP $41.56 守 $37.5)，以及新增 Day 7 (2027/1/3) 美國第 120 屆新國會憲法宣誓就職（民主黨同時掌控參眾兩院開啟府會分治）。\n\n請幫我深度推演：\n1. 評估工信部光伏／鋰電反內捲與「十五五」信創政策對港A股超賣修復的持續力，以及 11 月工利與 12/31 PMI 兩大關口的強弱情境。\n2. 分析 1/1 稀土磁鐵禁令與 1/3 第 120 屆新國會府會分治（眾院議長選舉、財政赤字／關稅／科技聽證）對 2027 Q1 美債息 (5.03%)、MP 與中港科技板塊之博弈路徑。"
+      "priority": "P2 中港與 2027 開局",
+      "title": "中國工利 +4.9% (電子倍增 vs 車 -28.5%) × 吳清匯金托市抗 576 億解禁 × 1/1 稀土禁令、1/3 新國會與 1/4 開年首盤",
+      "why": "中國 11 月工利急降遇 A 股 575.9 億解禁但獲吳清匯金與反內捲托底，緊接 12/31 PMI、1/1 稀土禁令與 S. 6088 落地、1/3 第 120 屆民主黨新國會就職及 1/4 開年首盤。",
+      "tickers": "FXI, 02800.HK, 000300.SS, MP, USAR, EWJ, SPY, TLT",
+      "prompt": "請用 Gemini (Neon / 最高推理模型) 進行深度延伸研究並以地道繁體廣東話輸出報告：過去 24 小時中國 11 月工業利潤按年驟降至 +4.9%（前值 +20.1%；電腦電子飆 >100%、高技術 +51.3%，但汽車 -28.5%），疊加今日 A 股 575.88 億元限售股解禁；然而 CSI 300 (RSI 32.4) 超賣兼中證監主席吳清聯同人行、金監總局強化中央匯金「類平准基金」托市，香港財政司長陳茂波亦上調 2026 GDP 至 4.8%（惟聖誕新盤僅 11 宗創 8 年最淡）。未來一週緊接 12/31 中國官方 PMI (49.5)、1/1 五角大樓稀土磁鐵禁令 (MP $41.56) 與 S. 6088 自動成法、1/3 第 120 屆民主黨掌參眾兩院新國會就職，及 1/4 2027 開年首個完整交易日（日本 PMI + 中國 RatingDog PMI 51.3）。\n\n請幫我深度推演：\n1. 評估「匯金托底＋工信反內捲＋AI 電子高增長」能否抵銷 575.9 億解禁與汽車／內需疲弱，並在 12/31 及 1/4 雙 PMI 篩選中港高勝率板塊。\n2. 推演 1/1 稀土磁鐵禁令、S. 6088 落地與 1/3 第 120 屆新國會「府會分治」開局對 2027 首週 MP、中美科技鏈與長債息率嘅定價衝擊。"
     }
   ],
   "cot": {
     "as_of": "2026-12-21",
     "released": "2026-12-23",
-    "age_days": 5,
+    "age_days": 7,
     "regime": "mixed",
-    "reason": "Hard markets show extremes in GC (high) and HG (high) against down/side metals trends, 6B (low) against up GBP, with mid-range elsewhere. Released Wed 23 Dec 2026 (5-day lag as of 12/27): HG Copper 100.0% Align & GC Gold 96.1% MISALIGNED allow longs; SI Silver dropped out of extremes to 44.4% (no new risk); GBP 6B holds 9.1% MISALIGNED short permission; ES (+100,679 WoW, 77.8%) & 6A (+17,696 WoW, 56.2%) on Watch; YM & RTY hit 100.0% soft extremes.",
+    "reason": "Hard markets show extremes in GC (high) and HG (high) against down/side metals trends, 6B (low) against up GBP, with mid-range elsewhere. Released Wed 23 Dec 2026 (7-day lag as of 12/28; no new 12/28 file yet): HG Copper 100.0% Align (just broke 20DMA $5.513) & GC Gold 96.1% MISALIGNED allow longs; SI Silver dropped out of extremes to 44.4% (no new risk); GBP 6B holds 9.1% MISALIGNED short permission; ES (+100,679 WoW, 77.8%) & 6A (+17,696 WoW, 56.2%) on Watch; YM & RTY hit 100.0% soft extremes.",
     "allow_longs": [
       "GC",
       "HG"
@@ -574,37 +574,17 @@
   "watchlist": {
     "schema_version": "1.0",
     "ledger_id": "1CMHVW4pD4EgGiliXfkmKenbz836-cssZ",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "policy": "Rolling 7-day cumulative watchlist; remove only when event_date < run_date.",
     "items": [
       {
-        "id": "wl_2026-12-27_china_industrial_profits_japan_meti_eve",
-        "event_date": "2026-12-27",
-        "window_label": "Day 0 (12/27 Sun 今日週日復市前夜)",
-        "fire_hint_hkt": "09:30 HKT 窗口 (中國統計局 11 月規模以上工業企業利潤；前 1–10 月累計 +16.0%) / 晚間 23/5 期貨復市首驗油金 / 12/28 07:50 HKT (日本 METI 11 月零售 +2.4% 與工業產出初值 +1.2%)",
-        "added_date": "2026-12-20",
-        "title": "週日復市前夜多重催化窗口：09:30 HKT 中國統計局 11 月規模以上工業企業利潤（承接 1–10 月 +16.0%、MIIT 2027「AI＋製造」及光伏鋰電控產會議、北京「十五五」金融規劃與人行 Q4 例會警示債市非理性交易）＋ 消化今晨 SK 海力士提前量產 8 層 32GB HBM4E（>16 Gbps/pin、能效 +20%+）、Cambridge Tech (603083.SS) 15.2 億鎖定 1 億當量 CW 雷射器、Coinbase $8,600 萬被盜（超上季營業利潤 $6,170 萬）兼 Solana 延遲、BTC 失守 $50K（$49,190）與算力跌穿 1 ZH/s ＋ 晚間 23/5 期貨復市首驗厄瓜多爾 Esmeraldas 煉油廠（11 萬桶/日）洪災不可抗力與伊朗 IRGC 荷姆茲觸雷聲稱 ＋ 緊接 12/28 07:50 日本 METI 零售 (+2.4%) 與工產 (+1.2%)",
-        "confirmation_invalidation": "【確認】中國工業利潤維持雙位數韌性、期貨開盤油價未暴衝破 $92 且 BTC 穩守 20DMA ($47.1K) 上方，配日本工產反彈撐亞太週一平穩復市。【失效】中國工利急劇惡化、荷姆茲突爆新 UKMTO 實流斷裂推布油破 $92–$95，或加密負面情緒外溢衝擊週一科技股開盤。",
-        "tickers": [
-          "02800.HK",
-          "000300.SS",
-          "FXI",
-          "EWJ",
-          "HG1!",
-          "UKOIL",
-          "COIN",
-          "BTC-USD",
-          "000660.KS"
-        ]
-      },
-      {
         "id": "wl_2026-12-28_post_xmas_reopen_us_trade_dallas_2y5y",
         "event_date": "2026-12-28",
-        "window_label": "Day 1 (12/28 Mon 歐美港復市；英倫敦 LSE 補假續休)",
-        "fire_hint_hkt": "07:50 HKT (日本 METI 零售 +2.4% 與工產 +1.2%) / 韓股開盤定價 SK 海力士 HBM4E / 新加坡起訴 Megaspeed / 15:00 HKT (英 Nationwide 房價 +0.2% YoY；LSE 休市) / 21:30 HKT (美 11 月商品貿易逆差 -$148.0B 與庫存) / 23:30 HKT (達拉斯製造業 6.8) / 12/29 02:00 HKT (美 2Y & 5Y 國債拍賣)",
+        "window_label": "Day 0 (12/28 Mon 今日歐美港全面復市；英倫敦 LSE 補假續休)",
+        "fire_hint_hkt": "07:50 HKT [已公佈] 日本 METI 11 月工產 +0.2% MoM (遜預期) / 零售 +2.2% YoY & BOJ 12 月摘要警弱日圓 / 韓股開盤定價 S. 6088 與 HBM4E (000660.KS -1.78%) / 新加坡起訴 Megaspeed / 15:00 HKT (英 Nationwide 房價 +0.2% YoY；LSE 休市) / 21:30 HKT (美 11 月商品貿易逆差 -$148.0B 與批發庫存) / 23:30 HKT (達拉斯製造業 6.8) / 12/29 02:00 HKT (美 2Y & 5Y 國債拍賣)",
         "added_date": "2026-12-21",
-        "title": "聖誕假期後美歐港全面復市（英國 LSE 補假續休）兼 2026 最後四日揭幕：新加坡 12/28 正式起訴前輝達夥伴 Megaspeed（考驗 NVDA $141.83 與 SOX）＋ 首日現金市場定價 SK 海力士 HBM4E 量產（聯動 MU $760.19 / 000660.KS）、CW 雷射器瓶頸（COHR $257.4 / LITE $632.3）、Coinbase $8,600 萬被盜（COIN 週末合約挫 ~5%）、中國 NDRC 礦機草案（CAN $1.77）及厄瓜多爾煉廠不可抗力（VLO / XOM / FRO）＋ 21:30 HKT 美 11 月商品貿易逆差（-$148.0B vs -$149.5B）與批發庫存 ＋ 23:30 達拉斯製造業 ＋ 12/29 02:00 美國 2Y & 5Y 國債拍賣 ＋ 檢驗 Kobeissi「日間派發」魔咒下 SPX (7,430.93) 能否放量企穩 7,428 雙底線",
-        "confirmation_invalidation": "【確認】Megaspeed 未爆新連帶指控、美國貿易逆差收窄至 -$148.0B 以內且 2Y/5Y 美債拍賣順利壓息，助 SPX 放量穩守 7,428 上方確認聖誕老人行情。【失效】Megaspeed / HBM4E 競爭或 COIN 急挫引發科技與風險資產二次拋售，或 2Y/5Y 標售遇冷推高 10Y 破 5.10%，令 SPX 跌回 7,391 下方變多頭陷阱。",
+        "title": "聖誕假期後美歐港全面復市（英國 LSE 補假續休）兼 2026 最後四日揭幕：全市場首日現金盤定價特朗普週日「拒簽但不否決」S. 6088 令對華 AI 晶片禁令 1/1 自動生效（早盤 NQ1! -0.52%、SK 海力士 -1.78%、三星 -1.47%）＋ 新加坡國家法院起訴前輝達夥伴 Megaspeed（考驗 NVDA $141.83 與 SOX）＋ 首日定價 Coinbase $8,600 萬聖誕失血（COIN $101.72）、NDRC 礦機草案（CAN $1.77）與比特幣難度創 2009 來首次全年負增長（-14.6% YTD）＋ 消化中國 11 月工利急放緩至 +4.9%（A 股今日 575.9 億限售股解禁）、日本工產失準 (+0.2%) 配 BOJ 鷹派摘要及 UKMTO 荷姆茲 Khasab 油輪中彈但期油反跌 1%（BRN1! $87.26）＋ 21:30 美商品貿易逆差 (-$148.0B)、23:30 達拉斯製造業 (6.8) 與 12/29 02:00 美國 2Y & 5Y 國債拍賣（US10Y 暫報 4.995%）＋ 檢驗 SPX (7,430.93) 能否克服 Kobeissi 日間派發魔咒放量企穩 7,428",
+        "confirmation_invalidation": "【確認】Megaspeed 未爆新連帶指控、美國貿易逆差收窄至 -$148.0B 以內且 2Y/5Y 美債拍賣順利將 US10Y 壓回 5.00% 下方，助 SPX 常規時段放量穩守 7,391–7,428 確認聖誕行情。【失效】S. 6088 恐慌／Megaspeed 或 COIN 急挫引發科技股二次拋售，或 2Y/5Y 標售遇冷推高 10Y 重破 5.10%，令 SPX 跌穿 7,391 變多頭陷阱。",
         "tickers": [
           "SPY",
           "QQQ",
@@ -621,7 +601,7 @@
       {
         "id": "wl_2026-12-29_case_shiller_7y_auction_yearend_rebal",
         "event_date": "2026-12-29",
-        "window_label": "Day 2 (12/29 Tue；加澳 TSX/ASX 復市)",
+        "window_label": "Day 1 (12/29 Tue；加澳 TSX/ASX 復市)",
         "fire_hint_hkt": "22:00 HKT (美 10 月 S&P/Case-Shiller 20 城房價 +0.1% MoM / +2.4% YoY) / 23:00 HKT (美 12 月諮商會消費者信心) / 12/30 02:00 HKT (美 7 年期國債拍賣 — 2026 最後一場附息美債標售) / 12/30 05:30 HKT (API 每週原油庫存)",
         "added_date": "2026-12-22",
         "title": "美國 10 月 S&P/Case-Shiller 20 城房價指數（22:00 HKT；共識 +0.1% MoM s.a. / +2.4% YoY vs +2.6%，緊扣 FT 警示全球實質房價陷入 2008 來最長跌浪與 7.30% 按揭息再驗居住通膨黏性）＋ 23:00 HKT 美國 12 月諮商會消費者信心 ＋ 12/30 02:00 HKT 美國 7 年期國債拍賣（2026 最後一場中長端附息美債標售，驗 5.028% 債息承接力）＋ 12/30 05:30 HKT API 原油庫存（前值 +2.484M）＋ 加澳 TSX/ASX 復市與年底機構再平衡",
@@ -640,10 +620,10 @@
       {
         "id": "wl_2026-12-30_fomc_minutes_chicago_pmi_eia_eu_m3",
         "event_date": "2026-12-30",
-        "window_label": "Day 3 (12/30 Wed)",
+        "window_label": "Day 2 (12/30 Wed)",
         "fire_hint_hkt": "17:00 HKT (歐元區 11 月 M3 貨幣供應共識 3.4%) / 20:00 HKT (美國 MBA 30Y 按揭利率前 7.30%) / 22:45 HKT (美國 12 月芝加哥 PMI 共識 55.9) / 23:30 HKT (EIA 每週原油與汽油庫存) / 12/31 03:00 HKT (美聯儲 12 月 FOMC 會議紀要)",
         "added_date": "2026-12-23",
-        "title": "美聯儲 12 月 FOMC 會議紀要（12/31 03:00 HKT / 美東 12/30 14:00；在 11 月核心 PCE 3.4%、CME 1 月加息機率 85% 下，全市場細讀 12/9 升息至 4.00%–4.25% 後點陣圖鷹派分歧與 ONRRP 歸零流動性討論）＋ 22:45 HKT 美國 12 月芝加哥 PMI（TradingView 共識 55.9 vs 前值 57.4）＋ 23:30 HKT EIA 每週原油與汽油庫存（前值 +0.828M / 汽油 +0.877M；同步核實厄瓜多爾煉廠停擺影響）＋ 17:00 HKT 歐元區 11 月 M3（共識 3.4% YoY vs 3.6%）＋ 20:00 HKT MBA 30Y 按揭利率（前值 7.30%）",
+        "title": "美聯儲 12 月 FOMC 會議紀要（12/31 03:00 HKT / 美東 12/30 14:00；在 WSJ 揭美企加價習慣、11 月核心 PCE 3.4% 與 CME 1 月加息機率 85% 下，全市場細讀新任主席 Kevin Warsh 治下 12/9 升息至 4.00%–4.25% 後的點陣圖鷹派分歧與 ONRRP 流動性討論）＋ 22:45 HKT 美國 12 月芝加哥 PMI（TradingView 共識 55.9 vs 前值 57.4）＋ 23:30 HKT EIA 每週原油與汽油庫存（前值 +0.828M / 汽油 +0.877M；同步驗荷姆茲襲擊與厄瓜多爾煉廠影響）＋ 17:00 HKT 歐元區 11 月 M3（共識 3.4% YoY vs 3.6%）＋ 20:00 HKT MBA 30Y 按揭利率（前值 7.30%）",
         "confirmation_invalidation": "【確認】12 月 FOMC 紀要未較點陣圖進一步放鷹（關注地產失血與銀行準備金流動性），配合芝加哥 PMI 守 55+ 擴張區，令 10Y 受控於 5.05% 下方。【失效】紀要透露多數官員堅持不顧樓市急凍加速 2027 上半年加息，將推升 10Y 債息衝破 5.10%–5.15% 引爆年終股債雙殺。",
         "tickers": [
           "TLT",
@@ -660,10 +640,10 @@
       {
         "id": "wl_2026-12-31_china_nbs_pmi_us_claims_yearend_close",
         "event_date": "2026-12-31",
-        "window_label": "Day 4 (12/31 Thu 2026 除夕收官)",
+        "window_label": "Day 3 (12/31 Thu 2026 除夕收官)",
         "fire_hint_hkt": "09:30 HKT (中國 12 月官方製造業 PMI 共識 49.5 & 非製造業 PMI 前 49.7) / 12:00 HKT (HKEX 除夕半日收；日歐多地休市) / 21:30 HKT (美國每週初領失業金共識 190K vs 181K) / 1/1 00:30 HKT (美 4W 短債拍賣) / 1/1 05:00 HKT (2026 年終收盤 & 美國 IRS 加密成本基準豁免到期)",
         "added_date": "2026-12-24",
-        "title": "2026 年終除夕收官與壓軸重磅數據：09:30 HKT 中國統計局 12 月官方製造業 PMI（TradingView 高重要性共識 49.5 vs 前值 49.4）與非製造業 PMI（前值 49.7，檢驗 MIIT 2027 政策與休戰延半年下中國製造業能否衝 50 榮枯線）＋ 12:00 HKT 港股除夕半日收市（東京與歐洲多地休市）＋ 21:30 HKT 美國每週初領失業金（共識 190K vs 181K）＋ 美國 IRS 加密貨幣成本基準稅務豁免於 12/31 正式到期（疊加 BTC 算力失守 1 ZH/s 檢驗年底稅損調倉）＋ 美股 2026 最後一個完整交易日收官與 T-1 倒數 1/1 五角大樓稀土磁鐵禁令",
+        "title": "2026 年終除夕收官與壓軸重磅數據：09:30 HKT 中國統計局 12 月官方製造業 PMI（TradingView 高重要性共識 49.5 vs 前值 49.4）與非製造業 PMI（前值 49.7，承接 11 月工業利潤驟降至 +4.9% 後檢驗製造業能否逼近 50 榮枯線）＋ 12:00 HKT 港股除夕半日收市（東京與歐洲多地休市）＋ 21:30 HKT 美國每週初領失業金（共識 190K vs 181K）＋ 美國 IRS 加密貨幣成本基準稅務豁免於 12/31 正式到期（疊加 BTC 難度創 2009 來首年負增長與礦企月拋 17,021 BTC 檢驗年底調倉）＋ 美股 2026 最後一個完整交易日收官與 T-1 倒數 1/1 五角大樓稀土磁鐵禁令及 S. 6088 自動生效",
         "confirmation_invalidation": "【確認】中國官方製造業 PMI 站穩 49.5+ 甚至重越 50.0、美國初領溫和回升至 190K 附近紓緩加息焦慮，推動恒指穩守 22,600+、期銅 ($5.51) 延續 12/21 COT 100% 多頭及美股順利實現聖誕老人行情收官。【失效】中國 PMI 跌穿 49.0，或美初領再探 180K 下方推 10Y 破 5.10%，疊加加密稅務調倉賣壓引發跨年回撤。",
         "tickers": [
           "FXI",
@@ -680,10 +660,10 @@
       {
         "id": "wl_2027-01-01_new_year_pentagon_magnet_ban_s6088_deadline",
         "event_date": "2027-01-01",
-        "window_label": "Day 5 (2027/01/01 Fri 元旦新制生效)",
+        "window_label": "Day 4 (2027/01/01 Fri 元旦三大新制正式生效)",
         "fire_hint_hkt": "2027-01-01 全日 (全球股市元旦休市 ｜ 五角大樓中國稀土磁鐵禁令生效 & 特朗普 S. 6088 憲法簽署窗口 & 美國新加密稅務規則生效) / 23:00 HKT (美國 Wards 12 月汽車 2.43M 與卡車銷售 13.28M)",
         "added_date": "2026-12-25",
-        "title": "2027 年元旦全球休市與三大硬性政策新制正式生效：（1）美國五角大樓禁止國防承包商採購源自中／俄／伊／朝（含第三國加工）稀土磁鐵（釹鐵硼、釤鈷）、鎢及鉭之 NDAA 硬性新規於 2027/1/1 正式生效（鎖定 MP Materials 十年 $110/kg 國防底價，同時考驗五角大樓豁免清單規模）；（2）特朗普對國會全票通過之 S. 6088《2026 出口管制現代化法案》憲法簽署窗口期滿（緊盯正式生效條文及北京「必將堅決反制」後之實質清單）；（3）美國 IRS 加密成本基準新制上路（BTC 跨年流動性考驗）＋ 23:00 HKT 美國 Wards 12 月汽車／卡車銷售（前值 2.43M / 13.28M）",
+        "title": "2027 年元旦全球休市與三大硬性政策新制正式生效：（1）美國五角大樓禁止國防承包商採購源自中／俄／伊／朝（含第三國加工）稀土磁鐵（釹鐵硼、釤鈷）、鎢及鉭之 NDAA 硬性新規於 2027/1/1 正式生效（鎖定 MP Materials 十年 $110/kg 國防底價，惟盯豁免清單）；（2）國會全票通過之 S. 6088《2026 出口管制現代化法案》在特朗普表態「不簽署但不否決」後於元旦自動正式成為法律（封殺 Nvidia Blackwell 對華銷售並強制晶片定位追蹤，緊盯北京商務部「必將堅決反制」實質清單）；（3）美國 IRS 加密成本基準新制上路 ＋ 23:00 HKT 美國 Wards 12 月汽車／卡車銷售（前值 2.43M / 13.28M）",
         "confirmation_invalidation": "【確認】五角大樓磁鐵禁令嚴格執行且豁免審慎（強化 MP / USAR 結構性本土溢價），S. 6088 生效未引爆北京即刻全面禁運稀土，24/7 BTC 守穩 $47K–$50K 迎接 1/4 開年復市。【失效】五角大樓大面積放寬豁免削弱本土稀土溢價，或北京就 S. 6088 生效於元旦假期發布強硬出口反制名單引爆開年首日半導體與風險資產跳空下挫。",
         "tickers": [
           "MP",
@@ -699,7 +679,7 @@
       {
         "id": "wl_2027-01-02_new_year_weekend_120th_congress_eve_opec_ior",
         "event_date": "2027-01-02",
-        "window_label": "Day 6 (2027/01/02 Sat 開年週末與第 120 屆新國會前夜)",
+        "window_label": "Day 5 (2027/01/02 Sat 開年週末與第 120 屆新國會前夜)",
         "fire_hint_hkt": "2027-01-02 全日 (2027 首個週末薄市監察 ｜ T-1 倒數 1/3 美國第 120 屆新國會就職 ｜ T-2 倒數 1/4 開年首日復市與中國 RatingDog PMI 51.3 ｜ T-3 倒數 1/5 IOR 新規／聖誕老人行情收官)",
         "added_date": "2026-12-26",
         "title": "2027 開年首個週末策略窗口與跨年交接倒數：（1）T-1 倒數 1/3（週日）美國第 120 屆新國會宣誓就職（民主黨同時掌控參眾兩院開啟府會分治）；（2）監察 OPEC+ 2027 Q1 減產執行口徑、厄瓜多爾 Esmeraldas 煉油廠復工進展、中東荷姆茲海峽水雷局勢及俄烏除夕停火落實；（3）T-2 倒數 1/4 環球開年首個完整交易日與中國 RatingDog 製造業 PMI（共識 51.3），及 T-3 倒數 1/5 聖誕老人行情收尾與美國海關 IOR 實控人審查新規上路",
@@ -720,7 +700,7 @@
       {
         "id": "wl_2027-01-03_120th_congress_convenes_2027_open_eve",
         "event_date": "2027-01-03",
-        "window_label": "Day 7 (2027/01/03 Sun 新增 美國第 120 屆新國會就職 × 2027 開年首盤前夜)",
+        "window_label": "Day 6 (2027/01/03 Sun 美國第 120 屆新國會就職 × 2027 開年首盤前夜)",
         "fire_hint_hkt": "2027-01-04 01:00 HKT (美東 1/3 12:00 美國第 120 屆新國會正式宣誓就職並選舉眾院議長) / 2027-01-04 07:00 HKT (2027 首個交易週期貨開盤) / 2027-01-04 09:45 HKT (中國 12 月 RatingDog 製造業 PMI 共識 51.3) / 17:30 HKT (歐元區 1 月 Sentix 投資者信心共識 1.0 vs 0.7)",
         "added_date": "2026-12-27",
         "title": "美國第 120 屆新國會憲法法定宣誓就職日（美東 1/3 12:00 / 香港 1/4 01:00）：民主黨憑藉 2026 中期選舉同時接掌眾議院（約 260 席）與參議院多數，正式開啟與特朗普第二任期最後兩年之「府會分治」新格局——市場聚焦眾議院議長選舉、議事規則方案、財政赤字與債務上限開局表態，以及對關稅權限／AI 晶片出口管制的國會聽證動向 ＋ 2027 首個完整交易週前夜（1/4 09:45 HKT 中國 12 月 RatingDog 製造業 PMI 高重要性共識 51.3；17:30 HKT 歐元區 Sentix 投資者信心 1.0 vs 0.7）＋ T-2 倒數 1/5 聖誕老人行情收尾、美國海關 IOR 實控人審查新規生效及 CES 2027（Nvidia RTX 60 發佈傳聞）與 1/8 美國 12 月非農就業報告",
@@ -737,89 +717,102 @@
           "HG1!",
           "GLD"
         ]
+      },
+      {
+        "id": "wl_2027-01-04_2027_first_trading_day_china_pmi_sentix_ces_eve",
+        "event_date": "2027-01-04",
+        "window_label": "Day 7 (2027/01/04 Mon 新增 2027 開年首個完整交易日 × 中日製造業 PMI × 聖誕行情收尾前夜)",
+        "fire_hint_hkt": "08:30 HKT (日本 12 月 S&P Global 製造業 PMI 終值；東京 TSE 2027 大發會開市) / 09:45 HKT (中國 12 月 RatingDog 製造業 PMI 終值 高重要性共識 51.3) / 17:30 HKT (歐元區 1 月 Sentix 投資者信心共識 1.0 vs 前值 0.7) / 22:30 HKT (美股 2027 開年首盤，首次現金市場定價 S. 6088 與五角大樓稀土禁令正式落地＋第 120 屆新國會開局) / 1/5 00:30 HKT (美 3M/6M 短債拍賣)",
+        "added_date": "2026-12-28",
+        "title": "2027 年環球開年首個完整交易日（美／港／滬深／東京 TSE 全面開盤）與三大核心定價考驗：（1）亞太開門數據——08:30 HKT 日本 12 月 S&P Global 製造業 PMI 終值（檢驗 11 月工產 +0.2% 失準與 BOJ 鷹派摘要後景氣韌性）及 09:45 HKT 中國 12 月 RatingDog 製造業 PMI 終值（TradingView 高重要性共識 51.3，直接牽動中港股與 12/21 COT 100% 多頭期銅 HG1! $5.528）；（2）17:30 HKT 歐元區 1 月 Sentix 投資者信心（共識 1.0 vs 前值 0.7）；（3）美股 2027 首日現金盤首度全面定價 1/1 自動生效之 S. 6088 晶片大法（NVDA / ASML / SOX）、五角大樓稀土磁鐵禁令（MP / USAR）及昨日（1/3）就職之第 120 屆民主黨掌權新國會府會分治開局；同時 T-1 倒數 1/5（週二）順延發佈的美國 12 月 ISM 製造業 PMI、聖誕老人行情最後一日收官、美國海關 IOR 實控人審查新規生效及 CES 2027 開幕",
+        "confirmation_invalidation": "【確認】中國 RatingDog PMI 穩站 51.3+ 擴張區、美股開年首日機構回流資金順利消化 S. 6088 與新國會就職而未推升 US10Y 破 5.10%，帶動 SPX 延續聖誕行情並鞏固期銅 ($5.53) 突破 20DMA。【失效】中國 PMI 意外跌破 50 或北京針對 S. 6088 生效拋出實質稀土／光電原料出口反制，疊加府會財政摩擦推升長債息，引爆 2027 開年首盤半導體與風險資產急跌。",
+        "tickers": [
+          "SPY",
+          "QQQ",
+          "NVDA",
+          "ASML",
+          "MP",
+          "FXI",
+          "02800.HK",
+          "EWJ",
+          "HG1!",
+          "TLT"
+        ]
       }
     ]
   },
   "matrix": [
     {
       "level": "市場板塊",
-      "target": "美股復市考驗：SPX 7,430.93 迎 Kobeissi 日間派發 (-6.1%) × 12/21 COT ES +10 萬手 vs YM/RTY 100% 極端",
+      "target": "美股復市大考：SPX 7,430–7,465 趨勢線重壓 × SKEW 152.37 尾端警戒 × $1,830 億債標與 Warsh FOMC 紀要",
       "dir": "mix",
-      "badge": "± 12/28日間守7,428·忌追YM/RTY",
-      "fp": "最新 12/21 COT 顯示 ES 商業單週暴買 +100,679 手 (77.8% Watch)，但 Kobeissi 揭 2026 年 SPY 隔夜 +14.2% vs 日間 -6.1% 且 QQQ ($680.84) 仍壓於 200D ($688.6) 下；YM 與 RTY 雙雙頂爆 100% 軟極端。",
-      "l2": "12/28 復市切忌追早盤跳空，須待美股常規時段放量守穩 SPX 7,391–7,428 並過埋 2Y/5Y/7Y 美債拍賣與 12/31 FOMC 紀要；紅線續守 US10Y 5.10%，道指逼近 200D (50,877) 切忌追高。"
+      "badge": "± 縮倉守7,391驗7,465·忌追YM/RTY",
+      "fp": "大叔趨勢評分由 -3 升至 -1 但 SKEW 飆升至 152.37 揭機構瘋買崩跌保險；TrendSpider 鎖定 SPX 7,430–7,465 下降趨勢線重壓、QQQ ($680.84) 仍壓 200D ($688.6) 下；WSJ 企業加價習慣與 85% 一月加息定價令 12/28–29 $1,830 億美債標售與 12/31 03:00 FOMC 紀要定勝負。",
+      "l2": "薄市縮倉、未有效收破 SPX 7,465 前忌追高開，嚴禁追高 12/21 COT 雙觸 100% 軟極端之 YM / RTY；紅線死守 US10Y 5.10%（現 4.995%）與高收益債利差 4.0%（現 3.55%）。"
     },
     {
       "level": "市場板塊",
-      "target": "新 12/21 COT 金屬與外匯洗牌：期銅 100% Align / 期金 96.1% 准多 · 白銀 44.4% 退極端 · 英鎊 6B 9.1% 准空",
+      "target": "12/21 COT 實盤輪動：期銅 HG1! 逆勢越上 20DMA 領跑 × 期金待紀要低吸 × 淡英鎊 6B × 嚴禁追空日圓",
       "dir": "pos",
-      "badge": "+ 集中銅金多頭·停追白銀·淡6B",
-      "fp": "12/21 COT 白銀 SI 分位由 100% 急降至 44.4% 退出極端 (No New Risk)，硬金屬商業極端多頭許可收斂至期銅 HG (100.0% Align) 與期金 GC (96.1% MISALIGNED)；英鎊 6B (9.1%) 維持唯一外匯空頭許可，6A (+17,696 手) 入列 Watch。",
-      "l2": "紀律上立即停止對白銀加碼，將實物多頭火力集中於期銅 ($5.5135) 與期金 ($3,646.7)，配合英鎊 6B (1.2798) 逢高偏空對沖；USD/JPY 161.91 (RSI 64.4) 處干預高危區嚴禁追空日圓。"
+      "badge": "+ 期銅破20D領跑·逢低吸金·淡6B",
+      "fp": "唯一「100% 極端＋Align」期銅 HG1! 今晨逆勢升 0.25% 至 $5.5275 正式站上 20DMA ($5.513)；期金 GC1! ($3,634.7, 96.1%) 受 85% 加息押注壓抑屬長線吸納窗口；BOJ 12 月摘要猛警弱日圓 (161.96) 通膨，6B (9.1%) 維持唯一外匯空頭許可。",
+      "l2": "領跑偏多期銅並盯 12/31 及 1/4 中國 PMI 接力；期金待 12/28–30 債標與 FOMC 紀要波動分批吸納；白銀 (44.4%) 停追不加碼；英鎊 6B (1.2790) 逢高偏空對沖，USD/JPY 161.96 撞干預高危嚴禁追空日圓。"
     },
     {
       "level": "市場板塊",
-      "target": "加密交叉壓力：Coinbase $8,600 萬被盜超單季營業利潤 (Solana 延遲) × BTC $49,190 算力破 1 ZH/s × 12/31 IRS 豁免到期",
+      "target": "加密出清與合規衝擊：BTC 難度首現全年負增長 (425 日熊市) × 礦企月拋 17,021 枚 × 12/31 IRS 豁免到期",
       "dir": "neg",
-      "badge": "- 避COIN/CAN·BTC嚴控槓桿",
-      "fp": "The Block 核實 Coinbase 聖誕漏洞失血 $8,600 萬超越上季 $6,170 萬營業利潤，今晨再爆 Solana 延遲（Hyperliquid COIN 合約跌 ~5%）；BTC ($49,190) 算力自峰值挫 >14% 跌穿 1 ZH/s、McGlone 定公允值 $32,000。",
-      "l2": "週一復市嚴避 COIN ($101.72) 及消化 NDRC 礦機全鏈草案之 CAN ($1.77)；BTC 在跨過 12/31 美國 IRS 成本基準豁免到期及放量站穩 $51,000 前嚴禁加槓桿。"
+      "badge": "- BTC控槓桿·今夜堅決避COIN/CAN",
+      "fp": "BTC ($49,221) 挖礦難度再降 5.94% 鎖定 2009 年來首年負增長 (-14.6% YTD) 兼 425–447 日最長熊市，幣價遠低摩通 $86K 成本迫十大礦企本月狂拋 17,021 BTC 並轉型 AI；今晚美股首盤定價 COIN $8,600 萬失血與 CAN NDRC 礦機草案。",
+      "l2": "今夜復市堅決迴避 COIN ($101.72) 與 CAN ($1.77) 跳空重估風險；BTC 在跨過 12/31 美國 IRS 成本基準豁免到期及放量站穩 $51,000 前嚴禁加槓桿。"
     },
     {
       "level": "市場板塊",
-      "target": "中國工信 2027「AI＋製造」及光伏鋰電控產 × 北京「十五五」信創 × 11 月工利／PMI (CSI 300 RSI 32.4)",
+      "target": "中港日宏觀分化：中國工利 +4.9% 遇 576 億解禁獲吳清匯金托底 × 香港調升 GDP 至 4.8% (聖誕樓市 8 年最淡)",
       "dir": "mix",
-      "badge": "± 反內捲托底·等工利與PMI驗底",
-      "fp": "中國工信會議定調 2027 零碳算力、6G 及整治光伏／鋰電無序競爭，配合北京「十五五」金融規劃與人行 Q4 盯債市非理性；但商務部警告對 S. 6088 堅決反制仍壓抑情緒，CSI 300 RSI 落至 32.4 超賣。",
-      "l2": "緊盯 12/27 09:30 中國 11 月工業利潤（前 1–10 月 +16.0%）及 12/31 官方製造業 PMI (49.5) 確認盈利拐點；港股 (22,697) 續守 AI 應用與高息內銀、避開晶圓製造 (0981.HK)。"
+      "badge": "± 匯金托底超賣A股·港守高息避地產",
+      "fp": "中國 11 月工利驟降至 +4.9%（電腦電子 >+100% vs 汽車 -28.5%）且 A 股今日消化 575.9 億解禁，但 CSI 300 (RSI 32.4) 超賣兼獲中證監吳清聯同人行強化中央匯金「類平准基金」托底；香港上調全年 GDP 至 4.8%，惟聖誕一手樓僅 11 宗創 8 年最淡。",
+      "l2": "中港聚焦 AI 應用、高息金融（02800.HK / FXI $31.8）及工信反內捲主線，靜待 12/31 官方 PMI (49.5) 與 1/4 RatingDog PMI (51.3) 驗證景氣底；堅決避開晶圓代工 (0981.HK) 與高息承壓地產鏈。"
     },
     {
       "level": "細分行業",
-      "target": "AI 物理瓶頸延伸：正 FCF 平台 (MSFT) × ASIC (AVGO) × 核電 (NLR) × CW 雷射器短缺 (COHR / LITE)",
+      "target": "AI 結構重排：S. 6088 自動成法 × Megaspeed 開庭 × 韓股 HBM4E 回吐 vs 正 FCF 平台與 CW 雷射器物理瓶頸",
       "dir": "pos",
-      "badge": "+ 正FCF·光互連雷射·核電基荷",
-      "fp": "12/27 X Trends 揭劍橋科技 15.2 億鎖定 1 億當量 CW DFB 雷射器，凸顯 800G/1.6T 光晶片短缺至 2028+ (62% 毛利)；FactSet 則警 2027 標普 EPS 半數靠 NVDA/MU 且 MU 2028/29 急煞 (+7%/-6%)。",
-      "l2": "趨勢核心鎖定 MSFT ($466.63 唯一正 FCF)、AVGO ($398.38 盯 $400 突破) 及核電 NLR ($85.40)；新增站穩 20DMA 之 COHR ($257.40) 與 LITE ($632.33) 捕捉光互連瓶頸。"
+      "badge": "+ 正FCF·ASIC·核電·CW光互連突圍",
+      "fp": "S. 6088 1/1 自動成法對 AI 晶片 (NVDA) 即時衝擊、設備 (ASML) 滯後數月；SK 海力士量產 8 層 HBM4E 反映良率瓶頸令韓股反跌 -1.78%；SB Energy 延後上市曝新雲融資收緊，凸顯正 FCF 與 CW 雷射器硬短缺價值。",
+      "l2": "核心配置維持 MSFT ($466.63)、AVGO ($398.38 衝 $400)、核電 NLR ($85.40) 及光互連 CW 雷射雙雄 COHR ($257.40) / LITE ($632.33)；NVDA ($141.83)、MU ($760.19) 與 ASML ($1,344.54) 維持 Watch 過開庭與反制關口。"
     },
     {
       "level": "細分行業",
-      "target": "記憶體與晶片競速：SK 海力士提前量產 8 層 32GB HBM4E (000660.KS) × NVDA 12/28 Megaspeed 開庭 × MU $765 帶",
+      "target": "中東油輪遇襲油價反跌 1% × 元旦五角大樓稀土磁鐵禁令倒數 4 日 (MP $41.56)",
       "dir": "mix",
-      "badge": "± 驗2028定價權·NVDA區間應對",
-      "fp": "SK 海力士 (₩1,178,000) 今晨提前量產 HBM4E (>16 Gbps/pin、能效 +20%+) 正面迎戰三星；TD Cowen 指 2027 訂單已定、焦點轉向 2028 盈利續航，NVDA ($141.83) 週一迎新加坡起訴 Megaspeed。",
-      "l2": "週一韓股開盤定價 000660.KS HBM4E 反應；MU ($760.19) 須放量收回 $765–$776 均線帶方解除 2028 週期疑慮；NVDA 以區間紀律應對 Megaspeed 開庭與 S. 6088 餘波。"
-    },
-    {
-      "level": "細分行業",
-      "target": "雙線能源中斷（厄瓜多爾 11 萬桶煉廠停擺＋IRGC 荷姆茲觸雷）× 1/1 五角大樓稀土磁鐵禁令 (MP $41.56)",
-      "dir": "mix",
-      "badge": "± 稀土偏多·煉油/油運嚴守Watch",
-      "fp": "Petroecuador 因 El Niño 洪災宣不可抗力停 Esmeraldas 煉廠 (11 萬桶/日) 撐美洲裂解價差 (VLO)，IRGC 聲稱荷姆茲觸雷惟 12/26 無新 UKMTO 警報；MP ($41.56) 倒數 5 日迎 1/1 磁鐵禁令。",
-      "l2": "對 VLO ($365.52) / XOM ($160.16) / FRO ($51.32) 嚴守 Watch，靜待週一期油驗證布油 ($88.01) 能否收復 $89.77–$92；MP 守穩 $37.5 偏多觀察 1/1 禁令落地與豁免規模。"
+      "badge": "± 稀土偏多觀察·油股嚴守Watch",
+      "fp": "12/28 X News Driver 記錄 UKMTO 確認 Khasab 油輪遭投射物擊中（12 月第 16 宗）且胡塞襲利雅得，但 BRN1! 跌 1.09% 至 $87.26、CL1! 跌至 $80.00；MP ($41.56) 倒數 4 日迎 1/1 稀土磁鐵禁令與十年 $110/kg 國防底價。",
+      "l2": "布油未放量重越 20DMA ($89.59–$92) 前對 XOM ($160.16) / VLO ($365.52) / FRO ($51.32) 嚴守 Watch 不追高；MP 企穩 $37.2–$37.5 偏多觀察 1/1 禁令落地與豁免範圍。"
     },
     {
       "level": "個別公司",
       "target": "Microsoft (MSFT $466.63) × Broadcom (AVGO $398.38) × Coherent (COHR $257.40) × Lumentum (LITE $632.33) × MP ($41.56)",
       "dir": "pos",
-      "badge": "+ 2027高確定性現金流與瓶頸主軸",
-      "fp": "MSFT 保持雲巨頭唯一正 FCF；AVGO 站穩全均線蓄勢突破 $400 關；COHR 與 LITE 均企穩 20DMA 受惠 800G/1.6T CW 雷射器硬短缺；MP 受 1/1 國防禁令與十年 $110/kg 底價保護。",
-      "l2": "在 5.028% 美債息、Kobeissi 日間派發及 1/3 第 120 屆新國會府會分治開局前，集中高定價權與實物瓶頸標的優於盲追高估值概念股。"
+      "badge": "+ 高定價權正FCF與物理瓶頸核心",
+      "fp": "MSFT 保持雲巨頭唯一正 FCF；AVGO 站穩全均線蓄勢破 $400；COHR 與 LITE 企穩 20DMA 受惠 800G/1.6T CW 雷射器缺貨至 2028+；MP 受 1/1 國防禁令與底價協議支撐。",
+      "l2": "在 12/28–30 $1,830 億債標、Warsh FOMC 紀要與 1/3 第 120 屆新國會府會分治開局前，優先配置具備現金流護城河與產能瓶頸定價權之標的。"
     },
     {
       "level": "個別公司",
-      "target": "SK Hynix (000660.KS ₩1,178,000) × Valero (VLO $365.52) × Anterix (ATEX $105.66) / RKLB ($56.44)",
+      "target": "Nvidia (NVDA $141.83) × SK Hynix (000660.KS ₩1,157,000) × Micron (MU $760.19) × ASML ($1,344.54)",
       "dir": "mix",
-      "badge": "± 追蹤開盤定價與高波動Watch",
-      "fp": "SK 海力士搶先量產 HBM4E 領先三星；VLO 逼近 50D ($367.6) 受惠厄瓜多爾煉廠停擺預期；SpaceX $80 億收購 800 MHz 頻譜持續帶動 ATEX 與 RKLB 低頻衛星併購想像。",
-      "l2": "週一分別追蹤 000660.KS 韓股開盤及 VLO 對布油與裂解價差的即時反應；ATEX / RKLB 僅列高波動 Watch，嚴設止損。"
+      "badge": "± 過Megaspeed開庭與S.6088反制關口",
+      "fp": "NVDA 今夜直面新加坡起訴 Megaspeed 兩項刑事控罪及 1/1 S. 6088 Blackwell 禁令；000660.KS (-1.78%) 與三星 (-1.47%) 借 HBM4E 量產回吐，MU 亦須消化 2028 週期考驗。",
+      "l2": "全數列為嚴謹 Watch：NVDA 守區間觀察開庭與北京元旦反制清單，MU 須放量收回 $765–$776 均線帶，ASML 留意設備細則滯後風險。"
     },
     {
       "level": "個別公司",
       "target": "Coinbase (COIN $101.72) × Canaan (CAN $1.77) × Homebuilders (XHB $95.82) × SMIC (0981.HK)",
       "dir": "neg",
-      "badge": "- 週一高危迴避·防盈利與監管下殺",
-      "fp": "COIN 聖誕被盜 $8,600 萬超上季營業利潤兼爆 Solana 延遲（週末合約 -5%）；CAN 直面 NDRC 礦機全供應鏈草案；FT 全球房價跌浪與 7.3% 按揭壓制 XHB；S. 6088 與北京反制壓抑晶圓製造。",
-      "l2": "週一復市堅決迴避 COIN 與 CAN 跳空重估風險；高息與全球實質房價下行周期下續避 XHB；港股嚴避受出口管制陰霾籠罩之中芯 (0981.HK)。"
+      "badge": "- 今夜高危迴避·防重估與政策下殺",
+      "fp": "COIN 今晚美股現金盤首次消化 $8,600 萬聖誕失血（超上季 $6,170 萬營業利潤）兼 Solana 延遲；CAN 首日面對中國 NDRC 礦機全鏈草案；7.3% 按揭與全球房價跌浪壓 XHB；S. 6088 壓制晶圓代工。",
+      "l2": "週一復市堅決迴避 COIN 與 CAN 跳空下殺風險；週二 Case-Shiller 房價前續避 XHB；港股嚴避受美國出口管制法律化壓抑之中芯國際 (0981.HK)。"
     }
   ]
 }
